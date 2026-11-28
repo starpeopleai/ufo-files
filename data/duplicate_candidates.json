@@ -5,7 +5,7 @@
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "851c2dfc2dee54ce4db5313b6f7f68be9593cc73"
+    "revision": "ceb2d98a3261e7ca36411e7f1c55b7e76243682c"
   },
   "count": 8360,
   "totalCount": 8360,
@@ -1679,8 +1679,8 @@
       "category": "organization",
       "left": {
         "name": "Senate Intelligence Committee",
-        "mentions": 280,
-        "documentCount": 169
+        "mentions": 281,
+        "documentCount": 170
       },
       "right": {
         "name": "Senate Intelligence Committeeâ",
@@ -2047,8 +2047,8 @@
       "category": "organization",
       "left": {
         "name": "Senate Intelligence Committee",
-        "mentions": 280,
-        "documentCount": 169
+        "mentions": 281,
+        "documentCount": 170
       },
       "right": {
         "name": "Senate Intelligence Committe",
@@ -4031,8 +4031,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1097,
-        "documentCount": 679
+        "mentions": 1098,
+        "documentCount": 680
       },
       "right": {
         "name": "Hollowman Air Force Base",
@@ -4863,8 +4863,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1404,
-        "documentCount": 862
+        "mentions": 1405,
+        "documentCount": 863
       },
       "right": {
         "name": "Kirtland Airforce Base",
@@ -4879,8 +4879,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1097,
-        "documentCount": 679
+        "mentions": 1098,
+        "documentCount": 680
       },
       "right": {
         "name": "Hollman Air Force Base",
@@ -4895,8 +4895,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1097,
-        "documentCount": 679
+        "mentions": 1098,
+        "documentCount": 680
       },
       "right": {
         "name": "Hollomn Air Force Base",
@@ -6623,8 +6623,8 @@
       "category": "organization",
       "left": {
         "name": "University of Arizona",
-        "mentions": 1033,
-        "documentCount": 654
+        "mentions": 1035,
+        "documentCount": 655
       },
       "right": {
         "name": "University of Arizon",
@@ -14207,8 +14207,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36639,
-        "documentCount": 9319
+        "mentions": 36646,
+        "documentCount": 9320
       },
       "right": {
         "name": "FEDERAL BUREAU GF INVESTIGATION",
@@ -14223,8 +14223,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36639,
-        "documentCount": 9319
+        "mentions": 36646,
+        "documentCount": 9320
       },
       "right": {
         "name": "Federal Bureau of Inveatigation",
@@ -14239,8 +14239,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36639,
-        "documentCount": 9319
+        "mentions": 36646,
+        "documentCount": 9320
       },
       "right": {
         "name": "FEDERAL BUREAU Of TINESTIGATION",
@@ -14255,8 +14255,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36639,
-        "documentCount": 9319
+        "mentions": 36646,
+        "documentCount": 9320
       },
       "right": {
         "name": "Federal Bureau of Investlgation",
@@ -14271,8 +14271,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36639,
-        "documentCount": 9319
+        "mentions": 36646,
+        "documentCount": 9320
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATIDN",
@@ -14287,8 +14287,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36639,
-        "documentCount": 9319
+        "mentions": 36646,
+        "documentCount": 9320
       },
       "right": {
         "name": "Federal Bureau of Investigetion",
@@ -15103,8 +15103,8 @@
       "category": "person",
       "left": {
         "name": "Michael Jackson",
-        "mentions": 505,
-        "documentCount": 305
+        "mentions": 507,
+        "documentCount": 306
       },
       "right": {
         "name": "Michael Jacksons",
@@ -19359,8 +19359,8 @@
       "category": "person",
       "left": {
         "name": "Robert Hastings",
-        "mentions": 4760,
-        "documentCount": 644
+        "mentions": 4761,
+        "documentCount": 645
       },
       "right": {
         "name": "Robert Hasting",
@@ -23359,8 +23359,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 66996,
-        "documentCount": 16895
+        "mentions": 67003,
+        "documentCount": 16896
       },
       "right": {
         "name": "CENTRAL INTELLICENCE AGENCY",
@@ -23375,8 +23375,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 66996,
-        "documentCount": 16895
+        "mentions": 67003,
+        "documentCount": 16896
       },
       "right": {
         "name": "The Central IAtelligence Agency",
@@ -23391,8 +23391,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 66996,
-        "documentCount": 16895
+        "mentions": 67003,
+        "documentCount": 16896
       },
       "right": {
         "name": "CENTRAL INTELLIGZNCE AGENCY",
@@ -23407,8 +23407,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 66996,
-        "documentCount": 16895
+        "mentions": 67003,
+        "documentCount": 16896
       },
       "right": {
         "name": "Contral Intelligence Agency",
@@ -23567,8 +23567,8 @@
       "category": "person",
       "left": {
         "name": "Richard Dolan",
-        "mentions": 3405,
-        "documentCount": 1489
+        "mentions": 3407,
+        "documentCount": 1490
       },
       "right": {
         "name": "Richard Dolans",
@@ -30494,12 +30494,12 @@
     {
       "category": "person",
       "left": {
-        "name": "Keith Andrews",
+        "name": "Richard Doty",
         "mentions": 1500,
-        "documentCount": 404
+        "documentCount": 589
       },
       "right": {
-        "name": "Keith Andres",
+        "name": "Richard Dotys",
         "mentions": 4,
         "documentCount": 4
       },
@@ -30510,12 +30510,12 @@
     {
       "category": "person",
       "left": {
-        "name": "Richard Doty",
-        "mentions": 1499,
-        "documentCount": 588
+        "name": "Keith Andrews",
+        "mentions": 1500,
+        "documentCount": 404
       },
       "right": {
-        "name": "Richard Dotys",
+        "name": "Keith Andres",
         "mentions": 4,
         "documentCount": 4
       },
@@ -30623,8 +30623,8 @@
       "category": "program",
       "left": {
         "name": "Project Mogul",
-        "mentions": 1007,
-        "documentCount": 406
+        "mentions": 1008,
+        "documentCount": 407
       },
       "right": {
         "name": "Project Mogu",
@@ -38255,8 +38255,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1404,
-        "documentCount": 862
+        "mentions": 1405,
+        "documentCount": 863
       },
       "right": {
         "name": "Kirkland Air Force Base",
@@ -38271,8 +38271,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1404,
-        "documentCount": 862
+        "mentions": 1405,
+        "documentCount": 863
       },
       "right": {
         "name": "Kirtland Air Porce Base",
@@ -38287,8 +38287,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1404,
-        "documentCount": 862
+        "mentions": 1405,
+        "documentCount": 863
       },
       "right": {
         "name": "KIRTIAND AIR FORCE BASE",
@@ -38303,8 +38303,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1404,
-        "documentCount": 862
+        "mentions": 1405,
+        "documentCount": 863
       },
       "right": {
         "name": "Kirtland Alr Force Base",
@@ -38319,8 +38319,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1404,
-        "documentCount": 862
+        "mentions": 1405,
+        "documentCount": 863
       },
       "right": {
         "name": "Kircland Air Force Base",
@@ -38367,8 +38367,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1097,
-        "documentCount": 679
+        "mentions": 1098,
+        "documentCount": 680
       },
       "right": {
         "name": "Hollomon Air Force Base",
@@ -38383,8 +38383,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1097,
-        "documentCount": 679
+        "mentions": 1098,
+        "documentCount": 680
       },
       "right": {
         "name": "Hollonan Air Force Base",
@@ -38399,8 +38399,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1097,
-        "documentCount": 679
+        "mentions": 1098,
+        "documentCount": 680
       },
       "right": {
         "name": "Holloman Air Porce Base",
@@ -38415,8 +38415,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1097,
-        "documentCount": 679
+        "mentions": 1098,
+        "documentCount": 680
       },
       "right": {
         "name": "Hollomen Air Force Base",
@@ -38431,8 +38431,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1097,
-        "documentCount": 679
+        "mentions": 1098,
+        "documentCount": 680
       },
       "right": {
         "name": "Holloman Air Forca Base",
@@ -38447,8 +38447,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1097,
-        "documentCount": 679
+        "mentions": 1098,
+        "documentCount": 680
       },
       "right": {
         "name": "Holloman Alr Force Base",
@@ -40206,6 +40206,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Bill Herman",
+        "mentions": 52,
+        "documentCount": 11
+      },
+      "right": {
+        "name": "Bill Hermann",
+        "mentions": 8,
+        "documentCount": 7
+      },
+      "similarity": 0.957,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Allen Hyneck",
         "mentions": 53,
         "documentCount": 44
@@ -40278,22 +40294,6 @@
         "name": "Robert Jahns",
         "mentions": 4,
         "documentCount": 4
-      },
-      "similarity": 0.957,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Bill Herman",
-        "mentions": 47,
-        "documentCount": 10
-      },
-      "right": {
-        "name": "Bill Hermann",
-        "mentions": 8,
-        "documentCount": 7
       },
       "similarity": 0.957,
       "reason": "similar name",
@@ -45519,8 +45519,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1097,
-        "documentCount": 679
+        "mentions": 1098,
+        "documentCount": 680
       },
       "right": {
         "name": "Holoman Airforce Base",
@@ -49887,8 +49887,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36639,
-        "documentCount": 9319
+        "mentions": 36646,
+        "documentCount": 9320
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGAnON",
@@ -52815,8 +52815,8 @@
       "category": "organization",
       "left": {
         "name": "University of Arizona",
-        "mentions": 1033,
-        "documentCount": 654
+        "mentions": 1035,
+        "documentCount": 655
       },
       "right": {
         "name": "University of Arizo",
@@ -72831,8 +72831,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Security Agency",
-        "mentions": 10547,
-        "documentCount": 3710
+        "mentions": 10548,
+        "documentCount": 3711
       },
       "right": {
         "name": "NatiOnal Secunty Agency's",
@@ -74559,8 +74559,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36639,
-        "documentCount": 9319
+        "mentions": 36646,
+        "documentCount": 9320
       },
       "right": {
         "name": "FEDERAL BUREAU OF IRVESTIGATIOR",
@@ -83695,8 +83695,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36639,
-        "documentCount": 9319
+        "mentions": 36646,
+        "documentCount": 9320
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATE",
@@ -83820,6 +83820,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "Holloman Air Force Base",
+        "mentions": 1098,
+        "documentCount": 680
+      },
+      "right": {
+        "name": "Hallman Air Force Base",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.933,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Chris Rutkowski",
@@ -83845,22 +83861,6 @@
       "right": {
         "name": "Chris Ruskowski",
         "mentions": 3,
-        "documentCount": 2
-      },
-      "similarity": 0.933,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "Holloman Air Force Base",
-        "mentions": 1097,
-        "documentCount": 679
-      },
-      "right": {
-        "name": "Hallman Air Force Base",
-        "mentions": 2,
         "documentCount": 2
       },
       "similarity": 0.933,
@@ -87820,6 +87820,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "person",
+      "left": {
+        "name": "Herbert Shermer",
+        "mentions": 10,
+        "documentCount": 8
+      },
+      "right": {
+        "name": "Herbert Shirmer",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "similarity": 0.933,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Ashiya Air Base",
@@ -87990,22 +88006,6 @@
         "name": "University of Arizona Libraries",
         "mentions": 9,
         "documentCount": 5
-      },
-      "similarity": 0.933,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Herbert Shermer",
-        "mentions": 9,
-        "documentCount": 7
-      },
-      "right": {
-        "name": "Herbert Shirmer",
-        "mentions": 4,
-        "documentCount": 4
       },
       "similarity": 0.933,
       "reason": "similar name",
@@ -103631,8 +103631,8 @@
       "category": "organization",
       "left": {
         "name": "University of Arizona",
-        "mentions": 1033,
-        "documentCount": 654
+        "mentions": 1035,
+        "documentCount": 655
       },
       "right": {
         "name": "University of Arizor",
@@ -109103,8 +109103,8 @@
       "category": "organization",
       "left": {
         "name": "University of Arizona",
-        "mentions": 1033,
-        "documentCount": 654
+        "mentions": 1035,
+        "documentCount": 655
       },
       "right": {
         "name": "University Arizona",
@@ -109135,8 +109135,8 @@
       "category": "program",
       "left": {
         "name": "Project Mogul",
-        "mentions": 1007,
-        "documentCount": 406
+        "mentions": 1008,
+        "documentCount": 407
       },
       "right": {
         "name": "Project Mogui",
@@ -133679,8 +133679,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 245662,
-        "documentCount": 31781
+        "mentions": 245666,
+        "documentCount": 31782
       },
       "right": {
         "name": "North American Space Agency",
@@ -133695,8 +133695,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 245662,
-        "documentCount": 31781
+        "mentions": 245666,
+        "documentCount": 31782
       },
       "right": {
         "name": "National Aeronautics & Space Agency",
@@ -133743,8 +133743,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 245662,
-        "documentCount": 31781
+        "mentions": 245666,
+        "documentCount": 31782
       },
       "right": {
         "name": "National Aeronautics and Space Agency",
