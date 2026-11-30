@@ -5159,7 +5159,15 @@ test("whitepaper starts independently of the full graph catalog", async () => {
   const source = fs.readFileSync("app.js", "utf8");
   let rendered = 0;
   const errors = [];
+  const counts = { documents: 100, fieldObservations: 3 };
+  let reportedCounts;
   const context = vm.createContext({
+    fetch: async url => {
+      assert.equal(url, "data/astronomy.json");
+      assert.equal(rendered, 1);
+      return { ok: true, json: async () => ({ counts }) };
+    },
+    showArchiveTotal: value => { reportedCounts = value; },
     state: { config: { type: "whitepaper" } },
     publicDossierPayloadFromHash: () => null,
     renderInitialView: () => { rendered++; },
@@ -5170,6 +5178,7 @@ test("whitepaper starts independently of the full graph catalog", async () => {
   await context.init();
   assert.equal(rendered, 1);
   assert.equal(context.state.catalogMode, "whitepaper");
+  assert.equal(reportedCounts, counts);
   assert.deepEqual(errors, []);
 });
 

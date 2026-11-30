@@ -831,10 +831,11 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
 #builderPanel, #builderPanel * { font-weight: 400; }
 
 .topbar { grid-template-columns: minmax(0, 1fr) auto auto; column-gap: 18px; }
-.chart-identity { min-width: 0; display: flex; align-items: center; gap: 14px; }
-.chart-heading { min-width: 0; border-left: 1px solid var(--line-strong); padding-left: 14px; }
-.chart-heading h1 { font: 400 18px/1.15 var(--font); margin: 0; }
-.chart-heading small { display: block; color: var(--muted); font-size: 12px; line-height: 1.35; }
+.chart-identity { min-width: 0; display: flex; align-items: center; gap: 12px; }
+.chart-heading { min-width: 0; border-left: 1px solid var(--line-strong); padding-left: 12px; }
+.chart-heading h1 { font: 400 15px/normal var(--font); margin: 0; }
+.chart-identity .brand small { display: block; color: inherit; opacity: .7; font-size: 10px; line-height: 1.3; }
+.chart-identity .brand strong { line-height: normal; }
 .chart-detail { padding: 8px 14px; margin: 0; color: var(--muted); font-size: 12px; }
 .stage { grid-template-rows: minmax(0, 1fr); }
 .stage .chart-wrap { margin: 0; border: 0; border-radius: 0; }
@@ -844,9 +845,10 @@ body.graph-fullscreen .topbar :is(.chart-identity, .top-actions) { display: none
 @media (max-width: 780px) {
   :root { --header-height: 104px; }
   .topbar { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 52px 52px; column-gap: 8px; }
-  .chart-identity { gap: 10px; }
-  .chart-heading { padding-left: 10px; }
-  .chart-heading h1 { font-size: 16px; }
+  .chart-identity { gap: 8px; }
+  .chart-heading { padding-left: 8px; }
+  .chart-heading h1 { font-size: 12px; }
+  .chart-identity .brand strong { font-size: 14px; }
   .top-actions { grid-area: 1 / 2; }
   .topbar .stage-tools { grid-area: 2 / 1 / 3 / -1; justify-content: flex-start; width: auto; }
   .chart-info-panel { position: fixed; top: var(--header-height); left: 12px; right: auto; width: min(360px, calc(100vw - 24px)); }
@@ -866,7 +868,6 @@ body.graph-fullscreen .topbar :is(.chart-identity, .top-actions) { display: none
 @media (max-width: 500px) {
   .dossier-icon { display: block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.5; }
   .dossier-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .chart-heading small { font-size: 11px; }
 }
 @media (max-width: 370px) {
   .topbar { padding-inline: 8px; }
