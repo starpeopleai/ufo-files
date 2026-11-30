@@ -6394,6 +6394,7 @@ function toggleGraphFullScreen() {
 function setMobileControls(open) {
   const button = $("#controlsButton");
   $("#builderView").classList[open ? "add" : "remove"]("controls-open");
+  if (state.catalog) requestAnimationFrame(renderGraph);
   if (!button) return;
   const label = open ? "Hide graph controls" : "Show graph controls";
   button.setAttribute("aria-expanded", String(open));
@@ -8006,4 +8007,34 @@ window.addEventListener("ufo-map-select", event => {
 });
 window.addEventListener("resize", () => { clearTimeout(window.resizeTimer); window.resizeTimer = setTimeout(renderGraph, 120); });
 
+function showFirstVisitChartHint() {
+  const cookie = "ufo_chart_picker_seen";
+  try {
+    if (document.cookie.split(";").some(entry => entry.trim() === cookie + "=1")) return;
+  } catch { /* The hint also works with cookies disabled. */ }
+  const hint = $("#pickerHint"), picker = $("#controlsButton");
+  const listeners = new AbortController();
+  function dismiss() {
+    if (hint.contains(document.activeElement)) picker.focus();
+    hint.hidden = true;
+    picker.removeAttribute("aria-describedby");
+    listeners.abort();
+  }
+  hint.hidden = false;
+  picker.setAttribute("aria-describedby", "pickerHintText");
+  try {
+    document.cookie = cookie + "=1; Path=/; Max-Age=34560000; SameSite=Lax" + (location.protocol === "https:" ? "; Secure" : "");
+  } catch { /* Dismissal still applies for this page visit. */ }
+  const options = { signal: listeners.signal };
+  $("#dismissPickerHint").addEventListener("click", dismiss, options);
+  picker.addEventListener("click", dismiss, options);
+  document.addEventListener("pointerdown", event => {
+    if (!hint.contains(event.target)) dismiss();
+  }, options);
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") dismiss();
+  }, options);
+}
+
+showFirstVisitChartHint();
 state.initialCatalogPromise = init();
