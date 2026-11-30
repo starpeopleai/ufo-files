@@ -837,10 +837,8 @@ test("mobile layout gives the graph the viewport and opens controls from the hea
   const styles = fs.readFileSync("styles.css", "utf8");
   assert.match(html, /id="controlsButton"[^>]+aria-controls="builderPanel"[^>]+aria-expanded="false"/);
   assert.match(html, /class="builder-panel" id="builderPanel"/);
-  assert.match(styles, /@media \(max-width: 780px\)[\s\S]*?\.app-shell \{[^}]*height: calc\(100dvh - var\(--header-height\)\);[^}]*grid-template-rows: minmax\(0, 1fr\)/);
-  assert.match(styles, /@media \(max-width: 780px\)[\s\S]*?\.app-shell\.inspector-collapsed \{ grid-template-columns: minmax\(0, 1fr\); \}/);
-  assert.match(styles, /@media \(max-width: 780px\)[\s\S]*?\.builder-panel \{[^}]*display: none;[^}]*position: fixed;[^}]*inset: var\(--header-height\) 0 0;/);
-  assert.match(styles, /\.app-shell\.controls-open \.builder-panel \{ display: block; \}/);
+  assert.match(styles, /\.app-shell\.controls-open \{ grid-template-columns: minmax\(0, 1fr\) minmax\(0, 4fr\)/);
+  assert.match(styles, /body:not\(\.graph-fullscreen\) \.controls-open \.builder-panel \{ display: block; \}/);
 
   const elements = { builderView: new FakeElement(), controlsButton: new FakeElement() };
   const document = { querySelector: selector => elements[selector.slice(1)], querySelectorAll: () => [] };

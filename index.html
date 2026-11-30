@@ -6,7 +6,7 @@
   <meta name="description" content="Build evidence-backed relationship graphs from the UFO Files archive.">
   <title>UFO Files — Star People</title>
   <link rel="icon" href="assets/brand/favicon.png?v=exception-1">
-  <link rel="stylesheet" href="styles.css?v=field-lockup">
+  <link rel="stylesheet" href="styles.css?v=picker-hint">
 </head>
 <body>
   <header class="topbar">
@@ -17,14 +17,20 @@
       </div>
     </div>
     <div class="stage-tools">
-      <button class="icon-button controls-button" id="controlsButton" type="button" title="Show graph controls" aria-label="Show graph controls" aria-controls="builderPanel" aria-expanded="false">
-        <svg class="controls-open-icon" viewBox="0 0 20 20" aria-hidden="true">
-          <path d="M3 5h14M3 10h14M3 15h14M7 3v4M13 8v4M8 13v4"/>
-        </svg>
-        <svg class="controls-close-icon" viewBox="0 0 20 20" aria-hidden="true">
-          <path d="M4 4l12 12M16 4L4 16"/>
-        </svg>
-      </button>
+      <div class="picker-anchor">
+        <button class="icon-button controls-button" id="controlsButton" type="button" title="Show graph controls" aria-label="Show graph controls" aria-controls="builderPanel" aria-expanded="false">
+          <svg class="controls-open-icon" viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M3 5h14M3 10h14M3 15h14M7 3v4M13 8v4M8 13v4"/>
+          </svg>
+          <svg class="controls-close-icon" viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M4 4l12 12M16 4L4 16"/>
+          </svg>
+        </button>
+        <div class="picker-hint" id="pickerHint" role="note" hidden>
+          <span id="pickerHintText">Choose a chart here.</span>
+          <button type="button" id="dismissPickerHint" aria-label="Dismiss chart hint">×</button>
+        </div>
+      </div>
       <button class="icon-button" id="resetZoom" title="Reset view" aria-label="Reset view" hidden>↺</button>
       <button class="button quiet" id="mapAnimationButton" type="button" aria-label="Play map animation" aria-pressed="false" hidden>Play</button>
       <button class="button quiet" id="solarAnimationButton" type="button" aria-label="Pause model rotation" aria-pressed="true" hidden>Pause</button>
@@ -183,7 +189,7 @@
   <script src="vendor/qrcode-generator.js" defer></script>
   <script src="whitepaper.js?v=chart-header-v1" defer></script>
   <script src="assets/field-evidence.js?v=2" defer></script>
-  <script src="app.js?v=archive-total" defer></script>
+  <script src="app.js?v=picker-hint" defer></script>
   <script>
     window.addEventListener("error", event => {
       if (event.target?.id === "globeModule") {
