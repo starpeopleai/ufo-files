@@ -6,15 +6,14 @@
   <meta name="description" content="Build evidence-backed relationship graphs from the UFO Files archive.">
   <title>UFO Files — Star People</title>
   <link rel="icon" href="assets/brand/favicon.png?v=exception-1">
-  <link rel="stylesheet" href="styles.css?v=chart-picker-first">
+  <link rel="stylesheet" href="styles.css?v=field-lockup">
 </head>
 <body>
   <header class="topbar">
     <div class="chart-identity">
-      <a class="brand" href="./" aria-label="UFO Files home"><img class="brand-logo" src="assets/logo.svg" alt=""><strong>UFO Files</strong></a>
+      <a class="brand" href="./" aria-label="UFO Files home"><img class="brand-logo" src="assets/logo.svg" alt=""><span class="brand-text"><strong>UFO Files</strong><small id="headerRecordCount" aria-live="polite"></small></span></a>
       <div class="chart-heading">
         <h1 id="graphKicker">Timeline</h1>
-        <small id="headerRecordCount" aria-live="polite"></small>
       </div>
     </div>
     <div class="stage-tools">
@@ -184,7 +183,7 @@
   <script src="vendor/qrcode-generator.js" defer></script>
   <script src="whitepaper.js?v=chart-header-v1" defer></script>
   <script src="assets/field-evidence.js?v=2" defer></script>
-  <script src="app.js?v=chart-header-v1" defer></script>
+  <script src="app.js?v=archive-total" defer></script>
   <script>
     window.addEventListener("error", event => {
       if (event.target?.id === "globeModule") {
