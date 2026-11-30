@@ -182,7 +182,9 @@ try {
   });
 
   for (const { id } of graphTypes) {
+    await page.locator("#controlsButton").click();
     await page.locator(`[data-type="${id}"]`).click();
+    await page.locator("#controlsButton").click();
     await page.waitForFunction(type => document.querySelector(`[data-type="${type}"]`)?.classList.contains("active"), id);
     if (id === "map") {
       await page.waitForFunction(() => !document.querySelector("#mapStatus")?.textContent?.startsWith("Loading"));
@@ -198,9 +200,13 @@ try {
     });
   }
 
+  await page.locator("#controlsButton").click();
   await page.locator('[data-type="scatter"]').click();
+  await page.locator("#controlsButton").click();
   for (const { id } of scatterPresets) {
+    await page.locator("#controlsButton").click();
     await page.locator("[data-preset-select]").selectOption(id);
+    await page.locator("#controlsButton").click();
     await page.waitForFunction(presetId => document.querySelector("[data-preset-select]")?.value === presetId, id);
     await page.waitForFunction(() => !document.querySelector("#toast")?.classList.contains("show"));
     await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));

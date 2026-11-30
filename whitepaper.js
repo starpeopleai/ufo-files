@@ -23,6 +23,7 @@ window.renderWhitepaper = async function(root = document, options = {}) {
     target.scrollIntoView({block: 'start'});
     target.setAttribute('tabindex', '-1'); target.focus({preventScroll: true});
   }
+  let sourceCount;
   async function render() {
     const response = await fetch('data/whitepaper.json', {cache: 'no-cache'});
     if (!response.ok) throw new Error('Research data could not be loaded.');
@@ -32,6 +33,7 @@ window.renderWhitepaper = async function(root = document, options = {}) {
     const citationIds = [...new Set(sentences.flatMap(sentence => [...sentence.citations, ...(sentence.contextCitations || [])]))];
     const evidenceNumbers = new Map(citationIds.map((id, i) => [id, i + 1]));
     const sourceNumbers = new Map(Object.keys(paper.sources).map((id, i) => [id, i + 1]));
+    sourceCount = sourceNumbers.size;
     find('footer-version').textContent = `${paper.id} · v${paper.version}`;
     for (const chapter of paper.chapters) {
       if (chapter.caseStudy?.order === 1) find('contents').append(link('Case studies', '#case-studies', 'eyebrow'));
@@ -187,6 +189,6 @@ window.renderWhitepaper = async function(root = document, options = {}) {
     anchor.dataset.paperAnchor = anchor.getAttribute('href').slice(1);
     anchor.href = options.url(anchor.dataset.paperAnchor);
   });
-  return { revealTarget };
+  return { revealTarget, sourceCount };
 };
 if (document.getElementById('paper')) window.renderWhitepaper().catch(() => {});
