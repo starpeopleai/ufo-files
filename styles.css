@@ -860,3 +860,17 @@ body.graph-fullscreen .topbar :is(.chart-identity, .top-actions) { display: none
   .app-shell.controls-open .builder-panel { display: block; }
   .inspector { right: 0; width: 290px; }
 }
+
+.chart-identity .brand { flex: none; white-space: nowrap; }
+.dossier-icon { display: none; }
+@media (max-width: 500px) {
+  .dossier-icon { display: block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+  .dossier-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .chart-heading small { font-size: 11px; }
+}
+@media (max-width: 370px) {
+  .topbar { padding-inline: 8px; }
+  .topbar .stage-tools { gap: 4px; }
+  .stage-tools .button { padding-inline: 8px; }
+  .chart-identity .brand { gap: 5px; }
+}

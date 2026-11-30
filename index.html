@@ -6,18 +6,26 @@
   <meta name="description" content="Build evidence-backed relationship graphs from the UFO Files archive.">
   <title>UFO Files — Star People</title>
   <link rel="icon" href="assets/brand/favicon.png?v=exception-1">
-  <link rel="stylesheet" href="styles.css?v=chart-header-v1">
+  <link rel="stylesheet" href="styles.css?v=chart-picker-first">
 </head>
 <body>
   <header class="topbar">
     <div class="chart-identity">
-      <a class="brand" href="./" aria-label="UFO Files home"><img class="brand-logo" src="assets/logo.svg" alt="UFO Files"></a>
+      <a class="brand" href="./" aria-label="UFO Files home"><img class="brand-logo" src="assets/logo.svg" alt=""><strong>UFO Files</strong></a>
       <div class="chart-heading">
         <h1 id="graphKicker">Timeline</h1>
         <small id="headerRecordCount" aria-live="polite"></small>
       </div>
     </div>
     <div class="stage-tools">
+      <button class="icon-button controls-button" id="controlsButton" type="button" title="Show graph controls" aria-label="Show graph controls" aria-controls="builderPanel" aria-expanded="false">
+        <svg class="controls-open-icon" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M3 5h14M3 10h14M3 15h14M7 3v4M13 8v4M8 13v4"/>
+        </svg>
+        <svg class="controls-close-icon" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M4 4l12 12M16 4L4 16"/>
+        </svg>
+      </button>
       <button class="icon-button" id="resetZoom" title="Reset view" aria-label="Reset view" hidden>↺</button>
       <button class="button quiet" id="mapAnimationButton" type="button" aria-label="Play map animation" aria-pressed="false" hidden>Play</button>
       <button class="button quiet" id="solarAnimationButton" type="button" aria-label="Pause model rotation" aria-pressed="true" hidden>Pause</button>
@@ -44,15 +52,7 @@
       </button>
     </div>
     <div class="top-actions">
-      <button class="icon-button controls-button" id="controlsButton" type="button" title="Show graph controls" aria-label="Show graph controls" aria-controls="builderPanel" aria-expanded="false">
-        <svg class="controls-open-icon" viewBox="0 0 20 20" aria-hidden="true">
-          <path d="M3 5h14M3 10h14M3 15h14M7 3v4M13 8v4M8 13v4"/>
-        </svg>
-        <svg class="controls-close-icon" viewBox="0 0 20 20" aria-hidden="true">
-          <path d="M4 4l12 12M16 4L4 16"/>
-        </svg>
-      </button>
-      <button class="button quiet" id="dossierButton" type="button">Case dossier <span id="dossierCount">0</span></button>
+      <button class="button quiet" id="dossierButton" type="button" title="Case dossier"><svg class="dossier-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h6l2 2h8v9H2z"/></svg><span class="dossier-label">Case dossier</span> <span id="dossierCount">0</span></button>
       <button class="button quiet" id="shareButton">Copy link</button>
       <button class="button primary" id="saveButton">Save view</button>
     </div>
