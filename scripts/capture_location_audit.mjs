@@ -39,7 +39,9 @@ try {
     const response = await page.goto(baseURL, { waitUntil: "networkidle" });
     if (!response?.ok()) throw new Error(`Graph builder returned ${response?.status() || "no response"}`);
     await page.locator("#loadingState").waitFor({ state: "detached" });
+    await page.locator("#controlsButton").click();
     await page.locator('[data-type="map"]').click();
+    await page.locator("#controlsButton").click();
     await page.waitForFunction(() => Boolean(window.ufoGlobe) && !document.querySelector("#mapStatus")?.textContent?.startsWith("Loading"));
     if (await page.locator("#control-labels").inputValue() !== "top") {
       throw new Error("Map screenshots must retain the default Most important label setting");
