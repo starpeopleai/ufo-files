@@ -5,11 +5,11 @@
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "ceb2d98a3261e7ca36411e7f1c55b7e76243682c"
+    "revision": "dc0da754d7a263219d5c004a9c2692fb9a73a5ca"
   },
-  "count": 8360,
-  "totalCount": 8360,
-  "shownCount": 8360,
+  "count": 8364,
+  "totalCount": 8364,
+  "shownCount": 8364,
   "candidates": [
     {
       "category": "organization",
@@ -222,12 +222,12 @@
     {
       "category": "organization",
       "left": {
-        "name": "THE GRILL FLAME SCIENTIFIC EVALUATION COMMITTEE",
-        "mentions": 12,
-        "documentCount": 7
+        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 16,
+        "documentCount": 16
       },
       "right": {
-        "name": "THE GRILLFLAME SCIENTIFIC EVALUATION COMMITTEE",
+        "name": "RADIO AND ELECTR ICAL ENGINEERING DIVISION",
         "mentions": 2,
         "documentCount": 2
       },
@@ -238,12 +238,12 @@
     {
       "category": "organization",
       "left": {
-        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 11,
-        "documentCount": 11
+        "name": "THE GRILL FLAME SCIENTIFIC EVALUATION COMMITTEE",
+        "mentions": 12,
+        "documentCount": 7
       },
       "right": {
-        "name": "RADIO AND ELECTR ICAL ENGINEERING DIVISION",
+        "name": "THE GRILLFLAME SCIENTIFIC EVALUATION COMMITTEE",
         "mentions": 2,
         "documentCount": 2
       },
@@ -1135,8 +1135,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National IDefence",
@@ -1151,8 +1151,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "DEPARTMENT OF NATI ONAL DEFENCE",
@@ -1294,6 +1294,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 24,
+        "documentCount": 24
+      },
+      "right": {
+        "name": "ELECTRICAL ENG INEERING DIVISION",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.984,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "University Press of Mississippi",
         "mentions": 14,
         "documentCount": 8
@@ -1311,24 +1327,8 @@
       "category": "organization",
       "left": {
         "name": "ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 20,
-        "documentCount": 20
-      },
-      "right": {
-        "name": "ELECTRICAL ENG INEERING DIVISION",
-        "mentions": 3,
-        "documentCount": 3
-      },
-      "similarity": 0.984,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 20,
-        "documentCount": 20
+        "mentions": 24,
+        "documentCount": 24
       },
       "right": {
         "name": "ELECTRICAL ENGINEERI NG DIVISION",
@@ -2015,8 +2015,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligence Agency",
-        "mentions": 16461,
-        "documentCount": 6923
+        "mentions": 16462,
+        "documentCount": 6924
       },
       "right": {
         "name": "DEF-ENSE INTELLIGENCE AGENCY",
@@ -4095,8 +4095,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Transport",
-        "mentions": 384,
-        "documentCount": 226
+        "mentions": 386,
+        "documentCount": 228
       },
       "right": {
         "name": "DEPARTMENT OF TRAN SPORT",
@@ -4111,8 +4111,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Transport",
-        "mentions": 384,
-        "documentCount": 226
+        "mentions": 386,
+        "documentCount": 228
       },
       "right": {
         "name": "Department of Transports",
@@ -5599,8 +5599,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 12120,
-        "documentCount": 4454
+        "mentions": 12121,
+        "documentCount": 4455
       },
       "right": {
         "name": "Department of Denfense",
@@ -5855,8 +5855,8 @@
       "category": "location",
       "left": {
         "name": "Mountain Standard Time",
-        "mentions": 55,
-        "documentCount": 47
+        "mentions": 56,
+        "documentCount": 48
       },
       "right": {
         "name": "MOUNTAIN STANDARD TIM",
@@ -6116,8 +6116,8 @@
       },
       "right": {
         "name": "Bureau of Circulation",
-        "mentions": 7,
-        "documentCount": 3
+        "mentions": 8,
+        "documentCount": 4
       },
       "similarity": 0.977,
       "reason": "similar name",
@@ -7036,6 +7036,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 16,
+        "documentCount": 16
+      },
+      "right": {
+        "name": "RADJO AND ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.976,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of In",
@@ -7062,22 +7078,6 @@
         "name": "University of London Council for Phychical",
         "mentions": 6,
         "documentCount": 6
-      },
-      "similarity": 0.976,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 11,
-        "documentCount": 11
-      },
-      "right": {
-        "name": "RADJO AND ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.976,
       "reason": "similar name",
@@ -13870,14 +13870,14 @@
     {
       "category": "organization",
       "left": {
-        "name": "Air Technical Intelligence Cntr",
-        "mentions": 2,
-        "documentCount": 2
+        "name": "ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 24,
+        "documentCount": 24
       },
       "right": {
-        "name": "Air Technical Intelligence Conter",
-        "mentions": 22,
-        "documentCount": 22
+        "name": "ELECTRI CAL ENG INEERING DIVISION",
+        "mentions": 2,
+        "documentCount": 2
       },
       "similarity": 0.969,
       "reason": "similar name",
@@ -13886,14 +13886,14 @@
     {
       "category": "organization",
       "left": {
-        "name": "ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 20,
-        "documentCount": 20
-      },
-      "right": {
-        "name": "ELECTRI CAL ENG INEERING DIVISION",
+        "name": "Air Technical Intelligence Cntr",
         "mentions": 2,
         "documentCount": 2
+      },
+      "right": {
+        "name": "Air Technical Intelligence Conter",
+        "mentions": 22,
+        "documentCount": 22
       },
       "similarity": 0.969,
       "reason": "similar name",
@@ -16124,6 +16124,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "Airport Manager",
+        "mentions": 28,
+        "documentCount": 26
+      },
+      "right": {
+        "name": "Airport Managers",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.968,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Thomas Winerton",
@@ -16198,22 +16214,6 @@
         "name": "Directorate of Public Relatione",
         "mentions": 4,
         "documentCount": 4
-      },
-      "similarity": 0.968,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "Airport Manager",
-        "mentions": 27,
-        "documentCount": 25
-      },
-      "right": {
-        "name": "Airport Managers",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.968,
       "reason": "similar name",
@@ -16324,6 +16324,22 @@
       },
       "right": {
         "name": "Committee for the Scientitic In",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.968,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
+        "name": "ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 24,
+        "documentCount": 24
+      },
+      "right": {
+        "name": "ELEcrRICAL ENGINEERING DIVISION",
         "mentions": 2,
         "documentCount": 2
       },
@@ -16470,22 +16486,6 @@
         "name": "Michael Phillip",
         "mentions": 16,
         "documentCount": 10
-      },
-      "similarity": 0.968,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 20,
-        "documentCount": 20
-      },
-      "right": {
-        "name": "ELEcrRICAL ENGINEERING DIVISION",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.968,
       "reason": "similar name",
@@ -18468,8 +18468,8 @@
       },
       "right": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "similarity": 0.967,
       "reason": "similar name",
@@ -18479,8 +18479,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Notional Defence",
@@ -18495,8 +18495,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Nationel Defence",
@@ -18511,8 +18511,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Rational Defence",
@@ -18527,8 +18527,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National Defenee",
@@ -18543,8 +18543,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National Defencs",
@@ -18559,8 +18559,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "DEPARTMENT OF NATIONAL DEPENCE",
@@ -18575,8 +18575,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National Qefence",
@@ -18591,8 +18591,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National Defenca",
@@ -18607,8 +18607,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Nationai Defence",
@@ -27804,6 +27804,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "ENGINEERING DIVISION OTTAWA",
+        "mentions": 6,
+        "documentCount": 6
+      },
+      "right": {
+        "name": "ENGINERRING DIVISION OTTAWA",
+        "mentions": 5,
+        "documentCount": 2
+      },
+      "similarity": 0.963,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "program",
       "left": {
         "name": "Project Riese",
@@ -28108,15 +28124,15 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
-      "category": "organization",
+      "category": "location",
       "left": {
-        "name": "ENGINEERING DIVISION OTTAWA",
-        "mentions": 4,
-        "documentCount": 4
+        "name": "ST JOHN RIVER",
+        "mentions": 7,
+        "documentCount": 7
       },
       "right": {
-        "name": "ENGINERRING DIVISION OTTAWA",
-        "mentions": 5,
+        "name": "St Johns River",
+        "mentions": 2,
         "documentCount": 2
       },
       "similarity": 0.963,
@@ -28580,22 +28596,6 @@
       },
       "right": {
         "name": "National Institute of Ment",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.963,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "ST JOHN RIVER",
-        "mentions": 5,
-        "documentCount": 5
-      },
-      "right": {
-        "name": "St Johns River",
         "mentions": 2,
         "documentCount": 2
       },
@@ -30431,8 +30431,8 @@
       "category": "person",
       "left": {
         "name": "David Clarke",
-        "mentions": 1551,
-        "documentCount": 382
+        "mentions": 1552,
+        "documentCount": 383
       },
       "right": {
         "name": "David Clarkes",
@@ -38212,8 +38212,8 @@
       },
       "right": {
         "name": "David Clarke",
-        "mentions": 1551,
-        "documentCount": 382
+        "mentions": 1552,
+        "documentCount": 383
       },
       "similarity": 0.957,
       "reason": "similar name",
@@ -38815,8 +38815,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Transport",
-        "mentions": 384,
-        "documentCount": 226
+        "mentions": 386,
+        "documentCount": 228
       },
       "right": {
         "name": "Department of Traneport",
@@ -38831,8 +38831,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Transport",
-        "mentions": 384,
-        "documentCount": 226
+        "mentions": 386,
+        "documentCount": 228
       },
       "right": {
         "name": "Department of Tronsport",
@@ -38847,8 +38847,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Transport",
-        "mentions": 384,
-        "documentCount": 226
+        "mentions": 386,
+        "documentCount": 228
       },
       "right": {
         "name": "Department of Trancport",
@@ -42012,6 +42012,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "IN THIS AREA",
+        "mentions": 16,
+        "documentCount": 16
+      },
+      "right": {
+        "name": "IN HIS AREA",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.957,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Invest",
@@ -44604,6 +44620,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "Lake Airport",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "Lae Airport",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.957,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Michael Link",
@@ -44948,22 +44980,6 @@
       },
       "right": {
         "name": "Animus Valley Institute",
-        "mentions": 3,
-        "documentCount": 3
-      },
-      "similarity": 0.957,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "Lake Airport",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "right": {
-        "name": "Lae Airport",
         "mentions": 3,
         "documentCount": 3
       },
@@ -47743,8 +47759,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 12120,
-        "documentCount": 4454
+        "mentions": 12121,
+        "documentCount": 4455
       },
       "right": {
         "name": "Department of De-ense",
@@ -47759,8 +47775,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 12120,
-        "documentCount": 4454
+        "mentions": 12121,
+        "documentCount": 4455
       },
       "right": {
         "name": "Department of Derense",
@@ -48287,8 +48303,8 @@
       "category": "organization",
       "left": {
         "name": "Engineering Division",
-        "mentions": 69,
-        "documentCount": 60
+        "mentions": 74,
+        "documentCount": 65
       },
       "right": {
         "name": "Engineering Division T-",
@@ -49951,8 +49967,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National Deferice",
@@ -49967,8 +49983,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National Defenctt",
@@ -50438,6 +50454,22 @@
         "name": "National Organization of Women",
         "mentions": 3,
         "documentCount": 3
+      },
+      "similarity": 0.951,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
+        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 16,
+        "documentCount": 16
+      },
+      "right": {
+        "name": "RADIO AND ILICTRICAL ENGINEERING DIVISION",
+        "mentions": 2,
+        "documentCount": 2
       },
       "similarity": 0.951,
       "reason": "similar name",
@@ -50982,22 +51014,6 @@
         "name": "Weight-Patterson Air Force Base",
         "mentions": 6,
         "documentCount": 6
-      },
-      "similarity": 0.951,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 11,
-        "documentCount": 11
-      },
-      "right": {
-        "name": "RADIO AND ILICTRICAL ENGINEERING DIVISION",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.951,
       "reason": "similar name",
@@ -52767,8 +52783,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 12120,
-        "documentCount": 4454
+        "mentions": 12121,
+        "documentCount": 4455
       },
       "right": {
         "name": "Department of Defen",
@@ -52783,8 +52799,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Energy",
-        "mentions": 7151,
-        "documentCount": 3029
+        "mentions": 7153,
+        "documentCount": 3030
       },
       "right": {
         "name": "Department of Engery",
@@ -53036,6 +53052,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "Engineering Division",
+        "mentions": 74,
+        "documentCount": 65
+      },
+      "right": {
+        "name": "ENGINiERING DIVISION",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.95,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "José Antonio Caravaca",
@@ -53046,22 +53078,6 @@
         "name": "José Antonio Carava",
         "mentions": 3,
         "documentCount": 3
-      },
-      "similarity": 0.95,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "Engineering Division",
-        "mentions": 69,
-        "documentCount": 60
-      },
-      "right": {
-        "name": "ENGINiERING DIVISION",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.95,
       "reason": "similar name",
@@ -54415,8 +54431,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of NaUonal Defence",
@@ -54431,8 +54447,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National Defenr",
@@ -54636,6 +54652,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 16,
+        "documentCount": 16
+      },
+      "right": {
+        "name": "Radio & Electrical Engineering DiVision",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "similarity": 0.949,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "book",
       "left": {
         "name": "Shockingly Close to the Truth",
@@ -54678,22 +54710,6 @@
         "name": "Institute for Integral Studies",
         "mentions": 2,
         "documentCount": 2
-      },
-      "similarity": 0.949,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 11,
-        "documentCount": 11
-      },
-      "right": {
-        "name": "Radio & Electrical Engineering DiVision",
-        "mentions": 3,
-        "documentCount": 3
       },
       "similarity": 0.949,
       "reason": "similar name",
@@ -55199,8 +55215,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department National Defence",
@@ -55215,8 +55231,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National Defe",
@@ -60110,6 +60126,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "Institute of Heart",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Institute of Earth",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.944,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "University of Stars",
         "mentions": 2,
         "documentCount": 2
@@ -60476,6 +60508,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 16,
+        "documentCount": 16
+      },
+      "right": {
+        "name": "Radio and Electrical Engineering Division PILl",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.943,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "PASSAGE EROM SO CAL OP AREA",
@@ -60566,22 +60614,6 @@
         "name": "Department of National Doff",
         "mentions": 3,
         "documentCount": 3
-      },
-      "similarity": 0.943,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 11,
-        "documentCount": 11
-      },
-      "right": {
-        "name": "Radio and Electrical Engineering Division PILl",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.943,
       "reason": "similar name",
@@ -64686,6 +64718,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "Institute of Ear",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Institute of Earth",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.941,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "Directar of Intelligence",
         "mentions": 2,
         "documentCount": 2
@@ -66750,6 +66798,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "University of Vancouver",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "UNIVERSITY OF BC VANCOUVER",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.939,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "University of Californiao",
         "mentions": 2,
         "documentCount": 2
@@ -67135,8 +67199,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National DefenceJ RG",
@@ -72766,6 +72830,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "Radio & Electrical Engineering DiVision",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "right": {
+        "name": "RADIO AND ELECTR ICAL ENGINEERING DIVISION",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.937,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "ASSISTANT CHIEF OF STAFF INTELLIGENCE HDQS",
         "mentions": 2,
         "documentCount": 2
@@ -72788,22 +72868,6 @@
       },
       "right": {
         "name": "COMDR AIR TECH INTELLIGENCE CENIER WRIGHT",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.937,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "Radio & Electrical Engineering DiVision",
-        "mentions": 3,
-        "documentCount": 3
-      },
-      "right": {
-        "name": "RADIO AND ELECTR ICAL ENGINEERING DIVISION",
         "mentions": 2,
         "documentCount": 2
       },
@@ -72895,8 +72959,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Transport",
-        "mentions": 384,
-        "documentCount": 226
+        "mentions": 386,
+        "documentCount": 228
       },
       "right": {
         "name": "Department of Transporis",
@@ -74972,6 +75036,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 24,
+        "documentCount": 24
+      },
+      "right": {
+        "name": "ELECTRICAL INGlNEERING DIVISION",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.935,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Wright-Fatterson Air Force Base",
@@ -75318,22 +75398,6 @@
         "name": "WRIGHT-PATTERBON AIR FORCE BASE",
         "mentions": 4,
         "documentCount": 4
-      },
-      "similarity": 0.935,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 20,
-        "documentCount": 20
-      },
-      "right": {
-        "name": "ELECTRICAL INGlNEERING DIVISION",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.935,
       "reason": "similar name",
@@ -83967,8 +84031,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Netlonal Defence",
@@ -83983,8 +84047,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Natlonel Defence",
@@ -83999,8 +84063,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Natldnal Defence",
@@ -84015,8 +84079,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Nltlonal Defence",
@@ -84031,8 +84095,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Nttlonal Defence",
@@ -84047,8 +84111,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National Defenoa",
@@ -84063,8 +84127,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Nitlonal Defence",
@@ -84079,8 +84143,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Natlondl Defence",
@@ -84095,8 +84159,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Nallonal Defence",
@@ -84111,8 +84175,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National Oefende",
@@ -84127,8 +84191,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of Netjonal Defence",
@@ -84303,8 +84367,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Transport",
-        "mentions": 384,
-        "documentCount": 226
+        "mentions": 386,
+        "documentCount": 228
       },
       "right": {
         "name": "Department of Tramport",
@@ -84319,8 +84383,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Transport",
-        "mentions": 384,
-        "documentCount": 226
+        "mentions": 386,
+        "documentCount": 228
       },
       "right": {
         "name": "Department of Transpon",
@@ -94044,6 +94108,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "government_agency",
+      "left": {
+        "name": "Bureau of Circulation",
+        "mentions": 8,
+        "documentCount": 4
+      },
+      "right": {
+        "name": "Bureau of Circalations",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.93,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Andrew Air Force Base",
@@ -94166,22 +94246,6 @@
         "name": "Bureau of Jleteorology",
         "mentions": 3,
         "documentCount": 3
-      },
-      "similarity": 0.93,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "government_agency",
-      "left": {
-        "name": "Bureau of Circulation",
-        "mentions": 7,
-        "documentCount": 3
-      },
-      "right": {
-        "name": "Bureau of Circalations",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.93,
       "reason": "similar name",
@@ -95791,8 +95855,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of National Defence",
-        "mentions": 680,
-        "documentCount": 207
+        "mentions": 682,
+        "documentCount": 209
       },
       "right": {
         "name": "Department of National Def",
@@ -104236,6 +104300,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 16,
+        "documentCount": 16
+      },
+      "right": {
+        "name": "RADIO AND ELECTRICAL EHOINEERINO DIVISION",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.927,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Force Air Force Base",
@@ -104356,22 +104436,6 @@
       },
       "right": {
         "name": "Institute for Physics",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.927,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "RADIO AND ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 11,
-        "documentCount": 11
-      },
-      "right": {
-        "name": "RADIO AND ELECTRICAL EHOINEERINO DIVISION",
         "mentions": 2,
         "documentCount": 2
       },
@@ -106302,6 +106366,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "ENGINEERING DIVISION OTTAWA",
+        "mentions": 6,
+        "documentCount": 6
+      },
+      "right": {
+        "name": "ENIINEERINI DIVISION OTTAWA",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.926,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "Aotg Chief of Intelligence",
         "mentions": 2,
         "documentCount": 2
@@ -106996,22 +107076,6 @@
       },
       "right": {
         "name": "PUBLIC INPORMATION DIVISION",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.926,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "ENGINEERING DIVISION OTTAWA",
-        "mentions": 4,
-        "documentCount": 4
-      },
-      "right": {
-        "name": "ENIINEERINI DIVISION OTTAWA",
         "mentions": 2,
         "documentCount": 2
       },
@@ -108735,8 +108799,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 12120,
-        "documentCount": 4454
+        "mentions": 12121,
+        "documentCount": 4455
       },
       "right": {
         "name": "Department of Defe",
@@ -119646,6 +119710,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "Radio & Electrical Engineering DiVision",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "right": {
+        "name": "RADJO AND ELECTRICAL ENGINEERING DIVISION",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.923,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "RINO DIVISION",
         "mentions": 4,
         "documentCount": 4
@@ -120198,22 +120278,6 @@
         "name": "DEPARTMENT OF THE AR PORCE",
         "mentions": 3,
         "documentCount": 3
-      },
-      "similarity": 0.923,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "Radio & Electrical Engineering DiVision",
-        "mentions": 3,
-        "documentCount": 3
-      },
-      "right": {
-        "name": "RADJO AND ELECTRICAL ENGINEERING DIVISION",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.923,
       "reason": "similar name",
