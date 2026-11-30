@@ -685,7 +685,7 @@ test("Significant People renders people rather than collections in Bars", () => 
   assert.equal(vm.runInContext("state.config.aggregation", context), "entity");
 });
 
-test("all view legend and metadata live beside fullscreen in the stage toolbar", () => {
+test("all view legend and metadata live beside fullscreen in the app header", () => {
   const styles = fs.readFileSync("styles.css", "utf8");
   const html = fs.readFileSync("index.html", "utf8");
   const infoRule = styles.match(/(?:^|\n)\.chart-info \{([^}]+)\}/)?.[1] || "";
@@ -694,16 +694,18 @@ test("all view legend and metadata live beside fullscreen in the stage toolbar",
   assert.match(infoRule, /position:\s*relative/);
   assert.match(html, /id="exportButton"[\s\S]*<details class="chart-info" id="chartInfo">[\s\S]*<\/details>\s*<button class="icon-button fullscreen-button"/);
   assert.match(html, /<div class="chart-info-panel">[\s\S]*<div class="legend" id="legend"><\/div>[\s\S]*<footer class="stage-footer">[\s\S]*id="resultSummary"[\s\S]*id="policySummary"/);
-  assert.match(html, /id="graphKicker">Timeline<[\s\S]*id="graphTitle"[^>]*>Event Sequence</);
+  const header = html.match(/<header class="topbar">([\s\S]*?)<\/header>/)[1];
+  for (const id of ["graphKicker", "headerRecordCount", "exportButton", "chartInfo", "fullScreenButton"]) assert.ok(header.includes(`id="${id}"`));
+  assert.ok(header.includes('src="assets/logo.svg"'));
+  assert.match(header, /id="graphKicker">Timeline</);
   assert.doesNotMatch(html, /<\/div>\s*<div class="legend" id="legend"><\/div>\s*<footer class="stage-footer">/);
   assert.match(legendRule, /justify-content:\s*flex-start/);
 });
 
-test("chart bottom gutter matches its responsive side gutters", () => {
+test("all views use the entire stage for the chart", () => {
   const styles = fs.readFileSync("styles.css", "utf8");
-  assert.match(styles, /\.chart-wrap \{[^}]*margin: 0 20px 20px/);
-  assert.match(styles, /@media \(max-width: 780px\)[\s\S]*\.chart-wrap \{ margin: 0 10px 10px;/);
-  assert.match(styles, /body\.graph-fullscreen \.chart-wrap \{ margin: 0;/);
+  assert.match(styles, /\.stage \.chart-wrap \{ margin: 0; border: 0; border-radius: 0;/);
+  assert.match(styles, /\.stage \{ grid-template-rows: minmax\(0, 1fr\);/);
 });
 
 test("chart information panel anchors to fullscreen at narrow mobile widths", () => {

@@ -6,13 +6,43 @@
   <meta name="description" content="Build evidence-backed relationship graphs from the UFO Files archive.">
   <title>UFO Files — Star People</title>
   <link rel="icon" href="assets/brand/favicon.png?v=exception-1">
-  <link rel="stylesheet" href="styles.css?v=quiet-headings-v1">
+  <link rel="stylesheet" href="styles.css?v=chart-header-v1">
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="./">
-      <span><strong>UFO Files</strong><small>by starpeople.ai</small></span>
-    </a>
+    <div class="chart-identity">
+      <a class="brand" href="./" aria-label="UFO Files home"><img class="brand-logo" src="assets/logo.svg" alt="UFO Files"></a>
+      <div class="chart-heading">
+        <h1 id="graphKicker">Timeline</h1>
+        <small id="headerRecordCount" aria-live="polite"></small>
+      </div>
+    </div>
+    <div class="stage-tools">
+      <button class="icon-button" id="resetZoom" title="Reset view" aria-label="Reset view" hidden>↺</button>
+      <button class="button quiet" id="mapAnimationButton" type="button" aria-label="Play map animation" aria-pressed="false" hidden>Play</button>
+      <button class="button quiet" id="solarAnimationButton" type="button" aria-label="Pause model rotation" aria-pressed="true" hidden>Pause</button>
+      <button class="button quiet" id="exportButton">Export PDF</button>
+      <details class="chart-info" id="chartInfo">
+        <summary aria-label="View chart information" title="View chart information"><span aria-hidden="true">i</span></summary>
+        <div class="chart-info-panel">
+          <strong class="chart-info-title" id="graphTitle" contenteditable="true" spellcheck="false" aria-label="Custom view title">Event Sequence</strong>
+          <p class="chart-detail" id="graphSubtitle"></p>
+          <div class="legend" id="legend"></div>
+          <footer class="stage-footer">
+            <span id="resultSummary">Preparing graph…</span>
+            <span id="policySummary">Evidence rules loading…</span>
+          </footer>
+        </div>
+      </details>
+      <button class="icon-button fullscreen-button" id="fullScreenButton" type="button" title="View full screen" aria-label="View full screen" aria-pressed="false">
+        <svg class="fullscreen-expand-icon" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M8 3H3v5M12 3h5v5M8 17H3v-5M12 17h5v-5"/>
+        </svg>
+        <svg class="fullscreen-collapse-icon" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M3 8h5V3M17 8h-5V3M3 12h5v5M17 12h-5v5"/>
+        </svg>
+      </button>
+    </div>
     <div class="top-actions">
       <button class="icon-button controls-button" id="controlsButton" type="button" title="Show graph controls" aria-label="Show graph controls" aria-controls="builderPanel" aria-expanded="false">
         <svg class="controls-open-icon" viewBox="0 0 20 20" aria-hidden="true">
@@ -70,47 +100,15 @@
     </aside>
 
     <section class="stage" aria-label="View preview">
-      <header class="stage-header">
-        <div>
-          <p class="eyebrow" id="graphKicker">Timeline</p>
-          <h2 id="graphTitle" contenteditable="true" spellcheck="false">Event Sequence</h2>
-          <p id="graphSubtitle">Source document count loading…</p>
-        </div>
-        <div class="stage-tools">
-          <button class="icon-button" id="resetZoom" title="Reset view" aria-label="Reset view" hidden>↺</button>
-          <button class="button quiet" id="mapAnimationButton" type="button" aria-label="Play map animation" aria-pressed="false" hidden>Play</button>
-          <button class="button quiet" id="solarAnimationButton" type="button" aria-label="Pause model rotation" aria-pressed="true" hidden>Pause</button>
-          <button class="button quiet" id="exportButton">Export PDF</button>
-          <details class="chart-info" id="chartInfo">
-            <summary aria-label="View chart information" title="View chart information"><span aria-hidden="true">i</span></summary>
-            <div class="chart-info-panel">
-              <strong class="chart-info-title">View information</strong>
-              <div class="legend" id="legend"></div>
-              <footer class="stage-footer">
-                <span id="resultSummary">Preparing graph…</span>
-                <span id="policySummary">Evidence rules loading…</span>
-              </footer>
-            </div>
-          </details>
-          <button class="icon-button fullscreen-button" id="fullScreenButton" type="button" title="View full screen" aria-label="View full screen" aria-pressed="false">
-            <svg class="fullscreen-expand-icon" viewBox="0 0 20 20" aria-hidden="true">
-              <path d="M8 3H3v5M12 3h5v5M8 17H3v-5M12 17h5v-5"/>
-            </svg>
-            <svg class="fullscreen-collapse-icon" viewBox="0 0 20 20" aria-hidden="true">
-              <path d="M3 8h5V3M17 8h-5V3M3 12h5v5M17 12h-5v5"/>
-            </svg>
-          </button>
-        </div>
-      </header>
       <div class="chart-wrap" id="chartWrap">
         <div class="loading" id="loadingState"><span></span>Reading local catalog…</div>
-        <svg id="chart" role="img" aria-labelledby="graphTitle graphSubtitle"></svg>
-        <div id="mapView" class="map-view" role="img" aria-labelledby="graphTitle graphSubtitle" hidden>
+        <svg id="chart" role="img" aria-labelledby="graphKicker headerRecordCount"></svg>
+        <div id="mapView" class="map-view" role="img" aria-labelledby="graphKicker headerRecordCount" hidden>
           <canvas id="globeCanvas" tabindex="0" aria-label="Interactive Earth and Moon map. Animation starts paused; use Play to start the time-compressed, synchronously rotating Moon orbit. Drag or use arrow keys to rotate the Earth and Moon together; scroll or use plus and minus to zoom."></canvas>
           <div id="globeLabels" class="globe-labels" aria-hidden="true"></div>
           <span id="mapStatus" class="map-status">Loading country map…</span>
         </div>
-        <div id="solarView" class="solar-view" role="group" aria-labelledby="graphTitle graphSubtitle" hidden>
+        <div id="solarView" class="solar-view" role="group" aria-labelledby="graphKicker headerRecordCount" hidden>
           <canvas id="solarCanvas" tabindex="0" aria-label="Interactive Milky Way structure map and three-dimensional local astronomical view. The model rotates automatically unless reduced motion is enabled; use Pause or Play to control it. Drag to orbit, scroll to zoom, hover a local node to identify it, or select a node to inspect its measurements and corpus evidence."></canvas>
           <svg id="solarLeaders" class="solar-leaders" aria-hidden="true"></svg>
           <div id="solarLabels" class="solar-labels" aria-hidden="true"></div>
@@ -119,7 +117,7 @@
           <span id="solarStatus" class="map-status">Loading astronomical model…</span>
         </div>
         <section id="whitepaperView" aria-label="Cited documentary whitepaper" hidden></section>
-        <div id="tableView" class="table-view" aria-labelledby="graphTitle graphSubtitle" hidden></div>
+        <div id="tableView" class="table-view" aria-labelledby="graphKicker headerRecordCount" hidden></div>
         <div class="chart-empty" id="emptyState" hidden>No records match these settings.</div>
       </div>
     </section>
@@ -184,9 +182,9 @@
   <script src="vendor/jspdf.umd.min.js" defer></script>
   <script src="vendor/svg2pdf.umd.min.js" defer></script>
   <script src="vendor/qrcode-generator.js" defer></script>
-  <script src="whitepaper.js?v=historical-context-v1" defer></script>
+  <script src="whitepaper.js?v=chart-header-v1" defer></script>
   <script src="assets/field-evidence.js?v=2" defer></script>
-  <script src="app.js?v=sighting-node-means-v1" defer></script>
+  <script src="app.js?v=chart-header-v1" defer></script>
   <script>
     window.addEventListener("error", event => {
       if (event.target?.id === "globeModule") {

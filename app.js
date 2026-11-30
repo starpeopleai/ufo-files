@@ -1800,7 +1800,7 @@ function renderSolar() {
       ? `<span class="legend-item"><i style="background:#111;opacity:.55"></i>Gaia observed-source density</span>`
       : `<span class="legend-item"><i style="background:#222;opacity:.62"></i>Hou–Han H II region</span><span class="legend-item"><i style="background:#777;opacity:.5"></i>Hou–Han molecular cloud</span><span class="legend-item"><i style="background:#000"></i>Hou–Han methanol maser</span><span class="legend-item"><i style="background:transparent;border:1.5px solid #111"></i>Reid VLBI parallax anchor</span><span class="legend-item"><i style="height:1px;background:#111;opacity:.48"></i>Published logarithmic-arm fit</span><span class="legend-item"><i style="background:#333"></i>Fixed-position corpus target · 100 mentions = 20 px · 1,000+ = 50 px</span><span class="legend-item"><i style="background:#111"></i>Solar System entities · shared Sun-location marker</span>`) + accounting;
   const targetCount = state.catalog.astronomy?.targets?.length || 0;
-  setSummary(hillFishActive ? `Fish viewpoint · 12-star route pattern + 3 background points · current measured 3D positions` : state.config.solarScale === "local" ? `${targetCount.toLocaleString()} reviewed astronomical targets · ${positionedTargets.length.toLocaleString()} fixed ICRS points · ${solarTargets.length.toLocaleString()} Solar System entities at the Sun` : state.config.solarScale === "sky" ? `${targetCount.toLocaleString()} reviewed astronomical targets inventoried beside the Gaia EDR3 density map` : `${targetCount.toLocaleString()} reviewed astronomical targets · ${positionedTargets.length.toLocaleString()} fixed ICRS points · ${solarTargets.length.toLocaleString()} Solar System entities at the Sun · ${(sceneTargets.length + unpositionedTargets.length).toLocaleString()} scene or non-point targets`, "solar");
+  setSummary(hillFishActive ? `Fish viewpoint · 12-star route pattern + 3 background points · current measured 3D positions` : state.config.solarScale === "local" ? `${targetCount.toLocaleString()} reviewed astronomical targets · ${positionedTargets.length.toLocaleString()} fixed ICRS points · ${solarTargets.length.toLocaleString()} Solar System entities at the Sun` : state.config.solarScale === "sky" ? `${targetCount.toLocaleString()} reviewed astronomical targets inventoried beside the Gaia EDR3 density map` : `${targetCount.toLocaleString()} reviewed astronomical targets · ${positionedTargets.length.toLocaleString()} fixed ICRS points · ${solarTargets.length.toLocaleString()} Solar System entities at the Sun · ${(sceneTargets.length + unpositionedTargets.length).toLocaleString()} scene or non-point targets`, "solar", targetCount);
 }
 
 function sourceMatches(sourceName) {
@@ -2344,7 +2344,7 @@ function renderNetwork() {
     }
   });
   drawIntensityLegend();
-  setSummary(`${nodes.length} ${collectionMode ? "collections" : "entities"} · ${edges.length} relationships`, "network");
+  setSummary(`${nodes.length} ${collectionMode ? "collections" : "entities"} · ${edges.length} relationships`, "network", nodes.length);
 }
 
 function scatterPointMark(x, y, value, extent, isOutlier = false, radius = scale(value, extent, [4, 15])) {
@@ -2468,7 +2468,7 @@ function renderScatter() {
     }
   });
   drawIntensityLegend();
-  setSummary(`${data.length} entities`, "scatter");
+  setSummary(`${data.length} entities`, "scatter", data.length);
 }
 
 function renderMap() {
@@ -2508,7 +2508,7 @@ function renderMap() {
   window.dispatchEvent(new CustomEvent("ufo-map-render", { detail: payload }));
   window.dispatchEvent(new CustomEvent("ufo-map-visibility", { detail: { visible: true } }));
   drawIntensityLegend();
-  setSummary(`${regions.length} starpeople.ai Field Station county regions · ${data.length} of ${mapped.length} mapped locations${unmapped ? ` · ${unmapped} unmapped` : ""}`, "map");
+  setSummary(`${regions.length} starpeople.ai Field Station county regions · ${data.length} of ${mapped.length} mapped locations${unmapped ? ` · ${unmapped} unmapped` : ""}`, "map", data.length + regions.length);
 }
 
 function preferredBookTitleAspect(item) {
@@ -2796,7 +2796,7 @@ function renderBook() {
   });
   drawIntensityLegend();
   const mentions = data.reduce((sum, item) => sum + (item.mentions || 0), 0);
-  setSummary(`${data.length} books · ${formatNumber(mentions)} mentions · shade by ${label(state.config.size).toLowerCase()}`, "book");
+  setSummary(`${data.length} books · ${formatNumber(mentions)} mentions · shade by ${label(state.config.size).toLowerCase()}`, "book", data.length);
 }
 
 function machineDataPathURL(pathValue, input = state.catalog?.input || {}) {
@@ -2881,7 +2881,7 @@ function renderDocument() {
     shown += batch.length;
     batch.forEach(document => $(`[data-document-inspect="${document.id}"]`)?.addEventListener("click", () => inspectDocument(state.documentById.get(document.id))));
     count.textContent = `${formatNumber(matching.length)} files · showing ${formatNumber(shown)}`;
-    setSummary(`${formatNumber(matching.length)} documents · sorted by published entities · showing ${formatNumber(shown)}`, "document");
+    setSummary(`${formatNumber(matching.length)} documents · sorted by published entities · showing ${formatNumber(shown)}`, "document", matching.length);
   };
   appendBatch();
   browser.onscroll = () => {
@@ -2967,7 +2967,7 @@ function renderBars() {
     svg.append(el("text", { x: Math.min(width - 5, margin.left + barWidth + 6), y: layout.labelY(index), class: "axis-label" }, available ? formatNumber(value) : `N/A · ${formatNumber(item.records)} records`));
   });
   drawIntensityLegend();
-  setSummary(`${data.length} ${state.config.aggregation === "entity" ? "entities" : state.config.aggregation === "source" ? "collections" : "formats"}`, "bars");
+  setSummary(`${data.length} ${state.config.aggregation === "entity" ? "entities" : state.config.aggregation === "source" ? "collections" : "formats"}`, "bars", data.length);
 }
 
 function knownStructuredDateDefect(document) {
@@ -3670,7 +3670,7 @@ function renderTimeline() {
   const eventSummary = state.config.timelineGrouping
     ? `${data.length} time-balanced date groups of ${formatNumber(candidates.length)} · ${formatNumber(rawEventCandidates.length)} ${eventScope}${fieldScope} · ${relevanceSummary} · recency guide ${state.config.timelineRecencyYear}`
     : `${data.length} of ${formatNumber(rawEventCandidates.length)} events and reported sightings${fieldScope} · ${relevanceSummary} · recency guide ${state.config.timelineRecencyYear}`;
-  setSummary(state.config.timelineRole === "event" ? eventSummary : `${data.length} ${state.config.timelineRole === "entity" ? "entities" : "dated source documents"}`, "timeline");
+  setSummary(state.config.timelineRole === "event" ? eventSummary : `${data.length} ${state.config.timelineRole === "entity" ? "entities" : "dated source documents"}`, "timeline", state.config.timelineRole === "event" ? rawEventCandidates.length : candidates.length);
 }
 
 function matrixEntityInterest(entity, sources) {
@@ -3713,7 +3713,7 @@ function renderMatrix() {
     addTitle(rect, `${item.source} · ${item.columnLabel}: ${item.value} · ${state.config.matrixNormalize === "rowShare" ? `${Math.round(normalized * 100)}% of this collection's visible row total` : "global raw-count scale"}`); rect.addEventListener("click", () => inspectMatrix({ ...item, normalized, normalization: state.config.matrixNormalize })); svg.append(rect);
   });
   drawIntensityLegend();
-  setSummary(`${sources.length} collections × ${columns.length} ${state.config.matrixColumns === "entity" ? "entities" : "entity types"} · ${state.config.matrixNormalize === "rowShare" ? "within-collection shade" : "raw-count shade"}`, "matrix");
+  setSummary(`${sources.length} collections × ${columns.length} ${state.config.matrixColumns === "entity" ? "entities" : "entity types"} · ${state.config.matrixNormalize === "rowShare" ? "within-collection shade" : "raw-count shade"}`, "matrix", sources.length * columns.length);
 }
 
 function buildCoverageAggregate(catalog) {
@@ -3959,7 +3959,7 @@ function renderCoverage() {
     inspectCoverageCell(matrix.cells.find(cell => cell.row.id === rowId && cell.column.id === columnId), matrix);
   }));
   const cohorts = matrix.scopes.map(scope => `${scope.label}: ${scope.ids.size}`).join(" · ");
-  setSummary(`${matrix.rows.length} × ${matrix.columns.length} coverage cells · row-relative denominators · cohort documents ${cohorts}`, "coverage");
+  setSummary(`${matrix.rows.length} × ${matrix.columns.length} coverage cells · row-relative denominators · cohort documents ${cohorts}`, "coverage", new Set(matrix.scopes.flatMap(scope => [...scope.ids])).size);
 }
 
 function craftObservationMatches(observation) {
@@ -4172,7 +4172,7 @@ function renderCraft() {
   $("#legend").innerHTML = `<span class="legend-item"><i class="craft-size-key"></i>Node size + shade: ${escapeHTML(sizeLabel)}</span>${relationships.length ? `<span class="legend-item"><i class="craft-relationship-key"></i>Shared source documents</span>` : ""}`;
   const corpusClasses = classes.filter(item => item.observationCount).length;
   const authorityClasses = classes.filter(item => item.authority).length;
-  setSummary(`${classes.length} profiles · ${corpusClasses} corpus-backed classes · ${authorityClasses} externally documented reference profiles · ${classes.reduce((sum, item) => sum + item.observationCount, 0)} classified observations · taxonomy v${state.catalog.craft.taxonomyVersion}`, "craft");
+  setSummary(`${classes.length} profiles · ${corpusClasses} corpus-backed classes · ${authorityClasses} externally documented reference profiles · ${classes.reduce((sum, item) => sum + item.observationCount, 0)} classified observations · taxonomy v${state.catalog.craft.taxonomyVersion}`, "craft", classes.length);
 }
 
 function speciesObservationMatches(observation) {
@@ -4677,7 +4677,7 @@ function renderTopicMentions() {
     ["mouseenter", "mouseleave", "focus", "blur"].forEach(event => mark.addEventListener(event, highlight));
   });
   $("#legend").innerHTML = "";
-  setSummary(`${formatNumber(observations.length)} mentions · ${formatNumber(new Set(observations.map(item => item.documentId)).size)} documents · ${groups.length} ${state.config.type === "drugs" ? "drugs" : "technologies"}`, state.config.type);
+  setSummary(`${formatNumber(observations.length)} mentions · ${formatNumber(new Set(observations.map(item => item.documentId)).size)} documents · ${groups.length} ${state.config.type === "drugs" ? "drugs" : "technologies"}`, state.config.type, observations.length);
 }
 
 function exportTopicMentions() {
@@ -5032,7 +5032,7 @@ function renderSightingAngles() {
     : `${formatNumber(documents.length)} reported directions`;
   $("#graphSubtitle").textContent = summary;
   $("#legend").textContent = `Node size + shade show count relative to each chart’s peak (log scale) · ● Reported sighting${blueBook ? "" : "   ◆ Field camera pointing"}`;
-  setSummary(summary, "angles");
+  setSummary(summary, "angles", rows.length);
   if (!rows.length) labelAt(svg, width / 2, cy + radius + 52, "No recorded angles for this selection");
 }
 
@@ -5077,7 +5077,7 @@ function renderClock() {
     svg.append(mark);
   });
   $("#legend").innerHTML = "";
-  setSummary(`${recordings.length} recording starts · ${formatNumber(observations.length)} mentions · ${formatNumber(new Set(observations.map(item => item.documentId)).size)} documents · ${new Set(groups.map(group => group.minute)).size} ${interval === 60 ? "hours" : interval === 15 ? "intervals" : "times"}`, "clock");
+  setSummary(`${recordings.length} recording starts · ${formatNumber(observations.length)} mentions · ${formatNumber(new Set(observations.map(item => item.documentId)).size)} documents · ${new Set(groups.map(group => group.minute)).size} ${interval === 60 ? "hours" : interval === 15 ? "intervals" : "times"}`, "clock", recordings.length + observations.length);
 }
 
 function exportClockTimes() {
@@ -5126,7 +5126,7 @@ function renderBloodTypes() {
       if (["Enter", " "].includes(event.key)) { event.preventDefault(); selectEvidence(button.dataset.bloodPick); }
     });
   });
-  setSummary(`${formatNumber(items.length)} mentions · ${formatNumber(new Set(items.map(item => item.documentId)).size)} documents · ${formatNumber(new Set(items.map(item => item.source)).size)} collections`, "blood");
+  setSummary(`${formatNumber(items.length)} mentions · ${formatNumber(new Set(items.map(item => item.documentId)).size)} documents · ${formatNumber(new Set(items.map(item => item.source)).size)} collections`, "blood", items.length);
 }
 
 function exportBloodTypes() {
@@ -5297,7 +5297,7 @@ function renderSignals() {
   svg.append(peakLayer);
   $("#legend").innerHTML = `<span class="legend-item"><i class="signal-mention-key"></i>Node size + shade: observations</span><span class="legend-item"><i class="signal-peak-key"></i>Peak height: observations</span><span class="legend-item"><i class="signal-band-key"></i>Radio band</span>`;
   const rfCount = new Set(items.flatMap(item => item.recordings || [])).size;
-  setSummary([`${items.length} normalized frequencies`, `${documents.reduce((sum,item) => sum + item.mentionCount,0)} mentions`, `${new Set(documents.flatMap(item => item.documentIds)).size} documents`, rfCount ? rfCount + " RF recordings" : ""].filter(Boolean).join(" · "), "signals");
+  setSummary([`${items.length} normalized frequencies`, `${documents.reduce((sum,item) => sum + item.mentionCount,0)} mentions`, `${new Set(documents.flatMap(item => item.documentIds)).size} documents`, rfCount ? rfCount + " RF recordings" : ""].filter(Boolean).join(" · "), "signals", items.length);
 }
 
 function renderSpeciesLineup() {
@@ -5489,7 +5489,7 @@ function renderSpeciesLineup() {
     ? `<span class="legend-item">Order: most-mentioned first</span><span class="legend-item"><i class="species-lineup-height-key"></i>Figure height: reviewed representative height</span><span class="legend-item"><i class="species-lineup-unknown-key"></i>Height unstated: neutral 6′ placeholder</span><span class="legend-item">${scaledCount} of ${classes.length} profiles have reviewed height statements</span><span class="legend-item">${genericCount} faceless generic figures: no specific corpus-backed anatomy</span><span class="legend-item">Reference-grounded interpretations · not witness portraits</span>`
     : `<span class="legend-item">Order: most-mentioned first</span><span class="legend-item"><i class="species-lineup-height-key"></i>Figure height: square-root-scaled name observations</span><span class="legend-item">${genericCount} faceless generic figures: no specific corpus-backed anatomy</span><span class="legend-item">Mentions are not existence evidence</span>`;
   const referenceCount = classes.filter(item => item.groundingType === "reference" && !item.observationCount).length;
-  setSummary(`${classes.length - referenceCount} corpus-mentioned profiles · ${referenceCount} visual-reference profiles · ${classes.reduce((sum, item) => sum + item.observationCount, 0)} literal name observations · ${new Set(classes.flatMap(item => item.documentIds)).size} documents · taxonomy v${state.catalog.species.taxonomyVersion}`, "species");
+  setSummary(`${classes.length - referenceCount} corpus-mentioned profiles · ${referenceCount} visual-reference profiles · ${classes.reduce((sum, item) => sum + item.observationCount, 0)} literal name observations · ${new Set(classes.flatMap(item => item.documentIds)).size} documents · taxonomy v${state.catalog.species.taxonomyVersion}`, "species", classes.length);
 }
 
 function renderSpeciesOrganic() {
@@ -5543,7 +5543,7 @@ function renderSpeciesOrganic() {
   const sizeLabel = { documentCount: "Independent documents", observationCount: "Name observations", sourceCount: "Collections" }[state.config.speciesSize];
   const representedCategories = (state.catalog.species?.categories || []).filter(category => classes.some(item => item.category === category.id));
   $("#legend").innerHTML = `<span class="legend-item"><i class="species-size-key"></i>Node size + shade: ${escapeHTML(sizeLabel)}</span>${representedCategories.map(category => `<span class="legend-item"><i class="species-category-key" data-category="${escapeHTML(category.id)}"></i>${escapeHTML(category.label)}</span>`).join("")}${relationships.length ? `<span class="legend-item"><i class="species-relationship-key"></i>Shared source documents</span>` : ""}`;
-  setSummary(`${classes.length} corpus-mentioned profiles · ${classes.reduce((sum, item) => sum + item.observationCount, 0)} literal name observations · ${new Set(classes.flatMap(item => item.documentIds)).size} documents · taxonomy v${state.catalog.species.taxonomyVersion}`, "species");
+  setSummary(`${classes.length} corpus-mentioned profiles · ${classes.reduce((sum, item) => sum + item.observationCount, 0)} literal name observations · ${new Set(classes.flatMap(item => item.documentIds)).size} documents · taxonomy v${state.catalog.species.taxonomyVersion}`, "species", classes.length);
 }
 
 function renderSpecies() {
@@ -5724,7 +5724,7 @@ function renderTriage() {
     </article>`).join("")}</div>`;
   $$('[data-triage-case]').forEach(button => button.addEventListener("click", () => openTriageCase(candidates[Number(button.dataset.triageCase)])));
   const selectedCollections = state.config.allSources ? "all collections" : `${state.config.sources.length} selected collection${state.config.sources.length === 1 ? "" : "s"}`;
-  setSummary(`${candidates.length} published event candidates from ${selectedCollections} · ranked by ${label(state.config.triageSort).toLowerCase()}${state.config.triageSort === "score" ? ", then certainty" : ""} · not selected from all source documents`, "triage");
+  setSummary(`${candidates.length} published event candidates from ${selectedCollections} · ranked by ${label(state.config.triageSort).toLowerCase()}${state.config.triageSort === "score" ? ", then certainty" : ""} · not selected from all source documents`, "triage", candidates.length);
 }
 
 function claimDocument(claim) {
@@ -5834,7 +5834,7 @@ function renderClaims() {
   view.innerHTML = `<div class="claim-policy"><strong>Claim policy · ${escapeHTML(state.claimCatalog.policy.version)}</strong><p>${escapeHTML(state.claimCatalog.policy.summary)}</p><small>Active filters · ${escapeHTML(claimFilterSummary())}</small></div>${timeline}<section class="claim-comparisons"><header><p>Compared language</p><h3>Agreement, qualification, and contradiction</h3></header>${comparisons || "<p class=\"claim-comparisons-empty\">No comparisons match the active filters.</p>"}</section>`;
   const independentFamilies = new Set(claims.map(claim => claim.sourceFamily.id)).size;
   const documentCount = new Set(claims.map(claim => claim.evidence.documentId)).size;
-  setSummary(`${claims.length} claims · ${documentCount} documents · ${independentFamilies} independent source families · ${relationships.length} comparisons`, "claims");
+  setSummary(`${claims.length} claims · ${documentCount} documents · ${independentFamilies} independent source families · ${relationships.length} comparisons`, "claims", claims.length);
 }
 
 function tableRecords() {
@@ -5915,7 +5915,7 @@ function renderTable() {
     if (!batch.length) return;
     body.insertAdjacentHTML("beforeend", batch.map((item, index) => `<tr tabindex="0" data-table-row="${shown + index}">${fields.map(field => `<td>${escapeHTML(tableDisplayValue(item, field))}</td>`).join("")}</tr>`).join(""));
     shown += batch.length;
-    setSummary(`${records.length} ${rowLabel} · showing ${shown} · ${fields.length} columns`, "table");
+    setSummary(`${records.length} ${rowLabel} · showing ${shown} · ${fields.length} columns`, "table", records.length);
   };
   appendBatch();
   tableView.onscroll = () => {
@@ -6167,17 +6167,18 @@ function renderPrograms() {
     svg.append(row);
   });
   $("#legend").innerHTML = `<span class="legend-item"><i class="program-legend-official"></i>Officially documented interval</span><span class="legend-item"><i class="program-legend-congressional"></i>Claim entered into congressional record</span><span class="legend-item"><i class="program-legend-bridge"></i>Reviewed relationship bridge</span><span class="legend-item">→ Active at ${escapeHTML(reviewDate)}</span>`;
-  setSummary(`${allIntervals.length} visible reviewed intervals · ${state.programCatalog.reviewedEntityCount} / ${state.programCatalog.corpusProgramCount} corpus candidates reviewed · ${state.programCatalog.excludedEntityCount} excluded or merged after review · ${(state.programCatalog.relationships || []).filter(link => laneById.has(link.source) && laneById.has(link.target)).length} relationship bridges`, "programs");
+  setSummary(`${allIntervals.length} visible reviewed intervals · ${state.programCatalog.reviewedEntityCount} / ${state.programCatalog.corpusProgramCount} corpus candidates reviewed · ${state.programCatalog.excludedEntityCount} excluded or merged after review · ${(state.programCatalog.relationships || []).filter(link => laneById.has(link.source) && laneById.has(link.target)).length} relationship bridges`, "programs", allIntervals.length);
 }
 
 function showEmpty() {
   $("#emptyState").hidden = false;
-  setSummary("No matching records", state.config.type);
+  setSummary("No matching records", state.config.type, 0);
 }
 
-function setSummary(text, type) {
+function setSummary(text, type, recordCount) {
+  const count = $("#headerRecordCount");
+  if (count) count.textContent = `${recordCount.toLocaleString()} record${recordCount === 1 ? "" : "s"}`;
   $("#resultSummary").textContent = text;
-  $("#graphKicker").textContent = type === "blood" ? "Blood types" : type === "document" ? "Documents" : type === "solar" ? "Milky Way" : label(type === "bars" ? "bar chart" : type);
   $("#policySummary").textContent = type === "network"
     ? state.config.nodeRole === "collection" ? `Links require ${state.config.minEvidence} shared published entities` : `Co-mentions require ${state.config.minEvidence} evidence segments · closer links have more evidence · position is approximate`
     : type === "map" ? "Places mentioned in documents—not incident coordinates · reviewed gazetteer only · ambiguous names omitted"
@@ -6227,7 +6228,6 @@ async function renderWhitepaperView() {
   $("#chart").setAttribute("hidden", "");
   $("#tableView").hidden = true;
   $("#legend").replaceChildren();
-  $("#graphKicker").textContent = "Whitepaper";
   $("#resultSummary").textContent = "Narrative with inspectable citations";
   $("#policySummary").textContent = "";
   const host = $("#whitepaperView");
@@ -6258,7 +6258,10 @@ async function renderWhitepaperView() {
   }
   try {
     const view = await whitepaperViewPromise;
-    if (state.config.type === "whitepaper") view.revealTarget();
+    if (state.config.type === "whitepaper") {
+      $("#headerRecordCount").textContent = `${view.sourceCount.toLocaleString()} source records`;
+      view.revealTarget();
+    }
   } catch (error) {
     whitepaperViewPromise = null;
     root.innerHTML = '<p role="alert">The whitepaper could not be loaded.</p><button type="button">Retry</button>';
@@ -6268,6 +6271,8 @@ async function renderWhitepaperView() {
 
 function renderGraph() {
   if (!state.catalog) return;
+  $("#headerRecordCount").textContent = "";
+  $("#graphKicker").textContent = TYPES.find(type => type.id === state.config.type).label;
   const isWhitepaper = state.config.type === "whitepaper";
   document.body.classList.toggle("whitepaper-active", isWhitepaper);
   $("#whitepaperView").hidden = !isWhitepaper;
