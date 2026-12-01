@@ -13,7 +13,7 @@ class CatalogPublishingTests(unittest.TestCase):
         # Exercise the actual workflow push/retry block, not a modeled algorithm.
         tail = publish[publish.index('          for attempt in 1 2 3; do'):]
         script = textwrap.dedent(tail)
-        for advanced in (False, True, 'screenshots'):
+        for advanced in (False, True, 'screenshots', 'chart', 'mixed'):
             with self.subTest(advanced=advanced), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
                 environment = dict(os.environ, GIT_CONFIG_NOSYSTEM='1', GIT_CONFIG_GLOBAL=os.devnull,
@@ -34,7 +34,7 @@ class CatalogPublishingTests(unittest.TestCase):
                 git('commit', '-m', 'base', cwd=builder)
                 git('push', 'origin', 'HEAD:main', cwd=builder)
                 base = git('rev-parse', 'HEAD', cwd=builder)
-                if advanced == 'screenshots':
+                if advanced:
                     # Production checkout starts with only the current base.
                     (builder / '.git' / 'shallow').write_text(base + '\n')
                 git('clone', str(remote), 'writer')
@@ -50,6 +50,15 @@ class CatalogPublishingTests(unittest.TestCase):
                         (writer / 'README.md').write_text('fresh gallery')
                         git('add', '.', cwd=writer)
                         git('commit', '-m', 'refresh screenshots', cwd=writer)
+                    elif advanced in ('chart', 'mixed'):
+                        for path in ('app.js', 'index.html', 'styles.css', 'tests/test_app.js', 'screenshots/chart-hint/after.png'):
+                            target = writer / path
+                            target.parent.mkdir(exist_ok=True, parents=True)
+                            target.write_text('updated presentation')
+                        if advanced == 'mixed':
+                            (writer / 'builder.txt').write_text('updated builder')
+                        git('add', '.', cwd=writer)
+                        git('commit', '-m', 'chart update', cwd=writer)
                     else:
                         (writer / 'builder.txt').write_text('version two')
                         git('commit', '-am', 'new builder', cwd=writer)
@@ -58,22 +67,25 @@ class CatalogPublishingTests(unittest.TestCase):
                 result = subprocess.run(['bash', '-e', '-c', script], cwd=builder, env=environment,
                                         capture_output=True, text=True, timeout=20)
                 after = git('rev-parse', 'main', cwd=remote)
-                if advanced is True:
+                if advanced in (True, 'mixed'):
                     self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
                     self.assertIn('refusing to publish stale catalog', result.stderr)
                     self.assertEqual(after, before)
                     self.assertEqual(git('show', 'main:catalog.json', cwd=remote), 'original catalog')
-                elif advanced == 'screenshots':
+                elif advanced in ('screenshots', 'chart'):
                     self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
                     self.assertEqual(git('rev-parse', 'main^', cwd=remote), before)
                     self.assertEqual(git('show', 'main:catalog.json', cwd=remote), 'generated for version one')
-                    self.assertEqual(git('show', 'main:assets/screenshots/timeline.png', cwd=remote), 'fresh screenshot')
-                    self.assertEqual(git('show', 'main:README.md', cwd=remote), 'fresh gallery')
+                    if advanced == 'chart':
+                        self.assertEqual(git('show', 'main:app.js', cwd=remote), 'updated presentation')
+                    else:
+                        self.assertEqual(git('show', 'main:assets/screenshots/timeline.png', cwd=remote), 'fresh screenshot')
+                        self.assertEqual(git('show', 'main:README.md', cwd=remote), 'fresh gallery')
                     self.assertEqual(git('rev-parse', 'HEAD', cwd=builder), after)
                 else:
                     self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
                     self.assertEqual(after, generated)
                     self.assertEqual(git('rev-parse', 'main^', cwd=remote), base)
                     self.assertEqual(git('show', 'main:catalog.json', cwd=remote), 'generated for version one')
-                if advanced != 'screenshots':
+                if advanced not in ('screenshots', 'chart'):
                     self.assertEqual(git('rev-parse', 'HEAD', cwd=builder), generated)
