@@ -5,11 +5,11 @@
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "a678dd5252e60699e686931ab6880296db526f82"
+    "revision": "38134d286b1de4369f33c5c38dda7a80e82c8542"
   },
-  "count": 8364,
-  "totalCount": 8364,
-  "shownCount": 8364,
+  "count": 8365,
+  "totalCount": 8365,
+  "shownCount": 8365,
   "candidates": [
     {
       "category": "organization",
@@ -3023,8 +3023,8 @@
       "category": "location",
       "left": {
         "name": "Ellsworth Air Force Base",
-        "mentions": 241,
-        "documentCount": 165
+        "mentions": 242,
+        "documentCount": 166
       },
       "right": {
         "name": "Ellisworth Air Force Base",
@@ -10716,6 +10716,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "Deputy Base Commander Charles Holt",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Deputy Base Commander Charles Halt",
+        "mentions": 8,
+        "documentCount": 5
+      },
+      "similarity": 0.971,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "organization",
       "left": {
         "name": "AIR INTELLIGENCE INTORMATION REPORT",
@@ -10822,22 +10838,6 @@
         "name": "DEPARTMENT OF CIV",
         "mentions": 5,
         "documentCount": 5
-      },
-      "similarity": 0.971,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "Deputy Base Commander Charles Holt",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "right": {
-        "name": "Deputy Base Commander Charles Halt",
-        "mentions": 7,
-        "documentCount": 4
       },
       "similarity": 0.971,
       "reason": "similar name",
@@ -15311,8 +15311,8 @@
       "category": "person",
       "left": {
         "name": "Michael Johnson",
-        "mentions": 152,
-        "documentCount": 30
+        "mentions": 153,
+        "documentCount": 31
       },
       "right": {
         "name": "Michael Johnston",
@@ -19359,8 +19359,8 @@
       "category": "person",
       "left": {
         "name": "Robert Hastings",
-        "mentions": 4761,
-        "documentCount": 645
+        "mentions": 4762,
+        "documentCount": 646
       },
       "right": {
         "name": "Robert Hasting",
@@ -23903,8 +23903,8 @@
       "category": "person",
       "left": {
         "name": "John Burroughs",
-        "mentions": 993,
-        "documentCount": 387
+        "mentions": 996,
+        "documentCount": 388
       },
       "right": {
         "name": "John Burrough's",
@@ -24335,8 +24335,8 @@
       "category": "person",
       "left": {
         "name": "Jim Penniston",
-        "mentions": 478,
-        "documentCount": 235
+        "mentions": 480,
+        "documentCount": 236
       },
       "right": {
         "name": "Jim Pennistons",
@@ -30895,8 +30895,8 @@
       "category": "person",
       "left": {
         "name": "Jim Penniston",
-        "mentions": 478,
-        "documentCount": 235
+        "mentions": 480,
+        "documentCount": 236
       },
       "right": {
         "name": "Jim Peniston",
@@ -36404,6 +36404,22 @@
       },
       "right": {
         "name": "UFO's; a British Viewpoint",
+        "mentions": 1,
+        "documentCount": 1
+      },
+      "similarity": 0.96,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "book",
+      "left": {
+        "name": "Synchronicity",
+        "mentions": 1,
+        "documentCount": 1
+      },
+      "right": {
+        "name": "Sychronicity",
         "mentions": 1,
         "documentCount": 1
       },
@@ -67471,8 +67487,8 @@
       "category": "person",
       "left": {
         "name": "Michael Johnson",
-        "mentions": 152,
-        "documentCount": 30
+        "mentions": 153,
+        "documentCount": 31
       },
       "right": {
         "name": "Michael Johnstone",
@@ -103839,8 +103855,8 @@
       "category": "organization",
       "left": {
         "name": "University of Manitoba",
-        "mentions": 180,
-        "documentCount": 115
+        "mentions": 181,
+        "documentCount": 116
       },
       "right": {
         "name": "University Manitoba",
@@ -110910,14 +110926,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Michael Mayer",
-        "mentions": 4,
-        "documentCount": 4
+        "name": "Bruce Grayson",
+        "mentions": 59,
+        "documentCount": 39
       },
       "right": {
-        "name": "Michael Myers",
-        "mentions": 111,
-        "documentCount": 34
+        "name": "Bruce Greyson",
+        "mentions": 57,
+        "documentCount": 21
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -110926,14 +110942,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Bruce Greyson",
-        "mentions": 57,
-        "documentCount": 21
+        "name": "Michael Mayer",
+        "mentions": 4,
+        "documentCount": 4
       },
       "right": {
-        "name": "Bruce Grayson",
-        "mentions": 57,
-        "documentCount": 38
+        "name": "Michael Myers",
+        "mentions": 111,
+        "documentCount": 34
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -132895,8 +132911,8 @@
       "category": "person",
       "left": {
         "name": "John Burroughs",
-        "mentions": 993,
-        "documentCount": 387
+        "mentions": 996,
+        "documentCount": 388
       },
       "right": {
         "name": "Joseph Burroughs",
