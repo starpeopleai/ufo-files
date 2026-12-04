@@ -296,8 +296,9 @@ const TYPES = [
   { id: "document", label: "Documents", scope: "All corpus files", icon: "<path d='M7 2h12l5 5v11H7zM19 2v5h5M11 11h9M11 14h9'/><path d='M4 5H2v15h17v-2'/>" },
   { id: "craft", label: "Craft", scope: "Reported shapes", icon: "<path d='M3 15h25M6 15l5-8h9l5 8M11 7l4 8 5-8M4 4h23M4 2v4m23-4v4'/>" },
   { id: "species", label: "Species", scope: "ET names in corpus", icon: "<circle cx='15.5' cy='8' r='5'/><path d='M8 18c1-5 4-7 7.5-7s6.5 2 7.5 7M13 7h1m3 0h1M4 4h4m15 0h4M3 15h4m17 0h4'/>" },
+  { id: "hotwords", label: "Hot Words", scope: "Tracked phrases in corpus", icon: "<path d='M4 4h24v12H14l-6 4v-4H4zM9 8h14M9 12h8'/>" },
   { id: "drugs", label: "Drugs", scope: "Substances in corpus", icon: "<path d='M9 3a6 6 0 0 1 8 0l6 6a6 6 0 0 1-8 8l-6-6a6 6 0 0 1 0-8ZM11 5l10 10'/>" },
-  { id: "technologies", label: "Technologies", scope: "Systems in corpus", icon: "<circle cx='16' cy='10' r='8'/><path d='M16 10l7-6M16 2v3m-8 5h3m5 8v-3m8-5h-3'/><circle cx='16' cy='10' r='2'/>" },
+  { id: "technologies", label: "Technologies", scope: "Systems and reported materials", icon: "<circle cx='16' cy='10' r='8'/><path d='M16 10l7-6M16 2v3m-8 5h3m5 8v-3m8-5h-3'/><circle cx='16' cy='10' r='2'/>" },
   { id: "angles", label: "Sighting angles", scope: "Azimuth and elevation", icon: "<path d='M3 17h26M3 17L23 3M12 17a9 9 0 0 0-2-5'/>" },
   { id: "clock", label: "Clock", scope: "Times in documents", icon: "<circle cx='16' cy='10' r='9'/><path d='M16 4v6l4 3'/>" },
   { id: "blood", label: "Blood types", scope: "ABO + Rh mentions", icon: "<path d='M16 2C13 7 8 11 8 15a8 8 0 0 0 16 0c0-4-5-8-8-13Z'/>" },
@@ -376,6 +377,7 @@ const VIEW_DEFAULTS = {
   signals: { allSources: true, sources: [], labels: "top", labelSize: 12 },
   bars: { aggregation: "source", y: "records", color: "intensity" },
   timeline: { timelineRole: "event", timelineGrouping: true, timelineGroupPeriod: "month", timelineCorrelativeMarkers: true, timelineHistoricalCandidates: false, x: "startDate", y: "mentionRank", size: "eventCount", color: "eventType", categories: ["date"], labels: "top", limit: 500, relationshipLayer: "always", timelineRelevanceCutoff: DEFAULT_TIMELINE_RELEVANCE_CUTOFF, timelineRecencyYear: DEFAULT_TIMELINE_RECENCY_YEAR },
+  hotwords: { topicTerm: "all", topicSearch: "", allSources: true, sources: [], labelSize: 12 },
   drugs: { topicTerm: "all", topicSearch: "", allSources: true, sources: [], labelSize: 12 },
   technologies: { topicTerm: "all", topicSearch: "", allSources: true, sources: [], labelSize: 12 },
   angles: { fieldEvidence: "all", allSources: true, sources: [], labelSize: 12 },
@@ -602,8 +604,8 @@ function dataAwareTitle(config) {
     title = "Sighting Azimuth and Elevation";
   } else if (config.type === "signals") {
     title = "Radio Frequencies";
-  } else if (["drugs", "technologies"].includes(config.type)) {
-    title = config.type === "drugs" ? "Drugs in the Corpus" : "Technologies in the Corpus";
+  } else if (["drugs", "technologies", "hotwords"].includes(config.type)) {
+    title = ({ drugs: "Drugs in the Corpus", technologies: "Technologies in the Corpus", hotwords: "Hot Words" })[config.type];
   } else if (config.type === "clock") {
     title = "Times in the Corpus";
   } else if (config.type === "blood") {
@@ -1160,8 +1162,8 @@ function triageSubtitle(config = state.config) {
 
 function renderPresetControl() {
   const presetStep = $('[data-step="2"]');
-  if (presetStep) presetStep.hidden = ["angles", "blood", "clock", "drugs", "technologies"].includes(state.config.type);
-  if (["angles", "clock", "drugs", "technologies"].includes(state.config.type)) { $("#presetControls").innerHTML = ""; return; }
+  if (presetStep) presetStep.hidden = ["angles", "blood", "clock", "drugs", "technologies", "hotwords"].includes(state.config.type);
+  if (["angles", "clock", "drugs", "technologies", "hotwords"].includes(state.config.type)) { $("#presetControls").innerHTML = ""; return; }
   if (state.config.type === "blood") {
     $("#presetControls").innerHTML = "";
     return;
@@ -1275,8 +1277,8 @@ function renderControls() {
       + controlSelect("speciesLayout", "Layout", [{ value: "lineup", label: "Lineup" }, { value: "organic", label: "Organic network" }]);
   } else if (state.config.type === "signals") {
     roles = `<div class="control"><div class="control-title">Marks</div><select disabled><option>Explicit numeric frequency mentions</option></select></div><div class="control"><div class="control-title">X axis</div><select disabled><option>Logarithmic radio frequency</option></select></div>`;
-  } else if (["drugs", "technologies"].includes(state.config.type)) {
-    roles = controlSelect("topicTerm", state.config.type === "drugs" ? "Drug" : "Technology", [{ value: "all", label: "All mentions" }, ...(state.topicCatalogs[state.config.type]?.terms || []).map(term => ({ value: term.id, label: term.label }))]);
+  } else if (["drugs", "technologies", "hotwords"].includes(state.config.type)) {
+    roles = controlSelect("topicTerm", ({ drugs: "Drug", technologies: "Technology", hotwords: "Phrase" })[state.config.type], [{ value: "all", label: "All mentions" }, ...(state.topicCatalogs[state.config.type]?.terms || []).map(term => ({ value: term.id, label: term.label }))]);
   } else if (state.config.type === "angles") {
     roles = "";
   } else if (state.config.type === "clock") {
@@ -1395,7 +1397,7 @@ function renderControls() {
       ]) + `<div class="control method-note"><div class="control-title">Mention graph</div><p>Size and shade encode prominence. Line patterns identify the reviewed reference grouping; links represent shared corpus documents.</p></div>` + labelSizeControl;
   } else if (state.config.type === "signals") {
     $("#encodeControls").innerHTML = `<div class="control"><div class="control-title">Peak height</div><select disabled><option>Frequency observations</option></select></div><div class="control method-note"><div class="control-title">Spectrum semantics</div><p>Each document mention counts once. Each recording counts once per peak frequency. A receiver peak is a local maximum at least 6 dB above the median of up to four neighboring bins on either side in its average spectrum.</p></div>` + labelSizeControl;
-  } else if (["angles", "clock", "drugs", "technologies"].includes(state.config.type)) {
+  } else if (["angles", "clock", "drugs", "technologies", "hotwords"].includes(state.config.type)) {
     $("#encodeControls").innerHTML = labelSizeControl;
   } else if (state.config.type === "blood") {
     $("#encodeControls").innerHTML = labelSizeControl;
@@ -1477,7 +1479,7 @@ function renderControls() {
     const clockSources = [...new Set([...(state.clockCatalog?.documents || []).map(doc => doc.source), "starpeople.ai Field Station"])].sort();
     $("#filterControls").innerHTML = `<div class="control"><label for="clockSearch">Search passages</label><input class="text-input" id="clockSearch" type="search" value="${escapeHTML(state.config.clockSearch)}" data-clock-search></div><div class="control"><div class="control-title">Collections</div><div class="check-grid">${clockSources.map(source => `<label class="check-chip"><input type="checkbox" data-source="${escapeHTML(source)}" ${sourceMatches(source) ? "checked" : ""}><span>${escapeHTML(source)}</span></label>`).join("")}</div></div>`;
   }
-  if (["drugs", "technologies"].includes(state.config.type)) {
+  if (["drugs", "technologies", "hotwords"].includes(state.config.type)) {
     const sources = [...new Set((state.topicCatalogs[state.config.type]?.documents || []).map(doc => doc.source))].sort();
     $("#filterControls").innerHTML = `<div class="control"><label for="topicSearch">Search passages</label><input class="text-input" id="topicSearch" type="search" value="${escapeHTML(state.config.topicSearch)}" data-topic-search></div><div class="control"><div class="control-title">Collections</div><div class="check-grid">${sources.map(source => `<label class="check-chip"><input type="checkbox" data-source="${escapeHTML(source)}" ${sourceMatches(source) ? "checked" : ""}><span>${escapeHTML(source)}</span></label>`).join("")}</div></div>`;
   }
@@ -1657,7 +1659,7 @@ async function setType(type) {
     try { await ensureClockCatalog(); } catch (error) { showCatalogError(error); return; }
     if (requestId !== state.typeRequestId) return;
   }
-  if (["drugs", "technologies"].includes(type)) {
+  if (["drugs", "technologies", "hotwords"].includes(type)) {
     try { await ensureTopicCatalog(type); } catch (error) { showCatalogError(error); return; }
     if (requestId !== state.typeRequestId) return;
   }
@@ -4569,10 +4571,65 @@ async function ensureTopicCatalog(topic) {
     }));
     payload.observations = shards.flat();
     if (payload.observations.length !== payload.counts.mentions) throw new Error("Mention count mismatch");
+    if (topic === "technologies") addBarberMaterialReferences(payload);
     state.topicCatalogs[topic] = payload;
     return payload;
   })();
   try { return await state.topicPromises[topic]; } catch (error) { delete state.topicPromises[topic]; throw error; }
+}
+
+const BARBER_STATEMENT = "https://wherearethey.info/video/jake-barber-on-the-congressional-records-preservation-requests";
+
+function addBarberMaterialReferences(catalog) {
+  // One timestamped excerpt per reported material. Keep these curated references
+  // identifiable when filtering or inspecting them alongside corpus occurrences.
+  const doc = { id: "burlison-barber-2026-12-02", title: "Jake Barber · December 2, 2026", source: "Congressional video statements" };
+  catalog.documents.push(doc);
+  for (const [number, timestamp, segment, excerpt] of [
+    [1, 160, "2:40", "Samples of Material 1 have reportedly been provided to several BSL-4 laboratories"],
+    [2, 283, "4:43", "Material 2 is described as an equally novel, clear, refrigerated liquid"]
+  ]) {
+    const termId = `barber-material-${number}`;
+    if (!catalog.terms.some(term => term.id === termId)) catalog.terms.push({ id: termId, label: `Material ${number} (Barber, reported)` });
+    const matchedText = `Material ${number}`;
+    const start = excerpt.indexOf(matchedText);
+    catalog.observations.push({ id: termId + "-statement", termId, documentId: doc.id, source: doc.source,
+      segment, matchedText, start, end: start + matchedText.length, excerpt, sourceURL: BARBER_STATEMENT + "?t=" + timestamp });
+  }
+}
+
+function renderHotWords() {
+  const { svg, width, height } = clearChart();
+  const catalog = state.topicCatalogs.hotwords;
+  const observations = filteredTopicMentions(catalog, state.config);
+  const groups = new Map(topicMentionGroups(observations, catalog.terms).map(group => [group.id, group]));
+  const terms = catalog.terms.filter(term => state.config.topicTerm === "all" || state.config.topicTerm === term.id)
+    .sort((a, b) => (groups.get(b.id)?.observations.length || 0) - (groups.get(a.id)?.observations.length || 0));
+  const left = 112, right = 52;
+  const maximum = Math.max(1, ...terms.map(term => groups.get(term.id)?.observations.length || 0));
+  const rowHeight = Math.min(64, (height - 30) / Math.max(1, terms.length));
+  svg.append(el("text", { x: left, y: Math.max(14, (height - rowHeight * terms.length) / 2 - 8), class: "axis-label" }, "Mentions"));
+  terms.forEach((term, i) => {
+    const group = groups.get(term.id);
+    const mentions = group?.observations.length || 0;
+    const y = (height - rowHeight * terms.length) / 2 + (i + .5) * rowHeight;
+    const w = Math.max(0, width - left - right) * mentions / maximum;
+    const row = el("g", { "data-hot-word": term.id });
+    row.append(el("rect", { x: 0, y: y - rowHeight / 2, width, height: rowHeight, fill: "transparent" }),
+      el("text", { x: left - 10, y: y + 4, "text-anchor": "end", class: "chart-label" }, term.label),
+      el("rect", { x: left, y: y - 7, width: w, height: 14, fill: "currentColor" }),
+      el("text", { x: left + w + 6, y: y + 4, class: "axis-label" }, mentions.toLocaleString("en-US")));
+    const caption = `${term.label}: ${mentions} mentions in ${group?.documents.size || 0} documents`;
+    addTitle(row, caption);
+    if (group) {
+      row.setAttribute("role", "button"); row.setAttribute("tabindex", "0"); row.setAttribute("aria-label", caption);
+      row.addEventListener("click", () => inspectTopicGroup(group, catalog));
+      row.addEventListener("keydown", event => { if (["Enter", " "].includes(event.key)) { event.preventDefault(); inspectTopicGroup(group, catalog); } });
+    }
+    svg.append(row);
+  });
+  $("#legend").innerHTML = `<span>Literal phrase mentions</span><a href="${BARBER_STATEMENT}?t=433" target="_blank" rel="noopener noreferrer">Barber’s search terms · 7:13 ↗</a>`;
+  setSummary(`${formatNumber(observations.length)} mentions · ${formatNumber(new Set(observations.map(item => item.documentId)).size)} documents`, "hotwords");
 }
 
 function filteredTopicMentions(catalog, config) {
@@ -4602,11 +4659,15 @@ function inspectTopicGroup(group, catalog) {
   const evidence = group.observations.map(item => {
     const doc = documents.get(item.documentId);
     return { ...item, sourceLabel: `${doc?.title || item.documentId} · ${item.source} · ${item.segment}`,
-      sourceURL: doc ? machineDataPathURL(doc.path, catalog.input) : "" };
+      sourceURL: item.sourceURL || (doc ? machineDataPathURL(doc.path, catalog.input) : "") };
   });
   let shown = 50;
-  showInspector(catalog.topic === "drugs" ? "drug" : "technology", group.name,
-    [[evidence.length, "mentions"], [group.documents.size, "documents"], [group.sources.size, "collections"]], evidence.slice(0, shown));
+  const materialDescriptions = {
+    "barber-material-1": "Barber describes a reportedly biological material associated with white, egg-shaped objects. His statement attributes the account to unnamed scientists.",
+    "barber-material-2": "Barber describes a clear injectable liquid that scientists reportedly associated with movement of Material 1 at a distance."
+  };
+  showInspector(({ drugs: "drug", technologies: "technology", hotwords: "phrase" })[catalog.topic], group.name,
+    [[evidence.length, "mentions"], [group.documents.size, "documents"], [group.sources.size, "collections"]], evidence.slice(0, shown), materialDescriptions[group.id] || "");
   if (evidence.length > shown) {
     const more = document.createElement("button");
     more.type = "button"; more.className = "button"; more.textContent = "More";
@@ -4656,6 +4717,23 @@ function renderTopicMentions() {
     text.classList.add("topic-label");
     text.setAttribute("data-topic-label", point.group.id);
     svg.append(text);
+    // Two cited materials can share the same document and mention coordinates.
+    if (point.group.id.startsWith("barber-material-")) {
+      const siblings = points.filter(other => other.group.id.startsWith("barber-material-") && other.x === point.x && other.y === point.y);
+      const index = siblings.indexOf(point);
+      text.textContent = point.group.name.replace(" (Barber, reported)", " (reported)");
+      const leftSide = point.x > width / 2;
+      text.setAttribute("x", point.x + (leftSide ? -10 : 10));
+      text.setAttribute("text-anchor", leftSide ? "end" : "start");
+      text.setAttribute("y", Math.max(20, Math.min(height - 28, point.y)) - (siblings.length - 1 - index) * (state.config.labelSize + 4));
+      text.setAttribute("tabindex", "0"); text.setAttribute("role", "button");
+      text.style.pointerEvents = "auto"; text.style.cursor = "pointer";
+      const inspect = () => inspectTopicGroup(point.group, catalog);
+      text.addEventListener("click", inspect);
+      text.addEventListener("keydown", event => { if (["Enter", " "].includes(event.key)) { event.preventDefault(); inspect(); } });
+      labels.push(text.getBBox());
+      return;
+    }
     const defaultY = text.getAttribute("y");
     let placed = false;
     // Keep the shared centered anchor; only try the immediate space above if below is crowded.
@@ -4676,7 +4754,20 @@ function renderTopicMentions() {
     };
     ["mouseenter", "mouseleave", "focus", "blur"].forEach(event => mark.addEventListener(event, highlight));
   });
-  $("#legend").innerHTML = "";
+  const legend = $("#legend");
+  legend.replaceChildren();
+  const materials = groups.filter(group => group.id.startsWith("barber-material-"));
+  if (materials.length) {
+    legend.append("Reported by Jake Barber");
+    for (const group of materials) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "material-reference";
+      button.textContent = group.name.split(" (")[0];
+      button.addEventListener("click", () => inspectTopicGroup(group, catalog));
+      legend.append(button);
+    }
+  }
   setSummary(`${formatNumber(observations.length)} mentions · ${formatNumber(new Set(observations.map(item => item.documentId)).size)} documents · ${groups.length} ${state.config.type === "drugs" ? "drugs" : "technologies"}`, state.config.type);
 }
 
@@ -4686,7 +4777,7 @@ function exportTopicMentions() {
   const terms = new Map(catalog.terms.map(term => [term.id, term.label]));
   const rows = filteredTopicMentions(catalog, state.config).map(item => {
     const doc = documents.get(item.documentId);
-    return [terms.get(item.termId), item.matchedText, doc?.title, item.source, item.segment, item.start, item.end, item.excerpt, doc ? machineDataPathURL(doc.path, catalog.input) : ""];
+    return [terms.get(item.termId), item.matchedText, doc?.title, item.source, item.segment, item.start, item.end, item.excerpt, item.sourceURL || (doc ? machineDataPathURL(doc.path, catalog.input) : "")];
   });
   const header = ["Term", "Matched phrase", "Document", "Collection", "Segment", "Start offset", "End offset", "Excerpt", "Source"];
   downloadText(`ufo-files-${catalog.topic}-mentions.csv`, `${[header, ...rows].map(row => row.map(csvCell).join(",")).join("\n")}\n`, "text/csv");
@@ -6193,7 +6284,7 @@ function setSummary(text, type) {
           ? "Fish identifications and Hill-reported routes are a disputed claim layer · star positions use current measured astrometry · default camera follows Fish's published Zeta Tucanae occultation constraint and comparison-diagram roll · lines are not verified travel routes · background Gaia sample is not complete or volume-corrected"
           : "Background points are high-confidence Gaia DR3 sources · enlarged corpus and Solar System markers are identified separately · inverse parallax · local sample is not complete or volume-corrected"
         : "Hou & Han: 1,853 H II regions · 1,343 molecular clouds · 735 methanol masers · Reid et al.: 199 VLBI trigonometric-parallax anchors · published fits: Norma, Scutum–Centaurus, Sagittarius–Carina, Perseus, and Local · face-on Galactocentric coordinates · 18 kpc display radius · filled points are the 2014 compilation · open circles are the separate 2019 catalog and may overlap · thin curves are the paper's H II statistical fit, not an illustration · drag to orbit · scroll to zoom · no synthetic stars, invented target coordinates, or hand-drawn morphology"
-    : ["clock", "drugs", "technologies"].includes(type) ? ""
+    : ["clock", "drugs", "technologies", "hotwords"].includes(type) ? ""
     : type === "blood" ? ""
     : type === "bars" && state.config.aggregation === "source" ? "Records count transcript files for documentary collections and published observations for starpeople.ai Field Station. These are different evidence types, not equally weighted corroboration. N/A means the measure does not apply."
     : type === "angles" ? "Compass sectors use their central bearing. Camera pointing describes the center of the field of view."
@@ -6293,10 +6384,10 @@ function renderGraph() {
   $("#exportButton").textContent = "Export PDF";
   $("#graphSubtitle").textContent = state.config.type === "programs"
     ? `${state.programCatalog?.reviewedIntervalCount || 0} reviewed intervals · ${state.programCatalog?.reviewedEntityCount || 0} / ${state.programCatalog?.corpusProgramCount || 0} corpus candidates reviewed`
-    : ["drugs", "technologies"].includes(state.config.type) ? `${formatNumber(state.topicCatalogs[state.config.type]?.counts.scannedDocuments || 0)} source documents`
+    : ["drugs", "technologies", "hotwords"].includes(state.config.type) ? `${formatNumber(state.topicCatalogs[state.config.type]?.counts.scannedDocuments || 0)} source documents`
     : state.config.type === "clock" ? `${formatNumber(state.clockCatalog?.counts?.scannedDocuments || 0)} source documents`
     : state.config.type === "whitepaper" ? "" : graphDocumentCountSubtitle(state.catalog);
-  ({ whitepaper: renderWhitepaperView, network: renderNetwork, map: renderMap, solar: renderSolar, book: renderBook, document: renderDocument, scatter: renderScatter, bars: renderBars, timeline: renderTimeline, programs: renderPrograms, matrix: renderMatrix, coverage: renderCoverage, table: renderTable, triage: renderTriage, claims: renderClaims, craft: renderCraft, species: renderSpecies, signals: renderSignals, blood: renderBloodTypes, drugs: renderTopicMentions, technologies: renderTopicMentions, angles: renderSightingAngles, clock: renderClock })[state.config.type]();
+  ({ whitepaper: renderWhitepaperView, network: renderNetwork, map: renderMap, solar: renderSolar, book: renderBook, document: renderDocument, scatter: renderScatter, bars: renderBars, timeline: renderTimeline, programs: renderPrograms, matrix: renderMatrix, coverage: renderCoverage, table: renderTable, triage: renderTriage, claims: renderClaims, craft: renderCraft, species: renderSpecies, signals: renderSignals, blood: renderBloodTypes, drugs: renderTopicMentions, technologies: renderTopicMentions, hotwords: renderHotWords, angles: renderSightingAngles, clock: renderClock })[state.config.type]();
 }
 
 function evidenceHTML(evidence = []) {
@@ -7917,7 +8008,7 @@ async function init() {
     }
     installFullCatalog(await loadFullCatalogPayload());
     if (state.config.type === "clock") await ensureClockCatalog();
-    if (["drugs", "technologies"].includes(state.config.type)) await ensureTopicCatalog(state.config.type);
+    if (["drugs", "technologies", "hotwords"].includes(state.config.type)) await ensureTopicCatalog(state.config.type);
     await initializeDossier();
     renderInitialView();
     if (new URLSearchParams(location.search).get("dossier") === "open") {
