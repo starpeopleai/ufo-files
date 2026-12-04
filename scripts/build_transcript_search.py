@@ -1,4 +1,5 @@
 """Build a static full-text document index from immutable machine-data Git blobs."""
+from array import array
 import argparse
 import base64
 import gzip
@@ -8,6 +9,7 @@ from pathlib import Path
 import re
 import subprocess
 import unicodedata
+import zlib
 from functools import lru_cache
 
 CHUNK = 512
@@ -16,9 +18,9 @@ WORDS = re.compile(r"[^\W_]+")
 OCR = {"ufo-files-archive-ocr/v1", "ufo-files-archive-html/v1"}
 
 
-def terms(text):
+def tokens(text):
     normalized = unicodedata.normalize("NFKD", text.lower())
-    return set(WORDS.findall("".join(c for c in normalized if not unicodedata.category(c).startswith("M")) if not normalized.isascii() else normalized))
+    return WORDS.findall("".join(c for c in normalized if not unicodedata.category(c).startswith("M")) if not normalized.isascii() else normalized)
 
 
 @lru_cache(maxsize=16384)
@@ -53,6 +55,10 @@ def build(root, revision, out):
         if mode in (b"100644", b"100755") and "/" in path and not path.startswith((".", "tests/", "scripts/")):
             files[path] = oid
     index, last = {}, {}
+    # Collisions only add candidates. Search checks every candidate against the original text.
+    pair_bits = 22
+    pair_posts = [None] * (1 << pair_bits)
+    last_pair = array("I", [0]) * (1 << pair_bits)
     docs, count = [], 0
     out.mkdir(parents=True, exist_ok=True)
     with subprocess.Popen(["git", "-C", root, "cat-file", "--batch"], stdin=subprocess.PIPE, stdout=subprocess.PIPE) as git:
@@ -100,7 +106,8 @@ def build(root, revision, out):
                     body = rest if kind == "paired-header" else first + "\n" + rest
                 else:
                     continue
-            words = terms(body)
+            sequence = tokens(body)
+            words = set(sequence)
             if not words:
                 continue
             fallback = name.parents[1].name if "/paired/" in path else name.stem
@@ -111,6 +118,14 @@ def build(root, revision, out):
                     index[word] = bytearray()
                 index[word].extend(delta(count - last.get(word, 0)))
                 last[word] = count
+            mask = (1 << pair_bits) - 1
+            pairs = {zlib.crc32((left + " " + right).encode()) & mask
+                     for left, right in zip(sequence, sequence[1:])}
+            for code in pairs:
+                if pair_posts[code] is None:
+                    pair_posts[code] = bytearray()
+                pair_posts[code].extend(delta(count - last_pair[code]))
+                last_pair[code] = count
             count += 1
             if len(docs) == CHUNK:
                 shard(out, f"docs-{(count-1)//CHUNK}.gz", docs)
@@ -128,7 +143,11 @@ def build(root, revision, out):
         buckets[bucket][word] = base64.b64encode(postings).decode()
     for i, bucket in enumerate(buckets):
         shard(out, f"terms-{i}.gz", bucket)
-    (out / "manifest.json").write_bytes(encode(dict(schema=1, revision=commit, documents=count, chunk=CHUNK, buckets=BUCKETS)))
+    for bucket in range(BUCKETS):
+        postings = {str(code): base64.b64encode(pair_posts[code]).decode()
+                    for code in range(bucket, len(pair_posts), BUCKETS) if pair_posts[code] is not None}
+        shard(out, f"pairs-{bucket}.gz", postings)
+    (out / "manifest.json").write_bytes(encode(dict(schema=1, revision=commit, documents=count, chunk=CHUNK, buckets=BUCKETS, pairBits=pair_bits)))
     print(f"Indexed {count:,} records at {commit}", flush=True)
 
 
