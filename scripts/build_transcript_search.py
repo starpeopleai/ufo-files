@@ -1,5 +1,6 @@
 """Build a static full-text document index from immutable machine-data Git blobs."""
 from array import array
+from tempfile import TemporaryDirectory
 import argparse
 import base64
 import gzip
@@ -55,10 +56,9 @@ def build(root, revision, out):
         if mode in (b"100644", b"100755") and "/" in path and not path.startswith((".", "tests/", "scripts/")):
             files[path] = oid
     index, last = {}, {}
-    # Collisions only add candidates. Search checks every candidate against the original text.
-    pair_bits = 22
-    pair_posts = [None] * (1 << pair_bits)
-    last_pair = array("I", [0]) * (1 << pair_bits)
+    # Spool by shard so a full-width hash never needs a corpus-sized in-memory table.
+    scratch = TemporaryDirectory()
+    partitions = [open(Path(scratch.name) / str(i), "wb") for i in range(64)]
     docs, count = [], 0
     out.mkdir(parents=True, exist_ok=True)
     with subprocess.Popen(["git", "-C", root, "cat-file", "--batch"], stdin=subprocess.PIPE, stdout=subprocess.PIPE) as git:
@@ -118,14 +118,16 @@ def build(root, revision, out):
                     index[word] = bytearray()
                 index[word].extend(delta(count - last.get(word, 0)))
                 last[word] = count
-            mask = (1 << pair_bits) - 1
-            pairs = {zlib.crc32((left + " " + right).encode()) & mask
+            pairs = {zlib.crc32((left + " " + right).encode())
                      for left, right in zip(sequence, sequence[1:])}
+            batches = {}
             for code in pairs:
-                if pair_posts[code] is None:
-                    pair_posts[code] = bytearray()
-                pair_posts[code].extend(delta(count - last_pair[code]))
-                last_pair[code] = count
+                partition = code % len(partitions)
+                if partition not in batches:
+                    batches[partition] = array("I")
+                batches[partition].extend((code, count))
+            for partition, batch in batches.items():
+                partitions[partition].write(batch.tobytes())
             count += 1
             if len(docs) == CHUNK:
                 shard(out, f"docs-{(count-1)//CHUNK}.gz", docs)
@@ -143,11 +145,27 @@ def build(root, revision, out):
         buckets[bucket][word] = base64.b64encode(postings).decode()
     for i, bucket in enumerate(buckets):
         shard(out, f"terms-{i}.gz", bucket)
-    for bucket in range(BUCKETS):
-        postings = {str(code): base64.b64encode(pair_posts[code]).decode()
-                    for code in range(bucket, len(pair_posts), BUCKETS) if pair_posts[code] is not None}
-        shard(out, f"pairs-{bucket}.gz", postings)
-    (out / "manifest.json").write_bytes(encode(dict(schema=1, revision=commit, documents=count, chunk=CHUNK, buckets=BUCKETS, pairBits=pair_bits)))
+    del buckets, index, last
+    for partition, file in enumerate(partitions):
+        file.close()
+        pairs, previous = {}, {}
+        with open(file.name, "rb") as source:
+            while block := source.read(1024 * 1024):
+                values = array("I")
+                values.frombytes(block)
+                it = iter(values)
+                for code, doc in zip(it, it):
+                    if code not in pairs:
+                        pairs[code] = bytearray()
+                    pairs[code].extend(delta(doc - previous.get(code, 0)))
+                    previous[code] = doc
+        shards = {i: {} for i in range(partition, BUCKETS, len(partitions))}
+        for code, posting in pairs.items():
+            shards[code % BUCKETS][str(code)] = base64.b64encode(posting).decode()
+        for bucket, entries in shards.items():
+            shard(out, f"pairs-{bucket}.gz", entries)
+    scratch.cleanup()
+    (out / "manifest.json").write_bytes(encode(dict(schema=1, revision=commit, documents=count, chunk=CHUNK, buckets=BUCKETS, pairBits=32)))
     print(f"Indexed {count:,} records at {commit}", flush=True)
 
 

@@ -49,6 +49,7 @@ function pairCode(left, right, bits) {
     crc ^= byte;
     for (let i = 0; i < 8; i++) crc = (crc >>> 1) ^ ((crc & 1) ? 0xedb88320 : 0);
   }
+  if (bits === 32) return (~crc) >>> 0;
   return (~crc) & ((1 << bits) - 1);
 }
 
@@ -147,6 +148,8 @@ async function showRecord(doc, button, verified) {
   const detail = find("#detail");
   detail.replaceChildren(element("small", [path.split("/")[0], lang].filter(Boolean).join(" · ")), element("h2", title));
   const url = sourceUrl(path);
+  const pane = detail.closest(".record");
+  pane.scrollTop = 0;
   const source = element("a", "Open original record ↗");
   source.href = url; source.target = "_blank"; source.rel = "noopener";
   const status = element("p", "Loading passage…");
@@ -167,7 +170,13 @@ async function showRecord(doc, button, verified) {
     let active = 0, radius = 400;
     function render() {
       const [start, end] = hits[active];
-      const from = Math.max(0, start - radius), to = Math.min(text.length, end + radius);
+      let from = Math.max(0, start - radius);
+      if (radius === 400) {
+        // Caption records can have many short timestamp lines before the match.
+        const lead = text.slice(from, start).split("\n").slice(-3).join("\n");
+        from = start - lead.length;
+      }
+      const to = Math.min(text.length, end + radius);
       let index = active;
       while (index && hits[index-1][1] > from) index--;
       let pos = from;
@@ -182,6 +191,11 @@ async function showRecord(doc, button, verified) {
       counter.textContent = `Match ${active+1} of ${hits.length}${time ? " · " + timestamp(time.ms) : ""}`;
       expand.hidden = !from && to === text.length;
       prev.disabled = active === 0; next.disabled = active + 1 === hits.length;
+      const mark = passage.querySelector("mark.current").getBoundingClientRect();
+      const bounds = pane.getBoundingClientRect();
+      if (mark.top < bounds.top || mark.bottom > bounds.bottom) {
+        pane.scrollTop += mark.top - bounds.top - bounds.height / 2;
+      }
     }
     expand.onclick = () => { radius *= 2; render(); };
     prev.onclick = () => { active--; radius = 400; render(); }; next.onclick = () => { active++; radius = 400; render(); };

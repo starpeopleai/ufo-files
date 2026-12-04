@@ -26,7 +26,7 @@ jobs:
           git show FETCH_HEAD:manifest.json > "$RUNNER_TEMP/current-index.json"
           current=$(jq -r .revision "$RUNNER_TEMP/current-index.json")
           pair_bits=$(jq -r .pairBits "$RUNNER_TEMP/current-index.json")
-          if [[ "$pair_bits" != "22" || "$current" != "$revision" || "${{ github.event_name }}" == workflow_dispatch ]]; then
+          if [[ "$pair_bits" != "32" || "$current" != "$revision" || "${{ github.event_name }}" == workflow_dispatch ]]; then
             echo "build=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Fetch pinned source objects
