@@ -4618,7 +4618,7 @@ function renderHotWords() {
     row.append(el("rect", { x: 0, y: y - rowHeight / 2, width, height: rowHeight, fill: "transparent" }),
       el("text", { x: left - 10, y: y + 4, "text-anchor": "end", class: "chart-label" }, term.label),
       el("rect", { x: left, y: y - 7, width: w, height: 14, fill: "currentColor" }),
-      el("text", { x: left + w + 6, y: y + 4, class: "axis-label" }, formatNumber(mentions)));
+      el("text", { x: left + w + 6, y: y + 4, class: "axis-label" }, mentions.toLocaleString("en-US")));
     const caption = `${term.label}: ${mentions} mentions in ${group?.documents.size || 0} documents`;
     addTitle(row, caption);
     if (group) {
@@ -4721,6 +4721,7 @@ function renderTopicMentions() {
     if (point.group.id.startsWith("barber-material-")) {
       const siblings = points.filter(other => other.group.id.startsWith("barber-material-") && other.x === point.x && other.y === point.y);
       const index = siblings.indexOf(point);
+      text.textContent = point.group.name.replace(" (Barber, reported)", " (reported)");
       const leftSide = point.x > width / 2;
       text.setAttribute("x", point.x + (leftSide ? -10 : 10));
       text.setAttribute("text-anchor", leftSide ? "end" : "start");

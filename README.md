@@ -377,6 +377,14 @@ systems or claimed capabilities. Broad ambiguous aliases such as “acid”, “
 corpus; they do not establish drug use, effectiveness, or a capability's existence.
 Aliases are a finite English list, so OCR errors and unlisted names can be missed.
 
+Hot Words tracks literal phrases across the indexed documents. Each row shows
+the number of occurrences under the current filters, including zero.
+Select a row with matches to inspect the original text. The initial list comes
+from Jake Barber’s December 2, 2026 records-preservation statement. A match can
+have an ordinary meaning, particularly “new moon.” Technologies includes one
+timestamped reference per material from that statement. The collection filter
+can isolate those references from machine-data documents.
+
 Catalog rebuilds publish `data/topic-mentions/` manifests and occurrence files
 limited to 20 MiB each. Only the selected view's data is loaded. The initial
 datasets scan 171,409 documents at machine-data revision
