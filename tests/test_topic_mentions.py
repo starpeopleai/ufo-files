@@ -17,6 +17,11 @@ class TopicMentionTests(unittest.TestCase):
         self.assertEqual([row["termId"] for row in rows["drugs"]], ["lsd", "dmt", "psilocybin", "psilocybin"])
         self.assertEqual([row["termId"] for row in rows["technologies"]], ["radar", "psionics", "emp"])
 
+    def test_hot_words_and_reported_materials(self):
+        rows = self.extract("NEW moon, new moons, ocean god, cosmic dream, glass bubbles and glass bubblesauce. Barber’s Material 1; material 2.")
+        self.assertEqual([row["termId"] for row in rows["hotwords"]], ["new-moon", "ocean-god", "cosmic-dream", "glass-bubbles"])
+        self.assertEqual([row["termId"] for row in rows["technologies"]], ["barber-material-1"])
+
     def test_long_aliases_are_one_occurrence(self):
         rows = self.extract("Lysergic acid diethylamide; 5-MeO-DMT; N,N-dimethyltryptamine; electromagnetic pulse.")
         self.assertEqual([row["termId"] for row in rows["drugs"]], ["lsd", "5-meo-dmt", "dmt"])

@@ -9,6 +9,12 @@ from pathlib import Path
 # Patterns are intentionally specific: bare acid, pot, mushrooms, AI and psi are
 # ambiguous and are not aliases. These are mentions, not verified capabilities.
 TOPICS = {
+    "hotwords": [
+        ("new-moon", "New Moon", r"new\s+moon"),
+        ("ocean-god", "Ocean God", r"ocean\s+god"),
+        ("cosmic-dream", "Cosmic Dream", r"cosmic\s+dream"),
+        ("glass-bubbles", "Glass Bubbles", r"glass\s+bubbles"),
+    ],
     "drugs": [
         ("lsd", "LSD", r"lysergic\s+acid\s+diethylamide|LSD(?:[ -]?25)?"),
         ("5-meo-dmt", "5-MeO-DMT", r"5[ -]?MeO[ -]?DMT|5[ -]methoxy[ -]N,?N[ -]dimethyltryptamine"),
@@ -33,6 +39,8 @@ TOPICS = {
         ("opium", "Opium", r"opium"),
     ],
     "technologies": [
+        ("barber-material-1", "Material 1 (Barber, reported)", r"(?:Jake\s+)?Barber[’']s\s+Material\s+1"),
+        ("barber-material-2", "Material 2 (Barber, reported)", r"(?:Jake\s+)?Barber[’']s\s+Material\s+2"),
         ("radar", "Radar", r"radars?|RADAR|radio\s+detection\s+and\s+ranging"),
         ("sonar", "Sonar", r"sonars?|sound\s+navigation\s+and\s+ranging"),
         ("lidar", "Lidar", r"lidars?|light\s+detection\s+and\s+ranging"),

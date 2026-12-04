@@ -309,6 +309,7 @@ p { max-width: 768px; }
 .chart-info-panel { position: absolute; top: calc(100% + 7px); right: -41px; width: min(360px, calc(100vw - 72px)); max-height: min(460px, calc(100vh - 190px)); overflow: auto; border: 1px solid var(--line-strong); border-radius: var(--radius); background: rgba(246,245,239,.98); box-shadow: 0 10px 28px rgba(17,17,17,.18); }
 .chart-info-title { display: block; padding: 12px 14px 9px; border-bottom: 1px solid var(--line); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
 .legend { display: flex; justify-content: flex-start; flex-wrap: wrap; gap: 10px 12px; margin: 0; padding: 12px 14px; border-bottom: 1px solid var(--line); background: transparent; color: var(--muted); font-size: 11px; }
+.material-reference { border: 0; background: transparent; color: inherit; padding: 0; font: inherit; text-decoration: underline; cursor: pointer; }
 .legend:empty { display: none; }
 .legend-item { display: flex; align-items: center; gap: 4px; }
 .legend-item i { width: 13px; height: 13px; display: inline-block; border: 1px solid var(--ink); border-radius: 0; background-color: var(--paper); }
