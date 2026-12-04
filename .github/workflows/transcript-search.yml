@@ -1,0 +1,52 @@
+name: Refresh transcript search
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 */6 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: transcript-search-index
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+      - name: Identify current public corpus
+        id: version
+        run: |
+          revision=$(git ls-remote https://github.com/starpeopleai/machine-data.git refs/heads/main | cut -f1)
+          test -n "$revision"
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+          git fetch --depth=1 origin refs/heads/corpus-search-index
+          git show FETCH_HEAD:manifest.json > "$RUNNER_TEMP/current-index.json"
+          current=$(jq -r .revision "$RUNNER_TEMP/current-index.json")
+          if [[ "$current" != "$revision" || "${{ github.event_name }}" == workflow_dispatch ]]; then
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Fetch pinned source objects
+        if: steps.version.outputs.build == 'true'
+        run: |
+          git init --bare "$RUNNER_TEMP/source.git"
+          git -C "$RUNNER_TEMP/source.git" fetch --no-tags --depth=1 https://github.com/starpeopleai/machine-data.git "${{ steps.version.outputs.revision }}"
+      - name: Build and publish immutable index
+        if: steps.version.outputs.build == 'true'
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/index" FETCH_HEAD
+          git -C "$RUNNER_TEMP/index" sparse-checkout disable
+          python3 scripts/build_transcript_search.py "$RUNNER_TEMP/source.git" "${{ steps.version.outputs.revision }}" "$RUNNER_TEMP/index"
+          cd "$RUNNER_TEMP/index"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.gz' manifest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Index machine-data at ${{ steps.version.outputs.revision }}"
+            jq -n --arg commit "$(git rev-parse HEAD)" '{commit:$commit}' > current.json
+            git add current.json
+            git commit -m "Activate verified transcript index"
+            git push origin HEAD:refs/heads/corpus-search-index
+          fi
