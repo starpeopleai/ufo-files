@@ -2208,7 +2208,7 @@ class CatalogTests(unittest.TestCase):
                         "sourceBlobSha": git_blob_sha(source), "excerpt": "The pilot saw a light."}
             claims_path = Path(directory) / "claims.json"
             claims_path.write_text(json.dumps({"claims": [{"id": "reviewed", "evidence": evidence}]}))
-            self.assertEqual(machine_data_paths(root), [])
+            self.assertEqual(machine_data_paths(root), [source])
             required = claim_source_paths(root, claims_path)
             self.assertEqual(machine_data_paths(root, required_paths=required), [source])
             catalog = build(root, Path(directory) / "output/catalog.json", 100, 100, claims_path=claims_path)
@@ -2748,7 +2748,7 @@ class CatalogTests(unittest.TestCase):
             shard = json.loads((output.parent / published["documentShards"][0]["path"]).read_text(encoding="utf-8"))
             self.assertEqual(len(shard["documents"]), 2)
 
-    def test_paired_collection_uses_only_english_translation(self):
+    def test_paired_collection_keeps_english_translation_and_unmatched_original(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory) / "machine-data"
             brazil = root / "Brazil-Government-UAP"
@@ -2824,11 +2824,12 @@ class CatalogTests(unittest.TestCase):
             paths = {document["path"] for document in catalog["documents"]}
 
             self.assertEqual(paths, {
+                "Brazil-Government-UAP/legacy-portuguese.txt",
                 "Brazil-Government-UAP/paired/Camara/RIC-679/document-one/en/translation.txt",
                 "Example/english-source.txt",
             })
             self.assertEqual(catalog["input"]["pairedLanguage"], "en")
-            paired_document = next(document for document in catalog["documents"] if document["source"] == "Brazil-Government-UAP")
+            paired_document = next(document for document in catalog["documents"] if document["id"] == "paired-document-one")
             self.assertEqual(paired_document["id"], "paired-document-one")
             self.assertEqual(paired_document["title"], "Document One")
             self.assertEqual(paired_document["bytes"], 1234)
