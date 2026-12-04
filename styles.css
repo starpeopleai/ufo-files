@@ -58,6 +58,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, [contenteditabl
 .button.primary { color: #fff; background: var(--green); border-color: var(--green); }
 .button:hover, .icon-button:hover { background: var(--chip, #ecebe4); }
 .icon-button { width: 34px; height: 34px; font-size: 17px; }
+.search-link { color:var(--ink); text-decoration:none; }
 .controls-button { display: none; place-items: center; padding: 0; }
 .controls-button svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: square; }
 .controls-close-icon { display: none; }
