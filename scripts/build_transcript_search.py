@@ -1,4 +1,6 @@
 """Build a static full-text document index from immutable machine-data Git blobs."""
+from array import array
+from tempfile import TemporaryDirectory
 import argparse
 import base64
 import gzip
@@ -8,6 +10,7 @@ from pathlib import Path
 import re
 import subprocess
 import unicodedata
+import zlib
 from functools import lru_cache
 
 CHUNK = 512
@@ -16,9 +19,9 @@ WORDS = re.compile(r"[^\W_]+")
 OCR = {"ufo-files-archive-ocr/v1", "ufo-files-archive-html/v1"}
 
 
-def terms(text):
+def tokens(text):
     normalized = unicodedata.normalize("NFKD", text.lower())
-    return set(WORDS.findall("".join(c for c in normalized if not unicodedata.category(c).startswith("M")) if not normalized.isascii() else normalized))
+    return WORDS.findall("".join(c for c in normalized if not unicodedata.category(c).startswith("M")) if not normalized.isascii() else normalized)
 
 
 @lru_cache(maxsize=16384)
@@ -53,6 +56,9 @@ def build(root, revision, out):
         if mode in (b"100644", b"100755") and "/" in path and not path.startswith((".", "tests/", "scripts/")):
             files[path] = oid
     index, last = {}, {}
+    # Spool by shard so a full-width hash never needs a corpus-sized in-memory table.
+    scratch = TemporaryDirectory()
+    partitions = [open(Path(scratch.name) / str(i), "wb") for i in range(64)]
     docs, count = [], 0
     out.mkdir(parents=True, exist_ok=True)
     with subprocess.Popen(["git", "-C", root, "cat-file", "--batch"], stdin=subprocess.PIPE, stdout=subprocess.PIPE) as git:
@@ -100,7 +106,8 @@ def build(root, revision, out):
                     body = rest if kind == "paired-header" else first + "\n" + rest
                 else:
                     continue
-            words = terms(body)
+            sequence = tokens(body)
+            words = set(sequence)
             if not words:
                 continue
             fallback = name.parents[1].name if "/paired/" in path else name.stem
@@ -111,6 +118,16 @@ def build(root, revision, out):
                     index[word] = bytearray()
                 index[word].extend(delta(count - last.get(word, 0)))
                 last[word] = count
+            pairs = {zlib.crc32((left + " " + right).encode())
+                     for left, right in zip(sequence, sequence[1:])}
+            batches = {}
+            for code in pairs:
+                partition = code % len(partitions)
+                if partition not in batches:
+                    batches[partition] = array("I")
+                batches[partition].extend((code, count))
+            for partition, batch in batches.items():
+                partitions[partition].write(batch.tobytes())
             count += 1
             if len(docs) == CHUNK:
                 shard(out, f"docs-{(count-1)//CHUNK}.gz", docs)
@@ -128,7 +145,27 @@ def build(root, revision, out):
         buckets[bucket][word] = base64.b64encode(postings).decode()
     for i, bucket in enumerate(buckets):
         shard(out, f"terms-{i}.gz", bucket)
-    (out / "manifest.json").write_bytes(encode(dict(schema=1, revision=commit, documents=count, chunk=CHUNK, buckets=BUCKETS)))
+    del buckets, index, last
+    for partition, file in enumerate(partitions):
+        file.close()
+        pairs, previous = {}, {}
+        with open(file.name, "rb") as source:
+            while block := source.read(1024 * 1024):
+                values = array("I")
+                values.frombytes(block)
+                it = iter(values)
+                for code, doc in zip(it, it):
+                    if code not in pairs:
+                        pairs[code] = bytearray()
+                    pairs[code].extend(delta(doc - previous.get(code, 0)))
+                    previous[code] = doc
+        shards = {i: {} for i in range(partition, BUCKETS, len(partitions))}
+        for code, posting in pairs.items():
+            shards[code % BUCKETS][str(code)] = base64.b64encode(posting).decode()
+        for bucket, entries in shards.items():
+            shard(out, f"pairs-{bucket}.gz", entries)
+    scratch.cleanup()
+    (out / "manifest.json").write_bytes(encode(dict(schema=1, revision=commit, documents=count, chunk=CHUNK, buckets=BUCKETS, pairBits=32)))
     print(f"Indexed {count:,} records at {commit}", flush=True)
 
 

@@ -25,7 +25,8 @@ jobs:
           git fetch --depth=1 origin refs/heads/corpus-search-index
           git show FETCH_HEAD:manifest.json > "$RUNNER_TEMP/current-index.json"
           current=$(jq -r .revision "$RUNNER_TEMP/current-index.json")
-          if [[ "$current" != "$revision" || "${{ github.event_name }}" == workflow_dispatch ]]; then
+          pair_bits=$(jq -r .pairBits "$RUNNER_TEMP/current-index.json")
+          if [[ "$pair_bits" != "32" || "$current" != "$revision" || "${{ github.event_name }}" == workflow_dispatch ]]; then
             echo "build=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Fetch pinned source objects

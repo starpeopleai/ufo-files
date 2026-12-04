@@ -6,6 +6,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import unittest
+import zlib
 
 from scripts.build_transcript_search import BUCKETS, build
 
@@ -34,3 +35,6 @@ class TranscriptSearchTests(unittest.TestCase):
             self.assertEqual(postings("sphere"), bytes([0, 1]))
             self.assertFalse(postings("metadataonly"))
             self.assertFalse(postings("unpublished"))
+            code = zlib.crc32(b"luminous sphere")
+            values = json.loads(gzip.decompress((out / f"pairs-{code % BUCKETS}.gz").read_bytes()))
+            self.assertEqual(base64.b64decode(values[str(code)]), bytes([0]))
