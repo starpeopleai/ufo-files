@@ -56,5 +56,16 @@ class MultilingualExportTests(unittest.TestCase):
 
     def test_original_ocr_is_not_double_counted(self):
         with tempfile.TemporaryDirectory() as d:
-            root=Path(d);path=self.fixture(root);legacy=root/'Chile-SEFAA/legacy.txt';legacy.write_text('{"schema":"ufo-files-archive-ocr/v1"}\noriginal OCR')
+            root=Path(d);path=self.fixture(root);legacy=root/'Chile-SEFAA/legacy.txt';legacy.write_text('{"schema":"ufo-files-archive-ocr/v1","source_file":"Chile-SEFAA/documents/report.pdf"}\noriginal OCR')
             self.assertEqual(machine_data_paths(root),[path])
+
+
+    def test_failed_translation_falls_back_to_original(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            path = self.fixture(root)
+            (path.parent.parent / "qa.json").write_text('{"status":"failed"}')
+            original = root / "Chile-SEFAA/documents/report.txt"
+            original.parent.mkdir()
+            original.write_text('{"schema":"ufo-files-archive-ocr/v1","source_file":"Chile-SEFAA/documents/report.pdf"}\nOriginal text')
+            self.assertEqual(machine_data_paths(root), [original])

@@ -2273,6 +2273,7 @@ def read_ocr(path: Path) -> tuple[dict, list[str]] | None:
         ):
             return None
         metadata["source_file"] = source.get("original_title") or source.get("relative_path") or path.name
+        metadata["source_relative_path"] = source.get("relative_path")
         metadata["source_title"] = source.get("original_title")
         metadata["source_bytes"] = source.get("bytes") or path.stat().st_size
         metadata["source_sha256"] = source.get("sha256")
@@ -2316,6 +2317,7 @@ def read_ocr(path: Path) -> tuple[dict, list[str]] | None:
             return None
         if canonical_source:
             metadata["source_file"] = canonical_source.get("original_title") or canonical_source.get("relative_path") or metadata["source_file"]
+            metadata["source_relative_path"] = canonical_source.get("relative_path") or metadata.get("source_relative_path")
             metadata["source_title"] = canonical_source.get("original_title") or metadata.get("source_title")
             metadata["source_bytes"] = canonical_source.get("bytes") or metadata["source_bytes"]
             metadata["source_sha256"] = canonical_source.get("sha256") or metadata.get("source_sha256")
@@ -2386,12 +2388,35 @@ def validate_input_tree(input_root: Path) -> None:
                 raise ValueError(f"Unsafe source input entry (symlink or special file): {relative}")
 
 
-def machine_data_paths(input_root: Path, paired_language: str = "en", required_paths: Iterable[Path] = ()) -> list[Path]:
-    """Select one textual representation per collection.
+def source_identity(metadata: dict, collection: str) -> str:
+    value = metadata.get("source_relative_path") or metadata.get("source_file")
+    if not isinstance(value, str) or not value:
+        return ""
+    path = value.removeprefix("originals/").removeprefix(collection + "/")
+    return f"{collection}/{path}"
 
-    Collections with a ``paired`` tree are multilingual derived datasets. For
-    those collections, ingest only the requested translation and exclude both
-    the root-language exports and canonical source-language copies. Legacy
+
+def original_source_metadata(path: Path) -> dict:
+    if path.suffix.lower() == ".tsv":
+        sidecar = path.with_suffix(".source.json")
+        if not sidecar.is_file():
+            return {}
+        path = sidecar
+    with path.open(encoding="utf-8", errors="replace") as stream:
+        try:
+            metadata = json.load(stream) if path.suffix == ".json" else json.loads(stream.readline())
+        except ValueError:
+            return {}
+    schemas = {"ufo-files-archive-ocr/v1", "ufo-files-archive-html/v1", "ufo-files-archive-media-transcripts/v1"}
+    return metadata if isinstance(metadata, dict) and metadata.get("schema") in schemas else {}
+
+
+def machine_data_paths(input_root: Path, paired_language: str = "en", required_paths: Iterable[Path] = ()) -> list[Path]:
+    """Select translated or original text for each document.
+
+    Collections with a ``paired`` tree are multilingual derived datasets.
+    English builds prefer validated translations and retain unmatched originals.
+    Explicit canonical-language builds keep their existing scope. Legacy
     collections without paired data retain their existing traversal.
     """
     validate_input_tree(input_root)
@@ -2400,6 +2425,8 @@ def machine_data_paths(input_root: Path, paired_language: str = "en", required_p
         if child.is_dir() and (child / "paired").is_dir()
     }
     selected = []
+    originals = []
+    translations = {}
     multilingual = {}
     def walk_error(error):
         raise ValueError("Cannot enumerate source input tree") from error
@@ -2416,6 +2443,9 @@ def machine_data_paths(input_root: Path, paired_language: str = "en", required_p
         if set(parts) & SKIP_PARTS:
             continue
         if parts and parts[0] in paired_collections:
+            if paired_language == "en" and parts[1] != "paired" and path.suffix.lower() in {".txt", ".tsv"}:
+                originals.append(path)
+                continue
             canonical_pair = (
                 paired_language in PAIRED_SCHEMA_FAMILIES
                 and len(parts) >= 4
@@ -2448,10 +2478,36 @@ def machine_data_paths(input_root: Path, paired_language: str = "en", required_p
             if key not in multilingual or rank > multilingual[key][0]:
                 multilingual[key] = (rank, path)
             continue
+        if parts[0] in paired_collections and paired_language == "en":
+            parsed = read_ocr(path)
+            if not parsed:
+                continue
+            translations[path] = parsed[0]
         selected.append(path)
+    # Use the source identity validated by the multilingual reader, not the
+    # versioned export directory or the human-readable title.
+    for (source_file, sha), (_, path) in multilingual.items():
+        translations[path] = {"source_file": source_file, "source_sha256": sha}
+    by_source = collections.defaultdict(list)
+    for path, metadata in translations.items():
+        collection = path.relative_to(input_root).parts[0]
+        by_source[source_identity(metadata, collection)].append((metadata.get("source_sha256"), path))
+    required = set(required_paths)
+    omit_translations = set()
+    for path in sorted(originals):
+        metadata = original_source_metadata(path)
+        if not metadata:
+            continue
+        identity = source_identity(metadata, path.relative_to(input_root).parts[0])
+        sha = metadata.get("source_sha256")
+        matches = [paired for digest, paired in by_source.get(identity, []) if identity and (not digest or not sha or digest == sha)]
+        if path in required:
+            omit_translations.update(matches)
+        elif not matches:
+            selected.append(path)
     # Reviewed claims remain bound to the exact archived text, even when a
     # collection gains paired exports. Never silently substitute a translation.
-    return sorted(set(selected + [entry[1] for entry in multilingual.values()]) | set(required_paths))
+    return sorted(((set(selected) | set(translations)) - omit_translations) | required)
 
 
 def read_tsv(path: Path) -> tuple[dict, list[str], int] | None:
