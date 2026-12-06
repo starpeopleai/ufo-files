@@ -3,6 +3,7 @@ import { project, worldWidth, worldHeight } from "./equal-earth.mjs";
 const ns = "http://www.w3.org/2000/svg";
 const clamp = (value, low, high) => Math.max(low, Math.min(high, value));
 const maxZoom = 24;
+const overlaps = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
 function svg(tag, attrs = {}, content = "") {
   const node = document.createElementNS(ns, tag);
   for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
@@ -11,12 +12,16 @@ function svg(tag, attrs = {}, content = "") {
 }
 
 export async function loadLand() {
-  const response = await fetch(new URL("./crash-world.svg", import.meta.url));
-  if (!response.ok) throw new Error(`Crash Site basemap unavailable (${response.status})`);
-  const doc = new DOMParser().parseFromString(await response.text(), "image/svg+xml");
-  const paths = [...doc.querySelectorAll("path")].map(node => node.getAttribute("d"));
-  if (!paths.length) throw new Error("Crash Site basemap contains no country outlines");
-  return paths;
+  const [world, states] = await Promise.all(["./crash-world.svg", "./crash-us-states.json"].map(async file => {
+    const response = await fetch(new URL(file, import.meta.url));
+    if (!response.ok) throw new Error(`Crash Site basemap unavailable (${response.status})`);
+    return response;
+  }));
+  const [svgText, us] = await Promise.all([world.text(), states.json()]);
+  const doc = new DOMParser().parseFromString(svgText, "image/svg+xml");
+  const countries = [...doc.querySelectorAll("path")].map(node => node.getAttribute("d"));
+  if (!countries.length) throw new Error("Crash Site basemap contains no country outlines");
+  return {countries, us};
 }
 
 function graticule() {
@@ -39,7 +44,7 @@ function placeLabel(point, textWidth, labels, pins, width, height) {
       const y = point.y + dy;
       const box = { left: x - 3, top: y - 12, right: x + textWidth + 3, bottom: y + 4 };
       if (box.left < 1 || box.top < 1 || box.right > width || box.bottom > height) continue;
-      if (labels.some(b => b.left < box.right && b.right > box.left && b.top < box.bottom && b.bottom > box.top)) continue;
+      if (labels.some(b => overlaps(b, box))) continue;
       if (pins.some(p => p.x + 3 > box.left && p.x - 3 < box.right && p.y + 3 > box.top && p.y - 3 < box.bottom)) continue;
       labels.push(box);
       return { x, y, endX: side === 1 ? x - 2 : x + textWidth + 2 };
@@ -49,7 +54,7 @@ function placeLabel(point, textWidth, labels, pins, width, height) {
 }
 
 export class CrashSiteMap {
-  constructor(chart, paths, sites, inspect, saveCamera, saved) {
+  constructor(chart, basemap, sites, inspect, saveCamera, saved) {
     this.chart = chart;
     this.sites = sites.map(site => ({site, point: project(site.longitude, site.latitude)}));
     this.inspect = inspect;
@@ -59,14 +64,15 @@ export class CrashSiteMap {
     this.pointers = new Map();
     this.layer = svg("g", {class: "crash-cartography", "aria-hidden": "true"});
     const countries = svg("g", {class: "crash-countries", "fill-rule": "evenodd"});
-    for (const d of paths) countries.append(svg("path", {d}));
-    const terrain = svg("image", {href: new URL("./crash-relief.png", import.meta.url).href, x: -worldWidth / 2, y: -worldHeight / 2,
-      width: worldWidth, height: worldHeight, preserveAspectRatio: "none", class: "crash-relief"});
-    this.layer.append(countries, terrain, svg("path", {d: graticule(), class: "crash-grid"}));
+    for (const d of basemap.countries) countries.append(svg("path", {d}));
+    this.layer.append(countries, svg("path", {d: graticule(), class: "crash-grid"}),
+      svg("path", {d: basemap.us.border, class: "crash-state-borders", "vector-effect": "non-scaling-stroke"}));
+    this.states = basemap.us.labels;
+    this.stateLabels = svg("g", {class: "crash-state-labels", "aria-hidden": "true"});
     this.marks = svg("g", {class: "crash-sites"});
     this.surface = svg("svg", {width: "100%", height: "100%", tabindex: 0, role: "group",
       "aria-label": "Crash Site world map. Use plus and minus to zoom, arrow keys to pan, and Home to fit the world."});
-    this.surface.append(svg("rect", {width: "100%", height: "100%", fill: "#f4f3ec", "aria-hidden": "true"}), this.layer, this.marks);
+    this.surface.append(svg("rect", {width: "100%", height: "100%", fill: "#f4f3ec", "aria-hidden": "true"}), this.layer, this.stateLabels, this.marks);
     chart.replaceChildren(this.surface);
     this.bindGestures();
   }
@@ -135,6 +141,23 @@ export class CrashSiteMap {
       fragment.append(group);
     }
     this.marks.replaceChildren(fragment);
+    const stateLabels = document.createDocumentFragment();
+    if (scale >= 2) {
+      // Lay state labels in screen coordinates after reserving room for site names and clusters.
+      const boxAround = ({x,y}, r) => ({left:x-r, right:x+r, top:y-r, bottom:y+r});
+      const occupied = [...labels, ...pins.map(p => boxAround(p, 6)), ...Array.from(this.clusters.values(), p => boxAround(p, 11))];
+      for (const state of this.states) {
+        const x = state.x * scale + tx, y = state.y * scale + ty;
+        const box = {left:x-9, right:x+9, top:y-7, bottom:y+7};
+        if (box.left < 0 || box.right > width || box.top < 0 || box.bottom > height) continue;
+        if (occupied.some(b => overlaps(b, box))) continue;
+        occupied.push(box);
+        const label = svg("text", {x, y:y+3, class:"crash-state-label"}, state.code);
+        label.append(svg("title", {}, state.name));
+        stateLabels.append(label);
+      }
+    }
+    this.stateLabels.replaceChildren(stateLabels);
     if (focused) this.marks.querySelector(`[data-crash-site="${CSS.escape(focused)}"]`)?.focus({preventScroll:true});
     document.querySelector("#crashZoomOut").disabled = camera.k <= 1;
     document.querySelector("#crashZoomIn").disabled = camera.k >= maxZoom;
