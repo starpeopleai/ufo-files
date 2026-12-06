@@ -359,7 +359,7 @@ const DEFAULT = {
   coverageRows: "collection", coverageColumns: "category", coverageMetric: "documentCount", coverageCompare: false,
   coverageACollection: "all", coverageAFrom: "", coverageATo: "", coverageBCollection: "all", coverageBFrom: "", coverageBTo: "",
   topicTerm: "all", topicSearch: "",
-  crashRegion: "all",
+  crashRegion: "all", crashCamera: null,
   fieldEvidence: "all", clockPeriod: "all", clockSearch: "", clockResolution: "hour",
   bloodType: "all", bloodSearch: "", bloodView: "scatter",
   whitepaperAnchor: "",
@@ -2489,8 +2489,7 @@ function renderScatter() {
   setSummary(`${data.length} entities`, "scatter");
 }
 
-let crashMap;
-let crashMapPromise;
+let crashMap, crashView, crashMapPromise;
 
 function loadCrashMap() {
   if (!crashMapPromise) {
@@ -2499,14 +2498,8 @@ function loadCrashMap() {
         if (!response.ok) throw new Error(`Crash site reports unavailable (${response.status})`);
         return response.json();
       }),
-      fetch("assets/map/world-countries.svg").then(async response => {
-        if (!response.ok) throw new Error(`Country map unavailable (${response.status})`);
-        const map = new DOMParser().parseFromString(await response.text(), "image/svg+xml");
-        const land = [...map.querySelectorAll("path")].map(path => path.getAttribute("d")).join(" ");
-        if (!land) throw new Error("Country map contains no land outlines");
-        return land;
-      })
-    ]).then(([sites, land]) => { crashMap = { sites, land }; }).catch(error => {
+      import("./assets/map/crash-map.mjs").then(async module => ({ MapView: module.CrashSiteMap, land: await module.loadLand() }))
+    ]).then(([sites, basemap]) => { crashMap = { sites, ...basemap }; }).catch(error => {
       crashMapPromise = null;
       throw error;
     });
@@ -2514,105 +2507,33 @@ function loadCrashMap() {
   return crashMapPromise;
 }
 
-function projectCrashSite(longitude, latitude, width) {
-  // Match the full longitude and latitude extent of the Natural Earth SVG.
-  return { x: (longitude + 180) * width / 360, y: (90 - latitude) * width / 360 };
-}
-
-function crashSiteCallout(point, placed) {
-  // Keep the dot at the reported locality, displacing only its numbered label.
-  const offsets = [[15, -15], [-15, 15], [15, 15], [-15, -15], [0, -35], [35, 0], [0, 35], [-35, 0]];
-  const [dx, dy] = offsets.find(([x, y]) =>
-    placed.every(other => Math.hypot(point.x + x - other.x, point.y + y - other.y) >= 23)) || offsets[0];
-  return { x: point.x + dx, y: point.y + dy };
-}
-
 function renderCrashSites() {
-  const { svg, width, height } = clearChart();
-  const sites = crashMap.sites.filter(site => state.config.crashRegion === "all" || site.region === state.config.crashRegion);
-  const margin = width < 600 ? 14 : 32;
-  const available = Math.max(1, width - margin * 2);
-  const columns = Math.min(3, Math.max(1, Math.floor(available / 245)));
-  const rows = Math.ceil(sites.length / columns);
-  const rowHeight = 46;
-  const header = 34;
-  const indexHeading = 30;
-  const indexHeight = indexHeading + rows * rowHeight;
-  const mapRoom = Math.max(height - header - indexHeight - 28, height * .6);
-  const mapWidth = Math.min(available, mapRoom * 2);
-  const mapHeight = mapWidth / 2;
-  const sheetHeight = header + mapHeight + indexHeading + rows * rowHeight + 16;
-  const drawnHeight = Math.max(height, sheetHeight);
-  if (drawnHeight > height) svg.style.height = `${drawnHeight}px`;
-  svg.setAttribute("viewBox", `0 0 ${width} ${drawnHeight}`);
-  const left = (width - mapWidth) / 2;
-  const top = header + Math.max(0, (height - sheetHeight) / 2);
-  const text = (x, y, value, cls) => el("text", { x, y, class: cls }, value);
-
-  svg.append(text(left, top - 10, "REPORTED CRASH SITES", "crash-heading"));
-  const projection = text(left + mapWidth, top - 10, "EQUIRECTANGULAR", "crash-caption");
-  projection.setAttribute("text-anchor", "end");
-  svg.append(projection);
-  const base = el("g", { transform: `translate(${left} ${top}) scale(${mapWidth / 2000})`, "aria-hidden": "true" });
-  base.append(el("rect", { width: 2000, height: 1000, fill: "#f8f7f2" }));
-  base.append(el("path", { d: crashMap.land, fill: "#dbd9cd", stroke: "#98968c", "stroke-width": 1.15 }));
-  svg.append(base);
-  const grid = el("g", { stroke: "#aaa79b", "stroke-opacity": .48, "stroke-width": .6, "stroke-dasharray": "2 4", "aria-hidden": "true" });
-  for (let lon = -120; lon <= 120; lon += 60) {
-    const x = left + projectCrashSite(lon, 0, mapWidth).x;
-    grid.append(el("line", { x1: x, x2: x, y1: top, y2: top + mapHeight }));
+  if (!crashView?.surface.isConnected) {
+    const { svg } = clearChart();
+    crashView = new crashMap.MapView(svg, crashMap.land, crashMap.sites, site => {
+      state.selected = site.id;
+      showInspector("Reported crash site", site.name, [], site.evidence, site.note, `${site.date} · ${site.locality}`);
+      if (site.geonamesId) {
+        const source = document.createElement("a");
+        source.href = `https://www.geonames.org/${site.geonamesId}/`;
+        source.target = "_blank";
+        source.rel = "noopener noreferrer";
+        source.textContent = "Locality coordinates · GeoNames ↗";
+        $("#inspectorContent .inspect-subtitle").insertAdjacentElement("afterend", source);
+      }
+    }, camera => {
+      if (state.config.type === "crash-site") {
+        state.config.crashCamera = camera;
+        persistHash();
+      }
+    }, state.config.crashCamera);
   }
-  for (let lat = -60; lat <= 60; lat += 30) {
-    const y = top + projectCrashSite(0, lat, mapWidth).y;
-    grid.append(el("line", { x1: left, x2: left + mapWidth, y1: y, y2: y }));
-  }
-  svg.append(grid, el("rect", { x: left, y: top, width: mapWidth, height: mapHeight, fill: "none", stroke: "#b7b4a8" }));
-  const indexTop = top + mapHeight;
-  const indexWidth = Math.min(available, Math.max(mapWidth, columns * 210));
-  const indexLeft = (width - indexWidth) / 2;
-  svg.append(text(indexLeft, indexTop + 21, `SITE INDEX · ${sites.length}`, "crash-heading"));
-
-  const placed = [];
-  sites.forEach((site, index) => {
-    const point = projectCrashSite(site.longitude, site.latitude, mapWidth);
-    point.x += left;
-    point.y += top;
-    const tag = crashSiteCallout(point, placed);
-    placed.push(tag);
-    const number = String(crashMap.sites.indexOf(site) + 1).padStart(2, "0");
-    const button = () => {
-      const group = el("g", { class: state.selected === site.id ? "crash-button is-selected" : "crash-button", "data-crash-site": site.id, tabindex: 0, role: "button", "aria-label": `${site.name}, ${site.date}. Inspect report.` });
-      group.append(el("title", {}, `${site.name} · ${site.date} · ${site.locality}`));
-      const open = () => {
-        state.selected = site.id;
-        showInspector("Reported crash site", site.name, [], site.evidence, site.note, `${site.date} · ${site.locality}`);
-      };
-      group.addEventListener("click", open);
-      group.addEventListener("keydown", event => {
-        if (["Enter", " "].includes(event.key)) { event.preventDefault(); open(); }
-      });
-      return group;
-    };
-    const marker = button();
-    marker.append(el("line", { x1: point.x, y1: point.y, x2: tag.x, y2: tag.y, stroke: "#282720", "stroke-width": 1 }));
-    marker.append(el("circle", { cx: point.x, cy: point.y, r: 2.8, fill: "#282720", stroke: "#fffef9", "stroke-width": 1 }));
-    marker.append(el("circle", { cx: tag.x, cy: tag.y, r: 10, class: "crash-badge" }));
-    marker.append(text(tag.x, tag.y + 3, number, "crash-number"));
-    svg.append(marker);
-
-    const x = indexLeft + index % columns * indexWidth / columns;
-    const y = indexTop + indexHeading + Math.floor(index / columns) * rowHeight;
-    const row = button();
-    row.append(el("rect", { x, y, width: indexWidth / columns - 6, height: rowHeight - 2, class: "crash-row" }));
-    row.append(el("circle", { cx: x + 13, cy: y + 19, r: 10, class: "crash-badge" }));
-    row.append(text(x + 13, y + 22, number, "crash-number"));
-    row.append(text(x + 32, y + 16, `${site.name} · ${site.year}`, "crash-name"));
-    row.append(text(x + 32, y + 32, site.locality, "crash-caption"));
-    svg.append(row);
-  });
-  $("#legend").innerHTML = '<span class="legend-item">One numbered mark per reported locality</span>';
-  setSummary(`${sites.length} of ${crashMap.sites.length} reported sites`, "crash-site");
-  if (!sites.length) svg.append(text(left, indexTop + 44, "No reported sites in this region.", "crash-caption"));
+  const { width, height } = dimensions();
+  crashView.layout(width, height, state.config.crashRegion, state.selected);
+  const count = crashMap.sites.filter(site => state.config.crashRegion === "all" || site.region === state.config.crashRegion).length;
+  $("#legend").innerHTML = '<span class="legend-item">Dot · locality</span><span class="legend-item">Ring · approximate region</span><span class="legend-item">Number · select to zoom to nearby sites</span>';
+  setSummary(`${count} of ${crashMap.sites.length} reported sites · Equal Earth · Natural Earth 1:10m`, "crash-site");
+  if (!count) showEmpty();
 }
 
 function renderMap() {
@@ -7237,7 +7158,7 @@ function pdfGraphProperties() {
   const add = (name, key, value = config[key]) => properties.push([name, pdfGraphPropertyValue(key, value)]);
   const addText = (name, value) => properties.push([name, value]);
   if (config.type === "crash-site") {
-    return [["Graph type", "Crash Site"], ["Projection", "Equirectangular"], ["Marks", "Reported localities"], ["Region", config.crashRegion === "all" ? "All regions" : config.crashRegion]];
+    return [["Graph type", "Crash Site"], ["Projection", "Equal Earth (equal area)"], ["Basemap", "Natural Earth 1:10m"], ["Zoom", `${Number((crashView?.camera.k || 1).toFixed(1))}×`], ["Marks", "Reported localities"], ["Region", config.crashRegion === "all" ? "All regions" : config.crashRegion]];
   }
   const usesRelationships = ["scatter", "map", "timeline"].includes(config.type);
   const usesEntities = config.type === "table"
@@ -8232,6 +8153,9 @@ window.addEventListener("ufo-solar-drilldown", event => {
 window.addEventListener("ufo-solar-select", event => {
   if(state.config.type==="solar"&&event.detail?.name)inspectSolarNode(event.detail);
 });
+$("#crashZoomIn").addEventListener("click", () => crashView?.zoom(1.5));
+$("#crashZoomOut").addEventListener("click", () => crashView?.zoom(1 / 1.5));
+$("#crashFit").addEventListener("click", () => crashView?.reset());
 $("#exportButton").addEventListener("click", exportCurrent);
 $("#closeInspector").addEventListener("click", closeInspector);
 $("#resetZoom").addEventListener("click", () => {

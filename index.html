@@ -6,7 +6,7 @@
   <meta name="description" content="Build evidence-backed relationship graphs from the UFO Files archive.">
   <title>UFO Files — Star People</title>
   <link rel="icon" href="assets/brand/favicon.png?v=exception-1">
-  <link rel="stylesheet" href="styles.css?v=picker-hint">
+  <link rel="stylesheet" href="styles.css?v=crash-map-2">
 </head>
 <body>
   <header class="topbar">
@@ -109,6 +109,12 @@
       <div class="chart-wrap" id="chartWrap">
         <div class="loading" id="loadingState"><span></span>Reading local catalog…</div>
         <svg id="chart" role="img" aria-labelledby="graphKicker headerRecordCount"></svg>
+        <div class="crash-navigation" role="group" aria-label="Map navigation">
+          <button type="button" id="crashZoomOut" aria-label="Zoom out">−</button>
+          <output id="crashZoomLevel" aria-label="Map zoom">1×</output>
+          <button type="button" id="crashZoomIn" aria-label="Zoom in">+</button>
+          <button type="button" id="crashFit">Fit world</button>
+        </div>
         <div id="mapView" class="map-view" role="img" aria-labelledby="graphKicker headerRecordCount" hidden>
           <canvas id="globeCanvas" tabindex="0" aria-label="Interactive Earth and Moon map. Animation starts paused; use Play to start the time-compressed, synchronously rotating Moon orbit. Drag or use arrow keys to rotate the Earth and Moon together; scroll or use plus and minus to zoom."></canvas>
           <div id="globeLabels" class="globe-labels" aria-hidden="true"></div>
@@ -190,7 +196,7 @@
   <script src="vendor/qrcode-generator.js" defer></script>
   <script src="whitepaper.js?v=chart-header-v1" defer></script>
   <script src="assets/field-evidence.js?v=2" defer></script>
-  <script src="app.js?v=hot-words" defer></script>
+  <script src="app.js?v=crash-map-2" defer></script>
   <script>
     window.addEventListener("error", event => {
       if (event.target?.id === "globeModule") {
