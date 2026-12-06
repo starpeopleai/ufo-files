@@ -5390,3 +5390,23 @@ test("sighting means use each plotted node once and respect angular wraparound",
   assert.ok(Math.abs(mean([{angle: 359}, {angle: 1}], "azimuth")) < 1e-8);
   assert.equal(mean([{angle: 270}], "azimuth"), 270);
 });
+
+test("Crash Site has its own graph type and places reviewed localities on the full world extent", () => {
+  const source = fs.readFileSync("app.js", "utf8").split("$$('.step-heading')")[0];
+  const context = vm.createContext({ URLSearchParams, location: { hash: "" } });
+  vm.runInContext(source, context);
+  const run = expression => JSON.parse(vm.runInContext(`JSON.stringify(${expression})`, context));
+  assert.deepEqual(run('TYPES.filter(type => ["map", "crash-site"].includes(type.id)).map(type => type.label)'), ["Map", "Crash Site"]);
+  assert.deepEqual(run('projectCrashSite(-180, 90, 600)'), { x: 0, y: 0 });
+  assert.deepEqual(run('projectCrashSite(180, -90, 600)'), { x: 600, y: 300 });
+  assert.deepEqual(run('projectCrashSite(0, 0, 600)'), { x: 300, y: 150 });
+  const sites = JSON.parse(fs.readFileSync("data/crash-sites.json", "utf8"));
+  assert.ok(sites.length > 0);
+  assert.equal(new Set(sites.map(site => site.id)).size, sites.length);
+  for (const site of sites) {
+    assert.ok(Number.isFinite(site.latitude) && Math.abs(site.latitude) <= 90);
+    assert.ok(Number.isFinite(site.longitude) && Math.abs(site.longitude) <= 180);
+    assert.ok(site.region && site.locality && site.date && site.note);
+    assert.ok(site.evidence.length && site.evidence.every(item => item.excerpt && item.sourceLabel && new URL(item.sourceURL).protocol === "https:"));
+  }
+});

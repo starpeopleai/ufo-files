@@ -1,0 +1,38 @@
+[
+  {
+    "id": "roswell", "name": "Roswell", "locality": "Corona, New Mexico, US", "region": "North America",
+    "date": "July 1947", "year": 1947, "latitude": 34.25, "longitude": -105.60,
+    "note": "The marker locates Corona, the town near the ranch where debris was recovered. The Air Force attributed the debris to the Project MOGUL balloon program.",
+    "evidence": [{"sourceLabel": "US Air Force · The Roswell Report, congressional inquiry reproduced in the archive", "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Black-Vault-UFO/pdfs/the-roswell-report-fact-versus-fiction-in-the-new-mexico-desert.txt#L1745-L1751", "excerpt": "an object which crashed on the property he managed outside Corona"}]
+  },
+  {
+    "id": "bandelier", "name": "Bandelier", "locality": "Bandelier, New Mexico, US", "region": "North America",
+    "date": "24 April 1954", "year": 1954, "latitude": 35.78, "longitude": -106.27,
+    "note": "The account describes a secondhand rumor and spells the place “Bandolier.” The marker locates the Bandelier area in New Mexico. The account gives no impact coordinates.",
+    "evidence": [{"sourceLabel": "DPIArchive · Clark C. McClelland, tribute to Leonard H. Stringfield", "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/DPIArchive/documents/122070-a-tribute-to-honor-ufologist-leonard-h-stringfield-and-my-connection-to-him-by-clark-c-mcclelland.txt#L196-L197", "excerpt": "KA also heard some other rumors that another UFO had crashed near Bandolier, New Mexico on April 24, 1954."}]
+  },
+  {
+    "id": "kecksburg", "name": "Kecksburg", "locality": "Pennsylvania, US", "region": "North America",
+    "date": "9 December 1965", "year": 1965, "latitude": 40.18, "longitude": -79.46,
+    "note": "The marker locates Kecksburg. Clifford Stone’s retrospective account describes an object reported in the surrounding area.",
+    "evidence": [{"sourceLabel": "DPIArchive · Clifford Stone, Operation Blue Fly, 1992", "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/DPIArchive/documents/124136-clifford-stone-operation-blue-fly-february-21-1992.txt#L66-L68", "excerpt": "On December 9, 1965 \"something\" crashed/landed in the kecksburg, PA area"}]
+  },
+  {
+    "id": "shag-harbour", "name": "Shag Harbour", "locality": "Nova Scotia, Canada", "region": "North America",
+    "date": "4 October 1967", "year": 1967, "latitude": 43.50, "longitude": -65.72,
+    "note": "Witnesses reported lights entering the water off Shag Harbour. The search found no wreckage. The marker locates the coastal community.",
+    "evidence": [{"sourceLabel": "Office of the Chief Science Advisor of Canada · Sky Canada report, p. 23 of the PDF", "sourceURL": "https://ised-isde.canada.ca/site/science/sites/default/files/documents/sky-canada-report.pdf#page=23", "excerpt": "Witnesses reported seeing a row of lights descending and entering the water."}]
+  },
+  {
+    "id": "pokhara", "name": "Pokhara", "locality": "Kaski, Nepal", "region": "Asia",
+    "date": "25 March 1968", "year": 1968, "latitude": 28.21, "longitude": 83.99,
+    "note": "The report places debris at Baltichaur, about five miles northeast of Pokhara. The marker locates Pokhara as the reference town. US investigators later considered reentering Soviet space hardware a possible origin.",
+    "evidence": [{"sourceLabel": "CIA · Information report on sightings in Ladakh, Nepal, Sikkim and Bhutan, p. 3", "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/War-Gov-PURSUE/release-03/documents/cia-uap-016-sightings-of-unidentified-flying-ojbects-in-ladakh-nepal-sikkim-and-bhutan.txt#L215-L232", "excerpt": "in a crater at Baltichaur, five miles NE of Pokhara."}, {"sourceLabel": "US Department of State · Project Moon Dust cables, p. 6 of the PDF", "sourceURL": "https://www.governmentattic.org/54docs/ProjMoondust1967-1972.pdf#page=6", "excerpt": "some pieces could be of Soviet origin, possibly Cosmos 208"}]
+  },
+  {
+    "id": "varginha", "name": "Varginha", "locality": "Minas Gerais, Brazil", "region": "South America",
+    "date": "20 January 1996", "year": 1996, "latitude": -21.55, "longitude": -45.43,
+    "note": "Varginha’s municipal heritage dossier reproduces a book synopsis alleging a crash near the city. The marker locates the city. The dossier also records local authorities’ denials.",
+    "evidence": [{"sourceLabel": "Município de Varginha · Heritage dossier, English translation, book synopsis", "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Brazil-Government-UAP/paired/Municipio-de-Varginha/CASO-ET-VARGINHA/DOSSIE-DE-REGISTRO-CASO-ET-DE-VARGINHA/en/translation.txt#L3689-L3691", "excerpt": "According to numerous eyewitnesses, an unidentified flying object crashed near Varginha, Brazil on January 20, 1996."}]
+  }
+]

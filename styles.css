@@ -917,3 +917,16 @@ body.graph-fullscreen .topbar :is(.chart-identity, .top-actions) { display: none
   .step-heading::after { display: none; }
   .step-heading { padding-inline: 4px; }
 }
+
+.crash-site-active .builder-panel .step:is([data-step="2"], [data-step="3"], [data-step="4"]) { display: none; }
+.crash-site-active .chart-wrap { overflow-y: auto; }
+.crash-heading, .crash-caption, .crash-name, .crash-number { font-family: inherit; }
+.crash-heading { fill: var(--ink); font-size: 11px; font-weight: 700; letter-spacing: .07em; }
+.crash-caption { fill: #57564e; font-size: 10px; }
+.crash-name { fill: var(--ink); font-size: 13px; font-weight: 700; }
+.crash-button { cursor: pointer; }
+.crash-row { fill: transparent; }
+.crash-badge { fill: #282720; stroke: #fffef9; stroke-width: 1.5; }
+.crash-number { fill: #fffef9; text-anchor: middle; font-size: 10px; font-weight: 700; }
+.crash-button:is(:hover, :focus-visible, .is-selected) .crash-row { fill: #efeee6; }
+.crash-button:is(:hover, :focus-visible, .is-selected) .crash-badge { stroke: #282720; stroke-width: 3; }
