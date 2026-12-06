@@ -5,7 +5,7 @@
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "da009c3bf4ddd518a4f8beb218be9111033bba43"
+    "revision": "d4115dcad6db7d7e2188d889be7ce7fae839030f"
   },
   "count": 8408,
   "totalCount": 8408,
@@ -2095,8 +2095,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligence Agency",
-        "mentions": 16794,
-        "documentCount": 7048
+        "mentions": 16803,
+        "documentCount": 7049
       },
       "right": {
         "name": "DEF-ENSE INTELLIGENCE AGENCY",
@@ -3023,8 +3023,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 4507,
-        "documentCount": 1292
+        "mentions": 4508,
+        "documentCount": 1293
       },
       "right": {
         "name": "University of Californiao",
@@ -4079,8 +4079,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 4507,
-        "documentCount": 1292
+        "mentions": 4508,
+        "documentCount": 1293
       },
       "right": {
         "name": "University of Californa",
@@ -4095,8 +4095,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 4507,
-        "documentCount": 1292
+        "mentions": 4508,
+        "documentCount": 1293
       },
       "right": {
         "name": "University of Californi",
@@ -4111,8 +4111,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 4507,
-        "documentCount": 1292
+        "mentions": 4508,
+        "documentCount": 1293
       },
       "right": {
         "name": "University of Califoria",
@@ -5711,8 +5711,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 12134,
-        "documentCount": 4463
+        "mentions": 12135,
+        "documentCount": 4464
       },
       "right": {
         "name": "Department of Denfense",
@@ -8751,8 +8751,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Center",
-        "mentions": 1297,
-        "documentCount": 954
+        "mentions": 1304,
+        "documentCount": 955
       },
       "right": {
         "name": "Intelligence CentE",
@@ -11807,8 +11807,8 @@
       "category": "location",
       "left": {
         "name": "Mississippi River",
-        "mentions": 390,
-        "documentCount": 319
+        "mentions": 391,
+        "documentCount": 320
       },
       "right": {
         "name": "Missisippi River",
@@ -20988,6 +20988,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "government_agency",
+      "left": {
+        "name": "Project Office",
+        "mentions": 23,
+        "documentCount": 21
+      },
+      "right": {
+        "name": "Projects Office",
+        "mentions": 4,
+        "documentCount": 3
+      },
+      "similarity": 0.966,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Oakland County",
@@ -21062,22 +21078,6 @@
         "name": "William Fisher",
         "mentions": 21,
         "documentCount": 11
-      },
-      "similarity": 0.966,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "government_agency",
-      "left": {
-        "name": "Project Office",
-        "mentions": 23,
-        "documentCount": 21
-      },
-      "right": {
-        "name": "Projects Office",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.966,
       "reason": "similar name",
@@ -23535,8 +23535,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 67198,
-        "documentCount": 16970
+        "mentions": 67236,
+        "documentCount": 16971
       },
       "right": {
         "name": "CENTRAL INTELLICENCE AGENCY",
@@ -23551,8 +23551,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 67198,
-        "documentCount": 16970
+        "mentions": 67236,
+        "documentCount": 16971
       },
       "right": {
         "name": "The Central IAtelligence Agency",
@@ -23567,8 +23567,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 67198,
-        "documentCount": 16970
+        "mentions": 67236,
+        "documentCount": 16971
       },
       "right": {
         "name": "CENTRAL INTELLIGZNCE AGENCY",
@@ -23583,8 +23583,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 67198,
-        "documentCount": 16970
+        "mentions": 67236,
+        "documentCount": 16971
       },
       "right": {
         "name": "Contral Intelligence Agency",
@@ -30511,8 +30511,8 @@
       "category": "person",
       "left": {
         "name": "George Knapp",
-        "mentions": 4555,
-        "documentCount": 1654
+        "mentions": 4556,
+        "documentCount": 1655
       },
       "right": {
         "name": "George Knappâ",
@@ -30527,8 +30527,8 @@
       "category": "person",
       "left": {
         "name": "George Knapp",
-        "mentions": 4555,
-        "documentCount": 1654
+        "mentions": 4556,
+        "documentCount": 1655
       },
       "right": {
         "name": "George Knapps",
@@ -32478,14 +32478,14 @@
     {
       "category": "person",
       "left": {
-        "name": "David Coleman",
-        "mentions": 12,
-        "documentCount": 11
+        "name": "Chris Bartel",
+        "mentions": 50,
+        "documentCount": 27
       },
       "right": {
-        "name": "David Colman",
-        "mentions": 58,
-        "documentCount": 11
+        "name": "Chris Bartell",
+        "mentions": 20,
+        "documentCount": 5
       },
       "similarity": 0.96,
       "reason": "similar name",
@@ -32494,14 +32494,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Chris Bartel",
-        "mentions": 49,
-        "documentCount": 26
+        "name": "David Coleman",
+        "mentions": 12,
+        "documentCount": 11
       },
       "right": {
-        "name": "Chris Bartell",
-        "mentions": 20,
-        "documentCount": 5
+        "name": "David Colman",
+        "mentions": 58,
+        "documentCount": 11
       },
       "similarity": 0.96,
       "reason": "similar name",
@@ -32668,6 +32668,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "government_agency",
+      "left": {
+        "name": "Navy Admiral",
+        "mentions": 54,
+        "documentCount": 29
+      },
+      "right": {
+        "name": "Navy Admirals",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.96,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Frank Stalter",
@@ -32678,22 +32694,6 @@
         "name": "Frank Salter",
         "mentions": 4,
         "documentCount": 4
-      },
-      "similarity": 0.96,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "government_agency",
-      "left": {
-        "name": "Navy Admiral",
-        "mentions": 53,
-        "documentCount": 28
-      },
-      "right": {
-        "name": "Navy Admirals",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.96,
       "reason": "similar name",
@@ -36783,8 +36783,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 4507,
-        "documentCount": 1292
+        "mentions": 4508,
+        "documentCount": 1293
       },
       "right": {
         "name": "University of Celifornia",
@@ -36799,8 +36799,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 4507,
-        "documentCount": 1292
+        "mentions": 4508,
+        "documentCount": 1293
       },
       "right": {
         "name": "University of Californie",
@@ -38271,8 +38271,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 4507,
-        "documentCount": 1292
+        "mentions": 4508,
+        "documentCount": 1293
       },
       "right": {
         "name": "University of Californ",
@@ -38447,8 +38447,8 @@
       "category": "person",
       "left": {
         "name": "David Jacobs",
-        "mentions": 1429,
-        "documentCount": 801
+        "mentions": 1430,
+        "documentCount": 802
       },
       "right": {
         "name": "David Jacob",
@@ -39279,8 +39279,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of the Navy",
-        "mentions": 216,
-        "documentCount": 160
+        "mentions": 217,
+        "documentCount": 161
       },
       "right": {
         "name": "DEPARTMENT OF THE NAVY S-",
@@ -45583,8 +45583,8 @@
       "category": "organization",
       "left": {
         "name": "National Oceanic and Atmospheric Administration",
-        "mentions": 249,
-        "documentCount": 93
+        "mentions": 250,
+        "documentCount": 94
       },
       "right": {
         "name": "National Oceanic & Atmospheric Administration",
@@ -48015,8 +48015,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 12134,
-        "documentCount": 4463
+        "mentions": 12135,
+        "documentCount": 4464
       },
       "right": {
         "name": "Department of De-ense",
@@ -48031,8 +48031,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 12134,
-        "documentCount": 4463
+        "mentions": 12135,
+        "documentCount": 4464
       },
       "right": {
         "name": "Department of Derense",
@@ -53039,8 +53039,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 12134,
-        "documentCount": 4463
+        "mentions": 12135,
+        "documentCount": 4464
       },
       "right": {
         "name": "Department of Defen",
@@ -53055,8 +53055,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Energy",
-        "mentions": 7235,
-        "documentCount": 3090
+        "mentions": 7239,
+        "documentCount": 3091
       },
       "right": {
         "name": "Department of Engery",
@@ -54836,8 +54836,8 @@
       },
       "right": {
         "name": "Assistant Chief of Staff for Intelligence",
-        "mentions": 18,
-        "documentCount": 15
+        "mentions": 19,
+        "documentCount": 16
       },
       "similarity": 0.949,
       "reason": "similar name",
@@ -55391,8 +55391,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Center",
-        "mentions": 1297,
-        "documentCount": 954
+        "mentions": 1304,
+        "documentCount": 955
       },
       "right": {
         "name": "Intelligence Conter",
@@ -55407,8 +55407,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Center",
-        "mentions": 1297,
-        "documentCount": 954
+        "mentions": 1304,
+        "documentCount": 955
       },
       "right": {
         "name": "Intelligence Genter",
@@ -57412,8 +57412,8 @@
       },
       "right": {
         "name": "Special Access Program Central Office",
-        "mentions": 9,
-        "documentCount": 7
+        "mentions": 10,
+        "documentCount": 8
       },
       "similarity": 0.946,
       "reason": "similar name",
@@ -58303,8 +58303,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Navy",
-        "mentions": 6302,
-        "documentCount": 2496
+        "mentions": 6325,
+        "documentCount": 2497
       },
       "right": {
         "name": "Uniteo States Navy",
@@ -58383,8 +58383,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Center",
-        "mentions": 1297,
-        "documentCount": 954
+        "mentions": 1304,
+        "documentCount": 955
       },
       "right": {
         "name": "Intelligence Cent",
@@ -62095,8 +62095,8 @@
       "category": "location",
       "left": {
         "name": "Mississippi River",
-        "mentions": 390,
-        "documentCount": 319
+        "mentions": 391,
+        "documentCount": 320
       },
       "right": {
         "name": "MtSSissippi River",
@@ -68175,8 +68175,8 @@
       "category": "person",
       "left": {
         "name": "Eric Von Daniken",
-        "mentions": 51,
-        "documentCount": 39
+        "mentions": 53,
+        "documentCount": 40
       },
       "right": {
         "name": "Eric Von Danikin",
@@ -73311,8 +73311,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Security Agency",
-        "mentions": 10567,
-        "documentCount": 3718
+        "mentions": 10569,
+        "documentCount": 3719
       },
       "right": {
         "name": "NatiOnal Secunty Agency's",
@@ -84239,8 +84239,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 4507,
-        "documentCount": 1292
+        "mentions": 4508,
+        "documentCount": 1293
       },
       "right": {
         "name": "University of Califor",
@@ -88348,6 +88348,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "government_agency",
+      "left": {
+        "name": "Special Access Programs Control Office",
+        "mentions": 4,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Special Access Program Central Office",
+        "mentions": 10,
+        "documentCount": 8
+      },
+      "similarity": 0.933,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Herbert Shermer",
@@ -88486,22 +88502,6 @@
         "name": "Astrophysics Institute",
         "mentions": 3,
         "documentCount": 3
-      },
-      "similarity": 0.933,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "government_agency",
-      "left": {
-        "name": "Special Access Programs Control Office",
-        "mentions": 4,
-        "documentCount": 2
-      },
-      "right": {
-        "name": "Special Access Program Central Office",
-        "mentions": 9,
-        "documentCount": 7
       },
       "similarity": 0.933,
       "reason": "similar name",
@@ -93727,8 +93727,8 @@
       "category": "organization",
       "left": {
         "name": "Central Intelligence",
-        "mentions": 386,
-        "documentCount": 290
+        "mentions": 387,
+        "documentCount": 291
       },
       "right": {
         "name": "Central Intelligence MJ",
@@ -93743,8 +93743,8 @@
       "category": "organization",
       "left": {
         "name": "Central Intelligence",
-        "mentions": 386,
-        "documentCount": 290
+        "mentions": 387,
+        "documentCount": 291
       },
       "right": {
         "name": "CENTRAL INTELLIGENCE AG",
@@ -93807,8 +93807,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of the Navy",
-        "mentions": 216,
-        "documentCount": 160
+        "mentions": 217,
+        "documentCount": 161
       },
       "right": {
         "name": "Department of the Amy",
@@ -96127,8 +96127,8 @@
       "category": "person",
       "left": {
         "name": "Robert Bigelow",
-        "mentions": 2243,
-        "documentCount": 1079
+        "mentions": 2244,
+        "documentCount": 1080
       },
       "right": {
         "name": "Robert Bigalow",
@@ -96511,8 +96511,8 @@
       "category": "location",
       "left": {
         "name": "Patuxent River",
-        "mentions": 283,
-        "documentCount": 133
+        "mentions": 284,
+        "documentCount": 134
       },
       "right": {
         "name": "Petuxent River",
@@ -96527,8 +96527,8 @@
       "category": "location",
       "left": {
         "name": "Patuxent River",
-        "mentions": 283,
-        "documentCount": 133
+        "mentions": 284,
+        "documentCount": 134
       },
       "right": {
         "name": "Paturent River",
@@ -109359,8 +109359,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 12134,
-        "documentCount": 4463
+        "mentions": 12135,
+        "documentCount": 4464
       },
       "right": {
         "name": "Department of Defe",
@@ -109599,8 +109599,8 @@
       "category": "person",
       "left": {
         "name": "David Jacobs",
-        "mentions": 1429,
-        "documentCount": 801
+        "mentions": 1430,
+        "documentCount": 802
       },
       "right": {
         "name": "David Jacobson",
@@ -109647,8 +109647,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Center",
-        "mentions": 1297,
-        "documentCount": 954
+        "mentions": 1304,
+        "documentCount": 955
       },
       "right": {
         "name": "Intelligence Cf'nter",
@@ -110975,8 +110975,8 @@
       "category": "government_agency",
       "left": {
         "name": "Army and Navy",
-        "mentions": 156,
-        "documentCount": 118
+        "mentions": 157,
+        "documentCount": 119
       },
       "right": {
         "name": "Arny and Navy",
@@ -124751,8 +124751,8 @@
       "category": "person",
       "left": {
         "name": "Joseph Smith",
-        "mentions": 609,
-        "documentCount": 158
+        "mentions": 610,
+        "documentCount": 159
       },
       "right": {
         "name": "José Smith",
@@ -133663,8 +133663,8 @@
       "category": "person",
       "left": {
         "name": "Tim Gallaudet",
-        "mentions": 150,
-        "documentCount": 31
+        "mentions": 152,
+        "documentCount": 32
       },
       "right": {
         "name": "Timothy Gallaudet",
@@ -134447,8 +134447,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 245865,
-        "documentCount": 31902
+        "mentions": 245870,
+        "documentCount": 31904
       },
       "right": {
         "name": "North American Space Agency",
@@ -134463,8 +134463,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 245865,
-        "documentCount": 31902
+        "mentions": 245870,
+        "documentCount": 31904
       },
       "right": {
         "name": "National Aeronautics & Space Agency",
@@ -134511,8 +134511,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 245865,
-        "documentCount": 31902
+        "mentions": 245870,
+        "documentCount": 31904
       },
       "right": {
         "name": "National Aeronautics and Space Agency",
