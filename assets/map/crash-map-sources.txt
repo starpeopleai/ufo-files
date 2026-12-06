@@ -1,0 +1,10 @@
+Country geometry and shaded land relief are public-domain Natural Earth data.
+Countries without boundary lakes, 1:10m, Natural Earth Vector v5.1.2:
+https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_countries_lakes.geojson
+SRTM Plus shaded relief, 1:10m, version 3.2.0:
+https://www.naturalearthdata.com/downloads/10m-raster-data/10m-shaded-relief/
+
+Locality coordinates for records with a geonamesId are rounded from the GeoNames
+geographical database (CC BY 4.0). The inspector links to each reference place.
+https://www.geonames.org/about.html
+https://creativecommons.org/licenses/by/4.0/

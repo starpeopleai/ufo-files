@@ -291,6 +291,7 @@ const TYPES = [
   { id: "whitepaper", label: "Whitepaper", scope: "Narrative + citations", icon: "<path d='M6 2h14l5 5v11H6zM20 2v5h5M10 10h11M10 13h11M10 16h7'/>" },
   { id: "network", label: "Network", scope: "All", icon: "<circle cx='6' cy='8' r='3'/><circle cx='24' cy='4' r='3'/><circle cx='22' cy='16' r='3'/><path d='M9 7l12-2M9 10l10 5M23 7l-1 6'/>" },
   { id: "map", label: "Map", scope: "Locations", icon: "<circle cx='15.5' cy='10' r='8'/><path d='M7.5 10h16M15.5 2c3 3 3 13 0 16m0-16c-3 3-3 13 0 16'/>" },
+  { id: "crash-site", label: "Crash Site", scope: "Reported crash locations", icon: "<rect x='2' y='3' width='27' height='14' rx='1'/><path d='m4 10 5-4 4 2-2 3-3-1m10-3 4 1 3 3-4 1-1 3'/><circle cx='12' cy='11' r='1.5'/>" },
   { id: "solar", label: "Galactic Entities", scope: "Reviewed astronomy", icon: "<path d='M4 13c5-9 17-9 23-4M4 7c7 9 18 9 23 3'/><circle cx='16' cy='10' r='2'/><circle cx='24' cy='6' r='1'/>" },
   { id: "book", label: "Bookshelf", scope: "Books", icon: "<path d='M3 3h5v14H3zM9 5h4v12H9zM14 2h6v15h-6zM21 6h7v11h-7zM2 18h27'/>" },
   { id: "document", label: "Documents", scope: "All corpus files", icon: "<path d='M7 2h12l5 5v11H7zM19 2v5h5M11 11h9M11 14h9'/><path d='M4 5H2v15h17v-2'/>" },
@@ -358,6 +359,7 @@ const DEFAULT = {
   coverageRows: "collection", coverageColumns: "category", coverageMetric: "documentCount", coverageCompare: false,
   coverageACollection: "all", coverageAFrom: "", coverageATo: "", coverageBCollection: "all", coverageBFrom: "", coverageBTo: "",
   topicTerm: "all", topicSearch: "",
+  crashRegion: "all", crashCamera: null,
   fieldEvidence: "all", clockPeriod: "all", clockSearch: "", clockResolution: "hour",
   bloodType: "all", bloodSearch: "", bloodView: "scatter",
   whitepaperAnchor: "",
@@ -578,6 +580,7 @@ function tableEntityScopeTitle(config) {
 }
 
 function dataAwareTitle(config) {
+  if (config.type === "crash-site") return "Reported Crash Sites";
   if (config.type === "whitepaper") return "The UFO Documentary Record";
   const entities = entityScopeTitle(config.categories);
   const defaultEntityScope = entities === "Entities";
@@ -1241,6 +1244,16 @@ function renderTypeGrid() {
 function renderControls() {
   renderPresetControl();
   renderTypeGrid();
+  if (state.config.type === "crash-site") {
+    const regions = [...new Set(crashMap.sites.map(site => site.region))].sort();
+    $("#filterControls").innerHTML = controlSelect("crashRegion", "Region", [{ value: "all", label: "All regions" }, ...regions.map(value => ({ value, label: value }))]);
+    $("#control-crashRegion").addEventListener("change", event => {
+      closeInspector();
+      updateConfig("crashRegion", event.target.value);
+    });
+    $$("[data-type]").forEach(node => node.addEventListener("click", () => setType(node.dataset.type)));
+    return;
+  }
   if (state.config.type === "whitepaper") {
     $$('[data-type]').forEach(node => node.addEventListener("click", () => setType(node.dataset.type)));
     return;
@@ -1641,7 +1654,9 @@ function renderControls() {
 
 async function setType(type) {
   const requestId = ++state.typeRequestId;
-  if (type !== "solar" && type !== "whitepaper" && !await ensureFullCatalog(requestId)) return;
+  if (type === "crash-site") {
+    try { await loadCrashMap(); } catch (error) { if (requestId === state.typeRequestId) showCatalogError(error); return; }
+  } else if (type !== "solar" && type !== "whitepaper" && !await ensureFullCatalog(requestId)) return;
   if (requestId !== state.typeRequestId) return;
   if (type === "solar" && state.catalogMode === "whitepaper") {
     try {
@@ -1663,6 +1678,7 @@ async function setType(type) {
     try { await ensureTopicCatalog(type); } catch (error) { showCatalogError(error); return; }
     if (requestId !== state.typeRequestId) return;
   }
+  if (type === "crash-site" || state.config.type === "crash-site") closeInspector();
   state.config = presetConfig("default", type);
   state.selected = null;
   $("#loadingState")?.remove();
@@ -2471,6 +2487,53 @@ function renderScatter() {
   });
   drawIntensityLegend();
   setSummary(`${data.length} entities`, "scatter");
+}
+
+let crashMap, crashView, crashMapPromise;
+
+function loadCrashMap() {
+  if (!crashMapPromise) {
+    crashMapPromise = Promise.all([
+      fetch("data/crash-sites.json").then(response => {
+        if (!response.ok) throw new Error(`Crash site reports unavailable (${response.status})`);
+        return response.json();
+      }),
+      import("./assets/map/crash-map.mjs").then(async module => ({ MapView: module.CrashSiteMap, land: await module.loadLand() }))
+    ]).then(([sites, basemap]) => { crashMap = { sites, ...basemap }; }).catch(error => {
+      crashMapPromise = null;
+      throw error;
+    });
+  }
+  return crashMapPromise;
+}
+
+function renderCrashSites() {
+  if (!crashView?.surface.isConnected) {
+    const { svg } = clearChart();
+    crashView = new crashMap.MapView(svg, crashMap.land, crashMap.sites, site => {
+      state.selected = site.id;
+      showInspector("Reported crash site", site.name, [], site.evidence, site.note, `${site.date} · ${site.locality}`);
+      if (site.geonamesId) {
+        const source = document.createElement("a");
+        source.href = `https://www.geonames.org/${site.geonamesId}/`;
+        source.target = "_blank";
+        source.rel = "noopener noreferrer";
+        source.textContent = "Locality coordinates · GeoNames ↗";
+        $("#inspectorContent .inspect-subtitle").insertAdjacentElement("afterend", source);
+      }
+    }, camera => {
+      if (state.config.type === "crash-site") {
+        state.config.crashCamera = camera;
+        persistHash();
+      }
+    }, state.config.crashCamera);
+  }
+  const { width, height } = dimensions();
+  crashView.layout(width, height, state.config.crashRegion, state.selected);
+  const count = crashMap.sites.filter(site => state.config.crashRegion === "all" || site.region === state.config.crashRegion).length;
+  $("#legend").innerHTML = '<span class="legend-item">Dot · locality</span><span class="legend-item">Ring · approximate region</span><span class="legend-item">Number · select to zoom to nearby sites</span>';
+  setSummary(`${count} of ${crashMap.sites.length} reported sites · Equal Earth · Natural Earth 1:10m`, "crash-site");
+  if (!count) showEmpty();
 }
 
 function renderMap() {
@@ -6270,6 +6333,7 @@ function setSummary(text, type) {
   $("#resultSummary").textContent = text;
   $("#policySummary").textContent = type === "network"
     ? state.config.nodeRole === "collection" ? `Links require ${state.config.minEvidence} shared published entities` : `Co-mentions require ${state.config.minEvidence} evidence segments · closer links have more evidence · position is approximate`
+    : type === "crash-site" ? "Markers locate places named in reports. Select a site to read the evidence and location precision."
     : type === "map" ? "Places mentioned in documents—not incident coordinates · reviewed gazetteer only · ambiguous names omitted"
     : type === "book" ? "Titles require an explicit book, novel, or memoir cue in transcript text"
     : type === "document" ? "Sorted by published-entity count · TXT shade represents document length · source links open the exact machine-data file"
@@ -6368,6 +6432,8 @@ function renderGraph() {
   $("#graphKicker").textContent = TYPES.find(type => type.id === state.config.type).label;
   const isWhitepaper = state.config.type === "whitepaper";
   document.body.classList.toggle("whitepaper-active", isWhitepaper);
+  document.body.classList.toggle("crash-site-active", state.config.type === "crash-site");
+  $("#chart").setAttribute("role", state.config.type === "crash-site" ? "group" : "img");
   $("#whitepaperView").hidden = !isWhitepaper;
   $("#chartWrap").classList.toggle("whitepaper-mode", isWhitepaper);
   if (isWhitepaper && !$("#builderView").classList.contains("inspector-collapsed")) closeInspector();
@@ -6386,8 +6452,9 @@ function renderGraph() {
     ? `${state.programCatalog?.reviewedIntervalCount || 0} reviewed intervals · ${state.programCatalog?.reviewedEntityCount || 0} / ${state.programCatalog?.corpusProgramCount || 0} corpus candidates reviewed`
     : ["drugs", "technologies", "hotwords"].includes(state.config.type) ? `${formatNumber(state.topicCatalogs[state.config.type]?.counts.scannedDocuments || 0)} source documents`
     : state.config.type === "clock" ? `${formatNumber(state.clockCatalog?.counts?.scannedDocuments || 0)} source documents`
+    : state.config.type === "crash-site" ? "Approximate localities from cited incident reports"
     : state.config.type === "whitepaper" ? "" : graphDocumentCountSubtitle(state.catalog);
-  ({ whitepaper: renderWhitepaperView, network: renderNetwork, map: renderMap, solar: renderSolar, book: renderBook, document: renderDocument, scatter: renderScatter, bars: renderBars, timeline: renderTimeline, programs: renderPrograms, matrix: renderMatrix, coverage: renderCoverage, table: renderTable, triage: renderTriage, claims: renderClaims, craft: renderCraft, species: renderSpecies, signals: renderSignals, blood: renderBloodTypes, drugs: renderTopicMentions, technologies: renderTopicMentions, hotwords: renderHotWords, angles: renderSightingAngles, clock: renderClock })[state.config.type]();
+  ({ whitepaper: renderWhitepaperView, network: renderNetwork, map: renderMap, "crash-site": renderCrashSites, solar: renderSolar, book: renderBook, document: renderDocument, scatter: renderScatter, bars: renderBars, timeline: renderTimeline, programs: renderPrograms, matrix: renderMatrix, coverage: renderCoverage, table: renderTable, triage: renderTriage, claims: renderClaims, craft: renderCraft, species: renderSpecies, signals: renderSignals, blood: renderBloodTypes, drugs: renderTopicMentions, technologies: renderTopicMentions, hotwords: renderHotWords, angles: renderSightingAngles, clock: renderClock })[state.config.type]();
 }
 
 function evidenceHTML(evidence = []) {
@@ -7090,6 +7157,9 @@ function pdfGraphProperties() {
   const properties = [];
   const add = (name, key, value = config[key]) => properties.push([name, pdfGraphPropertyValue(key, value)]);
   const addText = (name, value) => properties.push([name, value]);
+  if (config.type === "crash-site") {
+    return [["Graph type", "Crash Site"], ["Projection", "Equal Earth (equal area)"], ["Basemap", "Natural Earth 1:10m"], ["Zoom", `${Number((crashView?.camera.k || 1).toFixed(1))}×`], ["Marks", "Reported localities"], ["Region", config.crashRegion === "all" ? "All regions" : config.crashRegion]];
+  }
   const usesRelationships = ["scatter", "map", "timeline"].includes(config.type);
   const usesEntities = config.type === "table"
     ? config.tableRole === "entity"
@@ -7995,7 +8065,8 @@ async function init() {
       }
       return;
     }
-    if (state.config.type === "solar") {
+    if (state.config.type === "crash-site") await loadCrashMap();
+    if (["solar", "crash-site"].includes(state.config.type)) {
       const response = await fetch("data/astronomy.json", { cache: "no-store" });
       if (!response.ok) throw new Error(`Astronomy ${response.status} ${response.statusText}`);
       state.catalog = astronomyBootstrapCatalog(await response.json());
@@ -8082,6 +8153,9 @@ window.addEventListener("ufo-solar-drilldown", event => {
 window.addEventListener("ufo-solar-select", event => {
   if(state.config.type==="solar"&&event.detail?.name)inspectSolarNode(event.detail);
 });
+$("#crashZoomIn").addEventListener("click", () => crashView?.zoom(1.5));
+$("#crashZoomOut").addEventListener("click", () => crashView?.zoom(1 / 1.5));
+$("#crashFit").addEventListener("click", () => crashView?.reset());
 $("#exportButton").addEventListener("click", exportCurrent);
 $("#closeInspector").addEventListener("click", closeInspector);
 $("#resetZoom").addEventListener("click", () => {

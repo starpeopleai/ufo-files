@@ -1,0 +1,666 @@
+[
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "locality": "Texas, US",
+    "region": "North America",
+    "date": "17 April 1897",
+    "year": 1897,
+    "latitude": 33.0607,
+    "longitude": -97.5034,
+    "note": "The archive’s compiled table names this locality in its crash reports. The marker locates the community. The table gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L5",
+        "excerpt": "1897.4.17 Aurora, Texas"
+      }
+    ],
+    "geonamesId": "4671650"
+  },
+  {
+    "id": "magenta",
+    "name": "Magenta",
+    "locality": "Lombardy, Italy",
+    "region": "Europe",
+    "date": "June 1933",
+    "year": 1933,
+    "latitude": 45.4667,
+    "longitude": 8.8833,
+    "note": "Two later corpus transcripts discuss a reported recovery near Magenta. The marker locates the town. Neither account supplies an impact coordinate.",
+    "evidence": [
+      {
+        "sourceLabel": "UAP Gerb · 80 Years of UFO Crash Retrieval and Reverse Engineering, 17:08",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/UAP-Gerb/videos/80-years-of-ufo-crash-retrieval-and-reverse-engineering-a-timeline-o4czWtSxGig.tsv#L199-L202",
+        "excerpt": "in June of 1933, Benito Mussolini's fascist regime recovered a crashed, partially intact UFO near Magenta, Italy"
+      },
+      {
+        "sourceLabel": "American Alchemy · My Joe Rogan Appearance, 24:08",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/American-Alchemy/my-joe-rogan-appearance-what-i-learned-ft-young-jamie-viktor-hovland-SZBI85yvV5A.tsv#L437-L445",
+        "excerpt": "1933 was the first recovery in Europe, in Magenta, Italy."
+      }
+    ]
+  },
+  {
+    "id": "cape-girardeau",
+    "name": "Cape Girardeau",
+    "locality": "Missouri, US",
+    "region": "North America",
+    "date": "1941",
+    "year": 1941,
+    "latitude": 37.3059,
+    "longitude": -89.5182,
+    "note": "The MUFON Journal article reviews a family account and calls the crash an unproven possibility. The marker locates the town.",
+    "evidence": [
+      {
+        "sourceLabel": "DPIArchive · MUFON UFO Journal, November 2001",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/DPIArchive/documents/122064-1941-cape-girardeau-missouri-ufo-crash-article-from-mufon-dated-november-2001.txt#L24-L25",
+        "excerpt": "UFO crash in Cape Girardeau, Missouri in 1941?"
+      }
+    ],
+    "geonamesId": "4379966"
+  },
+  {
+    "id": "trinity",
+    "name": "San Antonio",
+    "locality": "New Mexico, US",
+    "region": "North America",
+    "date": "August 1945",
+    "year": 1945,
+    "latitude": 33.92,
+    "longitude": -106.87,
+    "note": "The Trinity account places the reported crash near San Antonio. The marker locates the town.",
+    "evidence": [
+      {
+        "sourceLabel": "Area52 Investigations · Debriefed, episode 31",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Area52-Investigations/videos/alien-being-s-final-warning-for-humanity-lacerta-files-pt-4-debriefed-ep-31--VXS9kHdHrE.tsv#L90-L91",
+        "excerpt": "The Trinity UFO crash reportedly happened in August 1945 near San Antonio, New Mexico."
+      }
+    ]
+  },
+  {
+    "id": "albuquerque",
+    "name": "Albuquerque",
+    "locality": "New Mexico, US",
+    "region": "North America",
+    "date": "1947 and 1952",
+    "year": 1947,
+    "latitude": 35.0845,
+    "longitude": -106.6511,
+    "note": "The compilation lists two dates near Albuquerque. They share one city marker and both entries are linked.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L7",
+        "excerpt": "1947.7.5 Near Albuquerque, N.M."
+      },
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L38",
+        "excerpt": "1952.9.10 Alburquerque, N.M."
+      }
+    ],
+    "geonamesId": "5454711"
+  },
+  {
+    "id": "magdalena",
+    "name": "Magdalena",
+    "locality": "New Mexico, US",
+    "region": "North America",
+    "date": "3 July 1947",
+    "year": 1947,
+    "latitude": 34.1167,
+    "longitude": -107.2439,
+    "note": "The archive’s compiled table names this locality in its crash reports. The marker locates the community. The table gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L6",
+        "excerpt": "1947.7.3 Magdalena, N.M."
+      }
+    ],
+    "geonamesId": "5477673"
+  },
+  {
+    "id": "roswell",
+    "name": "Roswell",
+    "locality": "Corona, New Mexico, US",
+    "region": "North America",
+    "date": "July 1947",
+    "year": 1947,
+    "latitude": 34.25,
+    "longitude": -105.6,
+    "note": "The marker locates Corona, the town near the ranch where debris was recovered. The Air Force attributed the debris to the Project MOGUL balloon program.",
+    "evidence": [
+      {
+        "sourceLabel": "US Air Force · The Roswell Report, congressional inquiry reproduced in the archive",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Black-Vault-UFO/pdfs/the-roswell-report-fact-versus-fiction-in-the-new-mexico-desert.txt#L1745-L1751",
+        "excerpt": "an object which crashed on the property he managed outside Corona"
+      }
+    ]
+  },
+  {
+    "id": "aztec",
+    "name": "Aztec",
+    "locality": "New Mexico, US",
+    "region": "North America",
+    "date": "1948",
+    "year": 1948,
+    "latitude": 36.8222,
+    "longitude": -107.9929,
+    "note": "The compilation lists several 1948 dates for the Aztec area, including Hart Canyon. They share one locality marker.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L17",
+        "excerpt": "1948.3.25 Hart Canyon, Aztec, N.M."
+      },
+      {
+        "sourceLabel": "UAP Gerb · The 1948 Aztec, New Mexico UFO Crash Retrieval",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/UAP-Gerb/videos/the-1948-aztec-new-mexico-ufo-crash-retrieval-QJxbyu-9Tj0.tsv#L956-L958",
+        "excerpt": "Hart Canyon Road, 12 miles northeast of Aztec."
+      }
+    ],
+    "geonamesId": "5456049"
+  },
+  {
+    "id": "globe",
+    "name": "Globe",
+    "locality": "Arizona, US",
+    "region": "North America",
+    "date": "1948",
+    "year": 1948,
+    "latitude": 33.3942,
+    "longitude": -110.7865,
+    "note": "The compilation names Globe and an Apache reservation. The marker locates Globe as a reference town.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L13",
+        "excerpt": "1948.0.0 Globe, AZ, Apache Res."
+      }
+    ],
+    "geonamesId": "5296013"
+  },
+  {
+    "id": "ely",
+    "name": "Ely",
+    "locality": "Nevada, US",
+    "region": "North America",
+    "date": "14 August 1952",
+    "year": 1952,
+    "latitude": 39.2474,
+    "longitude": -114.8886,
+    "note": "The archive’s compiled table names this locality in its crash reports. The marker locates the community. The table gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L36",
+        "excerpt": "1952.8.14 Ely, Nevada"
+      }
+    ],
+    "geonamesId": "5503694"
+  },
+  {
+    "id": "spitsbergen",
+    "name": "Spitsbergen",
+    "locality": "Svalbard, Norway",
+    "region": "Europe",
+    "date": "1952",
+    "year": 1952,
+    "latitude": 78.63,
+    "longitude": 16.02,
+    "note": "The journal describes the Spitsbergen story as a journalistic hoax. The open ring identifies the island named in the story.",
+    "evidence": [
+      {
+        "sourceLabel": "Archives for the Unexplained · Swamp Gas Journal, vol. 7 no. 4",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Swamp-Gas-Journal---1996-Volume-7-Number-4.txt#L571-L575",
+        "excerpt": "The 1952 Spitsbergen story has been found to be nothing more than a cheap journalistic hoax."
+      }
+    ],
+    "precision": "region"
+  },
+  {
+    "id": "dutton",
+    "name": "Dutton",
+    "locality": "Montana, US",
+    "region": "North America",
+    "date": "13 October 1953",
+    "year": 1953,
+    "latitude": 47.85,
+    "longitude": -111.71,
+    "note": "The archive’s compiled table names this locality in its crash reports. The marker locates the community. The table gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L53",
+        "excerpt": "1953.10.13 Dutton, Montana"
+      }
+    ]
+  },
+  {
+    "id": "kingman",
+    "name": "Kingman",
+    "locality": "Arizona, US",
+    "region": "North America",
+    "date": "May 1953",
+    "year": 1953,
+    "latitude": 35.1894,
+    "longitude": -114.053,
+    "note": "The account places the reported investigation in the vicinity of Kingman. The marker locates the city.",
+    "evidence": [
+      {
+        "sourceLabel": "UAP Gerb · The 1953 Kingman, Arizona UFO Crash",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/UAP-Gerb/videos/the-1953-kingman-arizona-ufo-crash-41V4Pf_8oo4.tsv#L64-L67",
+        "excerpt": "I assisted in the investigation of a crashed unknown object in the vicinity of Kingman, Arizona."
+      },
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L47",
+        "excerpt": "1953.5.20 Kingman, Arizona"
+      }
+    ],
+    "geonamesId": "5301067"
+  },
+  {
+    "id": "mattydale",
+    "name": "Mattydale",
+    "locality": "New York, US",
+    "region": "North America",
+    "date": "1953 or 1954",
+    "year": 1953,
+    "latitude": 43.0978,
+    "longitude": -76.1452,
+    "note": "The archive’s compiled table names this locality in its crash reports. The marker locates the community. The table gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L54",
+        "excerpt": "1953 or 1954 Mattydale, Syracuse,N.Y."
+      }
+    ],
+    "geonamesId": "5126246"
+  },
+  {
+    "id": "bandelier",
+    "name": "Bandelier",
+    "locality": "Bandelier, New Mexico, US",
+    "region": "North America",
+    "date": "24 April 1954",
+    "year": 1954,
+    "latitude": 35.78,
+    "longitude": -106.27,
+    "note": "The account describes a secondhand rumor and spells the place “Bandolier.” The marker locates the Bandelier area in New Mexico. The account gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "DPIArchive · Clark C. McClelland, tribute to Leonard H. Stringfield",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/DPIArchive/documents/122070-a-tribute-to-honor-ufologist-leonard-h-stringfield-and-my-connection-to-him-by-clark-c-mcclelland.txt#L196-L197",
+        "excerpt": "KA also heard some other rumors that another UFO had crashed near Bandolier, New Mexico on April 24, 1954."
+      }
+    ]
+  },
+  {
+    "id": "brighton",
+    "name": "Brighton",
+    "locality": "England, UK",
+    "region": "Europe",
+    "date": "5 May 1955",
+    "year": 1955,
+    "latitude": 50.8284,
+    "longitude": -0.1395,
+    "note": "The archive’s compiled table names this locality in its crash reports. The marker locates the community. The table gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L61",
+        "excerpt": "1955.5.5 England, near Brighton"
+      }
+    ],
+    "geonamesId": "2654710"
+  },
+  {
+    "id": "del-rio",
+    "name": "Del Rio",
+    "locality": "Texas, US",
+    "region": "North America",
+    "date": "1950s · date disputed",
+    "year": 1955,
+    "latitude": 29.3627,
+    "longitude": -100.8968,
+    "note": "The pilot’s account infers an impact west of Del Rio after the object disappeared from view. The transcript discusses conflicting dates.",
+    "evidence": [
+      {
+        "sourceLabel": "UAP Gerb · The 1950s Del Rio, Texas UFO Crashes",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/UAP-Gerb/videos/the-1950s-del-rio-texas-ufo-crashes-8S9qdRWSnD8.tsv#L82-L87",
+        "excerpt": "The object fell out of view and the colonel assumed it had crash landed just west of Del Rio."
+      }
+    ],
+    "geonamesId": "5520076"
+  },
+  {
+    "id": "carlsbad",
+    "name": "Carlsbad",
+    "locality": "New Mexico, US",
+    "region": "North America",
+    "date": "18 July 1957",
+    "year": 1957,
+    "latitude": 32.4207,
+    "longitude": -104.2288,
+    "note": "The archive’s compiled table names this locality in its crash reports. The marker locates the community. The table gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L64",
+        "excerpt": "1957.7.18 Near Carlsbad, N.M."
+      }
+    ],
+    "geonamesId": "5460459"
+  },
+  {
+    "id": "ubatuba",
+    "name": "Ubatuba",
+    "locality": "São Paulo, Brazil",
+    "region": "South America",
+    "date": "Circa 1957",
+    "year": 1957,
+    "latitude": -23.4339,
+    "longitude": -45.0711,
+    "note": "The compilation names Ubatuba Beach and marks the year as uncertain. The marker locates the coastal city.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L63",
+        "excerpt": "1957 ? Ubatuba Beach, Brazil"
+      }
+    ],
+    "geonamesId": "3445847"
+  },
+  {
+    "id": "kecksburg",
+    "name": "Kecksburg",
+    "locality": "Pennsylvania, US",
+    "region": "North America",
+    "date": "9 December 1965",
+    "year": 1965,
+    "latitude": 40.18,
+    "longitude": -79.46,
+    "note": "The marker locates Kecksburg. Clifford Stone’s retrospective account describes an object reported in the surrounding area.",
+    "evidence": [
+      {
+        "sourceLabel": "DPIArchive · Clifford Stone, Operation Blue Fly, 1992",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/DPIArchive/documents/124136-clifford-stone-operation-blue-fly-february-21-1992.txt#L66-L68",
+        "excerpt": "On December 9, 1965 \"something\" crashed/landed in the kecksburg, PA area"
+      }
+    ]
+  },
+  {
+    "id": "shag-harbour",
+    "name": "Shag Harbour",
+    "locality": "Nova Scotia, Canada",
+    "region": "North America",
+    "date": "4 October 1967",
+    "year": 1967,
+    "latitude": 43.5,
+    "longitude": -65.72,
+    "note": "Witnesses reported lights entering the water off Shag Harbour. The search found no wreckage. The marker locates the coastal community.",
+    "evidence": [
+      {
+        "sourceLabel": "Office of the Chief Science Advisor of Canada · Sky Canada report, p. 23 of the PDF",
+        "sourceURL": "https://ised-isde.canada.ca/site/science/sites/default/files/documents/sky-canada-report.pdf#page=23",
+        "excerpt": "Witnesses reported seeing a row of lights descending and entering the water."
+      }
+    ]
+  },
+  {
+    "id": "pokhara",
+    "name": "Pokhara",
+    "locality": "Kaski, Nepal",
+    "region": "Asia",
+    "date": "25 March 1968",
+    "year": 1968,
+    "latitude": 28.21,
+    "longitude": 83.99,
+    "note": "The report places debris at Baltichaur, about five miles northeast of Pokhara. The marker locates Pokhara as the reference town. US investigators later considered reentering Soviet space hardware a possible origin.",
+    "evidence": [
+      {
+        "sourceLabel": "CIA · Information report on sightings in Ladakh, Nepal, Sikkim and Bhutan, p. 3",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/War-Gov-PURSUE/release-03/documents/cia-uap-016-sightings-of-unidentified-flying-ojbects-in-ladakh-nepal-sikkim-and-bhutan.txt#L215-L232",
+        "excerpt": "in a crater at Baltichaur, five miles NE of Pokhara."
+      },
+      {
+        "sourceLabel": "US Department of State · Project Moon Dust cables, p. 6 of the PDF",
+        "sourceURL": "https://www.governmentattic.org/54docs/ProjMoondust1967-1972.pdf#page=6",
+        "excerpt": "some pieces could be of Soviet origin, possibly Cosmos 208"
+      }
+    ]
+  },
+  {
+    "id": "edwards",
+    "name": "Edwards AFB",
+    "locality": "California, US",
+    "region": "North America",
+    "date": "1971",
+    "year": 1971,
+    "latitude": 34.91,
+    "longitude": -117.88,
+    "note": "An archived correspondent describes an alleged crash at Edwards Air Force Base. The marker locates the installation.",
+    "evidence": [
+      {
+        "sourceLabel": "DPIArchive · witness correspondence, Edwards AFB",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/DPIArchive/documents/123999-witness-10231-edwards-afb-1971-crash.txt#L24-L26",
+        "excerpt": "my experiences with the 1971 UFO crash (shot down) at Edwards AFB."
+      }
+    ]
+  },
+  {
+    "id": "barberton",
+    "name": "Barberton",
+    "locality": "Ohio, US",
+    "region": "North America",
+    "date": "July 1972",
+    "year": 1972,
+    "latitude": 41.0128,
+    "longitude": -81.6051,
+    "note": "The archive’s compiled table names this locality in its crash reports. The marker locates the community. The table gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L80",
+        "excerpt": "1972.7.0 Barberton, OH."
+      }
+    ],
+    "geonamesId": "5146491"
+  },
+  {
+    "id": "berwyn",
+    "name": "Berwyn Mountains",
+    "locality": "North Wales, UK",
+    "region": "Europe",
+    "date": "Early 1970s",
+    "year": 1974,
+    "latitude": 52.88,
+    "longitude": -3.38,
+    "note": "Nick Pope describes the Berwyn crash story as a rumor. The open ring locates the mountain range.",
+    "evidence": [
+      {
+        "sourceLabel": "Area52 Investigations · interview with Nick Pope",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Area52-Investigations/videos/alien-encounters-with-the-real-life-x-files-agent-nick-pope-debriefed-ep-34-B6WFLOIkyho.tsv#L298-L301",
+        "excerpt": "something was alleged to have crashed in Wales on Berwyn Mountain."
+      }
+    ],
+    "precision": "region"
+  },
+  {
+    "id": "carbondale",
+    "name": "Carbondale",
+    "locality": "Pennsylvania, US",
+    "region": "North America",
+    "date": "1974",
+    "year": 1974,
+    "latitude": 41.5737,
+    "longitude": -75.5019,
+    "note": "A MUFON Pennsylvania newsletter requests information on a reported incident and explicitly identifies a lantern as a possible explanation.",
+    "evidence": [
+      {
+        "sourceLabel": "Archives for the Unexplained · MUFON Pennsylvania newsletter, September 2008",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/MUFON-Pennsylvania-newsletter---2008-09.txt#L48-L50",
+        "excerpt": "1974 Carbondale Crash / Lantern / UFO Incident"
+      }
+    ],
+    "geonamesId": "5183204"
+  },
+  {
+    "id": "coyame",
+    "name": "Coyame",
+    "locality": "Chihuahua, Mexico",
+    "region": "North America",
+    "date": "1974",
+    "year": 1974,
+    "latitude": 29.46,
+    "longitude": -105.09,
+    "note": "The transcript traces a later story of a collision near Coyame. The marker locates the town.",
+    "evidence": [
+      {
+        "sourceLabel": "UAP Gerb · The 1974 Coyame, Mexico UFO Crash",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/UAP-Gerb/videos/the-1974-coyame-mexico-ufo-crash-bL3tMByq_WM.tsv#L19-L21",
+        "excerpt": "a 1974 collision between a small private plane and disc-shaped UFO occurring near Coyame, Chihuahua, Mexico"
+      }
+    ]
+  },
+  {
+    "id": "ocotillo",
+    "name": "Ocotillo",
+    "locality": "California, US",
+    "region": "North America",
+    "date": "September 1977",
+    "year": 1977,
+    "latitude": 32.73,
+    "longitude": -116.0,
+    "note": "The archive’s compiled table names this locality in its crash reports. The marker locates the community. The table gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L93",
+        "excerpt": "1977 Labor Day Ocotillo, CA."
+      }
+    ]
+  },
+  {
+    "id": "wakefield",
+    "name": "Wakefield",
+    "locality": "New Hampshire, US",
+    "region": "North America",
+    "date": "10 January 1977",
+    "year": 1977,
+    "latitude": 43.5681,
+    "longitude": -71.0301,
+    "note": "The archive’s compiled table names this locality in its crash reports. The marker locates the community. The table gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "PEA Research · UFO Crashes, compiled table",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Pea-Research---UFO-Crashes.txt#L86",
+        "excerpt": "1977.1.10 Wakefield, N.H."
+      }
+    ],
+    "geonamesId": "5094191"
+  },
+  {
+    "id": "tarija",
+    "name": "Tarija incident",
+    "locality": "Bermejo River border region, Bolivia",
+    "region": "South America",
+    "date": "6 May 1978",
+    "year": 1978,
+    "latitude": -22.73,
+    "longitude": -64.34,
+    "precision": "region",
+    "note": "The account places an alleged impact on a remote mountain near the Bermejo River on the Argentine border. The ring locates the border area around Bermejo. The mountain’s coordinates are unspecified.",
+    "evidence": [
+      {
+        "sourceLabel": "Archives for the Unexplained · Somewhere in the Skies, The UFO Crash of Tarija",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/2021-11-01---Ryan-Sprague---Somewhere-in-the-Skies-The-UFO-Crash-of-Tarija_rH5-84RpWVU---transcript-automated-.txt#L73-L108",
+        "excerpt": "this object then crashed into a remote mountain called el zaire near the bermejo river"
+      }
+    ]
+  },
+  {
+    "id": "dalnegorsk",
+    "name": "Dalnegorsk",
+    "locality": "Primorsky Krai, Russia",
+    "region": "Asia",
+    "date": "1986",
+    "year": 1986,
+    "latitude": 44.5575,
+    "longitude": 135.6209,
+    "note": "The cited account names Height 611 near Dalnegorsk. The marker locates the city.",
+    "evidence": [
+      {
+        "sourceLabel": "DPIArchive · CSETI correspondence, August 1999",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/DPIArchive/documents/121882-email-from-tony-craddock-8-2-99-regarding-soviet-ufo-crash-dalnegorsk-1986.txt#L8-L11",
+        "excerpt": "report of the Soviet UFO crash on Height 611 near Dalnegorsk"
+      }
+    ],
+    "geonamesId": "2051471"
+  },
+  {
+    "id": "kalahari",
+    "name": "Central Kalahari",
+    "locality": "Kalahari Desert, southern Africa",
+    "region": "Africa",
+    "date": "May 1989",
+    "year": 1989,
+    "latitude": -22.2,
+    "longitude": 23.8,
+    "note": "Correspondence alleges a crash in the central Kalahari. A later journal disputes the story. The open ring marks the broad desert region.",
+    "evidence": [
+      {
+        "sourceLabel": "DPIArchive · correspondence concerning the South Africa crash claim",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/DPIArchive/documents/122077-south-africa-ufo-crash-ref-2.txt#L24-L33",
+        "excerpt": "crashed in the central Kalahari Desert."
+      },
+      {
+        "sourceLabel": "Archives for the Unexplained · Swamp Gas Journal, vol. 7 no. 4",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Archives-for-the-Unexplained/documents/Swamp-Gas-Journal---1996-Volume-7-Number-4.txt#L573-L575",
+        "excerpt": "The so-called South African crash of 1989 has been thoroughly dismissed also in various journals."
+      }
+    ],
+    "precision": "region"
+  },
+  {
+    "id": "varginha",
+    "name": "Varginha",
+    "locality": "Minas Gerais, Brazil",
+    "region": "South America",
+    "date": "20 January 1996",
+    "year": 1996,
+    "latitude": -21.55,
+    "longitude": -45.43,
+    "note": "Varginha’s municipal heritage dossier reproduces a book synopsis alleging a crash near the city. The marker locates the city. The dossier also records local authorities’ denials.",
+    "evidence": [
+      {
+        "sourceLabel": "Município de Varginha · Heritage dossier, English translation, book synopsis",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Brazil-Government-UAP/paired/Municipio-de-Varginha/CASO-ET-VARGINHA/DOSSIE-DE-REGISTRO-CASO-ET-DE-VARGINHA/en/translation.txt#L3842-L3844",
+        "excerpt": "According to numerous eyewitnesses, an unidentified flying object crashed near Varginha, Brazil on January 20, 1996."
+      }
+    ]
+  },
+  {
+    "id": "needles",
+    "name": "Needles",
+    "locality": "California, US",
+    "region": "North America",
+    "date": "14 May 2008",
+    "year": 2008,
+    "latitude": 34.8481,
+    "longitude": -114.6141,
+    "note": "Material submitted for the 2024 UAP hearing lists a reported impact near Needles. The marker locates the city.",
+    "evidence": [
+      {
+        "sourceLabel": "Black Vault · material for the November 2024 UAP hearing",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/da009c3bf4ddd518a4f8beb218be9111033bba43/Black-Vault-UFO/pdfs/extensive-testimony.txt#L6574-L6576",
+        "excerpt": "U.S. citizens near Needles, California report seeing an object crash"
+      }
+    ],
+    "geonamesId": "5376358"
+  }
+]

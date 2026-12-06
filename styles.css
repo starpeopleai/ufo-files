@@ -917,3 +917,28 @@ body.graph-fullscreen .topbar :is(.chart-identity, .top-actions) { display: none
   .step-heading::after { display: none; }
   .step-heading { padding-inline: 4px; }
 }
+
+.crash-site-active .builder-panel .step:is([data-step="2"], [data-step="3"], [data-step="4"]) { display: none; }
+.crash-site-active .chart-wrap { overflow: hidden; background: #f4f3ec; }
+.crash-site-active #chart { width: 100%; height: 100%; background: #f4f3ec; }
+.crash-site-active #chart > svg { display: block; touch-action: none; user-select: none; cursor: grab; }
+.crash-site-active #chart > svg:active { cursor: grabbing; }
+.crash-countries { fill: #e5e4d9; stroke: #85877d; stroke-linejoin: round; }
+.crash-relief { pointer-events: none; }
+.crash-grid { fill: none; stroke: #a6a79b; stroke-opacity: .35; }
+.crash-pin { cursor: pointer; }
+.crash-dot { fill: #292d2b; stroke: #fffef9; stroke-width: 1.6px; }
+.crash-leader { stroke: #62655d; stroke-width: .8px; }
+.crash-label { pointer-events: bounding-box; font: 600 12px "IBM Plex Mono", monospace; fill: #292d2b; stroke: #f4f3ec; stroke-width: 3px; stroke-linejoin: round; paint-order: stroke; }
+.crash-pin:is(:hover, :focus-visible) .crash-dot { fill: #514879; }
+.crash-navigation { display: none; position: absolute; right: 12px; bottom: 12px; z-index: 2; align-items: center; background: var(--paper); border: 1px solid var(--line-strong); border-radius: 8px; overflow: hidden; }
+.crash-site-active .crash-navigation { display: flex; }
+.crash-navigation button { min-width: 42px; min-height: 42px; padding: 0 8px; font: inherit; border: 0; background: transparent; color: var(--ink); cursor: pointer; }
+.crash-navigation button:focus-visible { outline-offset: -3px; }
+.crash-navigation button:hover { background: #e8e7df; }
+.crash-navigation button:disabled { color: #77786c; cursor: default; }
+#crashFit { border-left: 1px solid var(--line); font-size: 12px; }
+#crashZoomLevel { min-width: 3em; text-align: center; font-size: 11px; }
+
+.crash-region-dot { fill: var(--paper); stroke: #494c45; stroke-width: 1.6px; }
+.crash-cluster-count { fill: #fff; stroke: none; text-anchor: middle; font: 600 10px "IBM Plex Mono", monospace; pointer-events: none; }

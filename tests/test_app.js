@@ -5390,3 +5390,49 @@ test("sighting means use each plotted node once and respect angular wraparound",
   assert.ok(Math.abs(mean([{angle: 359}, {angle: 1}], "azimuth")) < 1e-8);
   assert.equal(mean([{angle: 270}], "azimuth"), 270);
 });
+
+test("Crash Site has its own graph type and places reviewed localities on the full world extent", async () => {
+  const source = fs.readFileSync("app.js", "utf8").split("$$('.step-heading')")[0];
+  const context = vm.createContext({ URLSearchParams, location: { hash: "" } });
+  vm.runInContext(source, context);
+  const run = expression => JSON.parse(vm.runInContext(`JSON.stringify(${expression})`, context));
+  assert.deepEqual(run('TYPES.filter(type => ["map", "crash-site"].includes(type.id)).map(type => type.label)'), ["Map", "Crash Site"]);
+  const { project, worldWidth, worldHeight } = await import("../assets/map/equal-earth.mjs");
+  assert.equal(project(-180, 0).x, -worldWidth / 2);
+  assert.equal(project(180, 0).x, worldWidth / 2);
+  assert.equal(project(0, -90).y, worldHeight / 2);
+  assert.equal(project(0, 90).y, -worldHeight / 2);
+  // Equal angular cells at 60 degrees latitude cover half the area they do at the equator.
+  const cellArea = lat => (project(.01, lat).x - project(0, lat).x) * (project(0, lat - .005).y - project(0, lat + .005).y);
+  assert.ok(Math.abs(cellArea(60) / cellArea(0) - .5) < .000001);
+  const sites = JSON.parse(fs.readFileSync("data/crash-sites.json", "utf8"));
+  const magenta = sites.find(site => site.id === "magenta");
+  assert.equal(magenta.region, "Europe");
+  assert.ok(magenta.evidence.some(item => item.excerpt.includes("near Magenta, Italy") && item.sourceURL.includes("#L")));
+  assert.ok(fs.readFileSync("assets/map/crash-world.svg", "utf8").includes("Natural Earth 1:10m"));
+  assert.equal(new Set(sites.map(site => site.id)).size, sites.length);
+  for (const site of sites) {
+    assert.ok(Number.isFinite(site.latitude) && Math.abs(site.latitude) <= 90);
+    assert.ok(Number.isFinite(site.longitude) && Math.abs(site.longitude) <= 180);
+    assert.ok(site.region && site.locality && site.date && site.note);
+    assert.ok(site.evidence.length && site.evidence.every(item => item.excerpt && item.sourceLabel && new URL(item.sourceURL).protocol === "https:"));
+  }
+});
+
+test("Crash Site zoom anchors the location under the pointer and bounds magnification", async () => {
+  const { CrashSiteMap } = await import("../assets/map/crash-map.mjs");
+  const view = Object.create(CrashSiteMap.prototype);
+  Object.assign(view, { camera: { k: 1, x: 0, y: 0 }, width: 1000, height: 600, fit: 1, frame: 1 });
+  const anchor = { x: 700, y: 200 };
+  const location = () => [
+    view.camera.x + (anchor.x - view.width / 2) / (view.fit * view.camera.k),
+    view.camera.y + (anchor.y - view.height / 2) / (view.fit * view.camera.k)
+  ];
+  const original = location();
+  view.move(3, anchor);
+  assert.deepEqual(location(), original);
+  view.move(200, anchor);
+  assert.equal(view.camera.k, 24);
+  view.move(0, anchor);
+  assert.equal(view.camera.k, 1);
+});
