@@ -5436,3 +5436,18 @@ test("Crash Site zoom anchors the location under the pointer and bounds magnific
   view.move(0, anchor);
   assert.equal(view.camera.k, 1);
 });
+
+test("Crash Site state boundaries and labels use the world's projected vector coordinates", async () => {
+  const {project} = await import("../assets/map/equal-earth.mjs");
+  const {border, labels} = JSON.parse(fs.readFileSync("assets/map/crash-us-states.json", "utf8"));
+  assert.match(border, /^M[-\d., M]+$/);
+  assert.ok(border.split("M").length > 100);
+  assert.deepEqual(labels.map(s => s.code), "AK AL AR AZ CA CO CT DC DE FL GA HI IA ID IL IN KS KY LA MA MD ME MI MN MO MS MT NC ND NE NH NJ NM NV NY OH OK OR PA RI SC SD TN TX UT VA VT WA WI WV WY".split(" "));
+  for (const {x,y,code} of labels) {
+    assert.ok(Number.isFinite(x) && Number.isFinite(y), code);
+  }
+  for (const [code, lon, lat] of [["AK",-152,64],["HI",-157,21],["TX",-100,31],["DC",-77,39]]) {
+    const state = labels.find(s => s.code === code), near = project(lon,lat);
+    assert.ok(Math.hypot(state.x-near.x,state.y-near.y) < 10, code);
+  }
+});

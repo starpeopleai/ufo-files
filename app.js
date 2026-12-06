@@ -2498,7 +2498,7 @@ function loadCrashMap() {
         if (!response.ok) throw new Error(`Crash site reports unavailable (${response.status})`);
         return response.json();
       }),
-      import("./assets/map/crash-map.mjs").then(async module => ({ MapView: module.CrashSiteMap, land: await module.loadLand() }))
+      import("./assets/map/crash-map.mjs?v=states-1").then(async module => ({ MapView: module.CrashSiteMap, land: await module.loadLand() }))
     ]).then(([sites, basemap]) => { crashMap = { sites, ...basemap }; }).catch(error => {
       crashMapPromise = null;
       throw error;

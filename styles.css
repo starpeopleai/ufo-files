@@ -924,7 +924,8 @@ body.graph-fullscreen .topbar :is(.chart-identity, .top-actions) { display: none
 .crash-site-active #chart > svg { display: block; touch-action: none; user-select: none; cursor: grab; }
 .crash-site-active #chart > svg:active { cursor: grabbing; }
 .crash-countries { fill: #e5e4d9; stroke: #85877d; stroke-linejoin: round; }
-.crash-relief { pointer-events: none; }
+.crash-state-borders { fill: none; stroke: #999b90; stroke-width: .65px; stroke-linejoin: round; }
+.crash-state-label { fill: #606458; text-anchor: middle; font: 500 10px "IBM Plex Mono", monospace; }
 .crash-grid { fill: none; stroke: #a6a79b; stroke-opacity: .35; }
 .crash-pin { cursor: pointer; }
 .crash-dot { fill: #292d2b; stroke: #fffef9; stroke-width: 1.6px; }
