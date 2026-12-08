@@ -939,6 +939,7 @@ body.graph-fullscreen .topbar :is(.chart-identity, .top-actions) { display: none
 .crash-navigation button:hover { background: #e8e7df; }
 .crash-navigation button:disabled { color: #77786c; cursor: default; }
 #crashFit { border-left: 1px solid var(--line); font-size: 12px; }
+#crashReview { padding: 10px 8px; border-left: 1px solid var(--line); color: var(--ink); font-size: 12px; }
 #crashZoomLevel { min-width: 3em; text-align: center; font-size: 11px; }
 
 .crash-region-dot { fill: var(--paper); stroke: #494c45; stroke-width: 1.6px; }
