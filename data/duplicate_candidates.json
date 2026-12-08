@@ -5,7 +5,7 @@
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "d4115dcad6db7d7e2188d889be7ce7fae839030f"
+    "revision": "fada27c5c42c52b076dd5ee9a06ac31b6208420b"
   },
   "count": 8408,
   "totalCount": 8408,
@@ -2095,8 +2095,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligence Agency",
-        "mentions": 16803,
-        "documentCount": 7049
+        "mentions": 16809,
+        "documentCount": 7050
       },
       "right": {
         "name": "DEF-ENSE INTELLIGENCE AGENCY",
@@ -4127,8 +4127,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1100,
-        "documentCount": 681
+        "mentions": 1102,
+        "documentCount": 682
       },
       "right": {
         "name": "Hollowman Air Force Base",
@@ -4975,8 +4975,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1100,
-        "documentCount": 681
+        "mentions": 1102,
+        "documentCount": 682
       },
       "right": {
         "name": "Hollman Air Force Base",
@@ -4991,8 +4991,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1100,
-        "documentCount": 681
+        "mentions": 1102,
+        "documentCount": 682
       },
       "right": {
         "name": "Hollomn Air Force Base",
@@ -14335,8 +14335,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36705,
-        "documentCount": 9341
+        "mentions": 36708,
+        "documentCount": 9342
       },
       "right": {
         "name": "FEDERAL BUREAU GF INVESTIGATION",
@@ -14351,8 +14351,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36705,
-        "documentCount": 9341
+        "mentions": 36708,
+        "documentCount": 9342
       },
       "right": {
         "name": "Federal Bureau of Inveatigation",
@@ -14367,8 +14367,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36705,
-        "documentCount": 9341
+        "mentions": 36708,
+        "documentCount": 9342
       },
       "right": {
         "name": "FEDERAL BUREAU Of TINESTIGATION",
@@ -14383,8 +14383,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36705,
-        "documentCount": 9341
+        "mentions": 36708,
+        "documentCount": 9342
       },
       "right": {
         "name": "Federal Bureau of Investlgation",
@@ -14399,8 +14399,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36705,
-        "documentCount": 9341
+        "mentions": 36708,
+        "documentCount": 9342
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATIDN",
@@ -14415,8 +14415,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36705,
-        "documentCount": 9341
+        "mentions": 36708,
+        "documentCount": 9342
       },
       "right": {
         "name": "Federal Bureau of Investigetion",
@@ -19887,8 +19887,8 @@
       "category": "location",
       "left": {
         "name": "White Mountains",
-        "mentions": 261,
-        "documentCount": 189
+        "mentions": 262,
+        "documentCount": 190
       },
       "right": {
         "name": "White Mountain",
@@ -23535,8 +23535,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 67236,
-        "documentCount": 16971
+        "mentions": 67245,
+        "documentCount": 16973
       },
       "right": {
         "name": "CENTRAL INTELLICENCE AGENCY",
@@ -23551,8 +23551,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 67236,
-        "documentCount": 16971
+        "mentions": 67245,
+        "documentCount": 16973
       },
       "right": {
         "name": "The Central IAtelligence Agency",
@@ -23567,8 +23567,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 67236,
-        "documentCount": 16971
+        "mentions": 67245,
+        "documentCount": 16973
       },
       "right": {
         "name": "CENTRAL INTELLIGZNCE AGENCY",
@@ -23583,8 +23583,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 67236,
-        "documentCount": 16971
+        "mentions": 67245,
+        "documentCount": 16973
       },
       "right": {
         "name": "Contral Intelligence Agency",
@@ -23695,8 +23695,8 @@
       "category": "person",
       "left": {
         "name": "Edgar Mitchell",
-        "mentions": 3911,
-        "documentCount": 1635
+        "mentions": 3912,
+        "documentCount": 1636
       },
       "right": {
         "name": "Edgar Michell",
@@ -23711,8 +23711,8 @@
       "category": "person",
       "left": {
         "name": "Edgar Mitchell",
-        "mentions": 3911,
-        "documentCount": 1635
+        "mentions": 3912,
+        "documentCount": 1636
       },
       "right": {
         "name": "Edgar Mitchel",
@@ -38575,8 +38575,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1100,
-        "documentCount": 681
+        "mentions": 1102,
+        "documentCount": 682
       },
       "right": {
         "name": "Hollomon Air Force Base",
@@ -38591,8 +38591,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1100,
-        "documentCount": 681
+        "mentions": 1102,
+        "documentCount": 682
       },
       "right": {
         "name": "Hollonan Air Force Base",
@@ -38607,8 +38607,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1100,
-        "documentCount": 681
+        "mentions": 1102,
+        "documentCount": 682
       },
       "right": {
         "name": "Holloman Air Porce Base",
@@ -38623,8 +38623,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1100,
-        "documentCount": 681
+        "mentions": 1102,
+        "documentCount": 682
       },
       "right": {
         "name": "Hollomen Air Force Base",
@@ -38639,8 +38639,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1100,
-        "documentCount": 681
+        "mentions": 1102,
+        "documentCount": 682
       },
       "right": {
         "name": "Holloman Air Forca Base",
@@ -38655,8 +38655,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1100,
-        "documentCount": 681
+        "mentions": 1102,
+        "documentCount": 682
       },
       "right": {
         "name": "Holloman Alr Force Base",
@@ -45775,8 +45775,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1100,
-        "documentCount": 681
+        "mentions": 1102,
+        "documentCount": 682
       },
       "right": {
         "name": "Holoman Airforce Base",
@@ -50159,8 +50159,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36705,
-        "documentCount": 9341
+        "mentions": 36708,
+        "documentCount": 9342
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGAnON",
@@ -53055,8 +53055,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Energy",
-        "mentions": 7239,
-        "documentCount": 3091
+        "mentions": 7240,
+        "documentCount": 3092
       },
       "right": {
         "name": "Department of Engery",
@@ -61935,8 +61935,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of War",
-        "mentions": 97,
-        "documentCount": 50
+        "mentions": 100,
+        "documentCount": 51
       },
       "right": {
         "name": "Department of Air",
@@ -62383,8 +62383,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of War",
-        "mentions": 97,
-        "documentCount": 50
+        "mentions": 100,
+        "documentCount": 51
       },
       "right": {
         "name": "Department of Arc",
@@ -75071,8 +75071,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36705,
-        "documentCount": 9341
+        "mentions": 36708,
+        "documentCount": 9342
       },
       "right": {
         "name": "FEDERAL BUREAU OF IRVESTIGATIOR",
@@ -84207,8 +84207,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 36705,
-        "documentCount": 9341
+        "mentions": 36708,
+        "documentCount": 9342
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATE",
@@ -84335,8 +84335,8 @@
       "category": "location",
       "left": {
         "name": "Holloman Air Force Base",
-        "mentions": 1100,
-        "documentCount": 681
+        "mentions": 1102,
+        "documentCount": 682
       },
       "right": {
         "name": "Hallman Air Force Base",
@@ -126687,8 +126687,8 @@
       "category": "person",
       "left": {
         "name": "Edgar Mitchell",
-        "mentions": 3911,
-        "documentCount": 1635
+        "mentions": 3912,
+        "documentCount": 1636
       },
       "right": {
         "name": "Edward Mitchell",
@@ -134447,8 +134447,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 245870,
-        "documentCount": 31904
+        "mentions": 245874,
+        "documentCount": 31905
       },
       "right": {
         "name": "North American Space Agency",
@@ -134463,8 +134463,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 245870,
-        "documentCount": 31904
+        "mentions": 245874,
+        "documentCount": 31905
       },
       "right": {
         "name": "National Aeronautics & Space Agency",
@@ -134511,8 +134511,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 245870,
-        "documentCount": 31904
+        "mentions": 245874,
+        "documentCount": 31905
       },
       "right": {
         "name": "National Aeronautics and Space Agency",
