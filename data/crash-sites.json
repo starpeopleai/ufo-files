@@ -42,6 +42,31 @@
     ]
   },
   {
+    "id": "black-forest",
+    "name": "Black Forest",
+    "locality": "Baden-Württemberg, Germany",
+    "region": "Europe",
+    "date": "1936 (reported)",
+    "year": 1936,
+    "latitude": 48.0,
+    "longitude": 8.25,
+    "precision": "region",
+    "geonamesId": "2834688",
+    "note": "In American Alchemy, Mart Sander recounts a legend of a 1936 crash in the Schwarzwald. He describes the evidence as mostly anecdotal and expresses no conviction that it happened. The marker identifies the mountain range. The interview gives no impact coordinates.",
+    "evidence": [
+      {
+        "sourceLabel": "American Alchemy · Mart Sander, 1:14:24 · location",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/fada27c5c42c52b076dd5ee9a06ac31b6208420b/American-Alchemy/theres-a-ufo-buried-underneath-this-house-in-estonia-WRNngby7hk8.tsv#L897-L904",
+        "excerpt": "Where was the crash? In a Schwarzwald forest. And that's the Black Forest? Yes."
+      },
+      {
+        "sourceLabel": "American Alchemy · Mart Sander, 1:20:06 · assessment",
+        "sourceURL": "https://github.com/starpeopleai/machine-data/blob/fada27c5c42c52b076dd5ee9a06ac31b6208420b/American-Alchemy/theres-a-ufo-buried-underneath-this-house-in-estonia-WRNngby7hk8.tsv#L985-L988",
+        "excerpt": "But you feel high conviction that there was a crash in 1936 in the Black Forest in Germany? I feel no conviction."
+      }
+    ]
+  },
+  {
     "id": "cape-girardeau",
     "name": "Cape Girardeau",
     "locality": "Missouri, US",
