@@ -6583,10 +6583,11 @@ function documentSourceFamily(document) {
   };
 }
 
-function lineageGroupsHTML(documentIds = []) {
+function lineageGroupsHTML(documentIds = [], documentCount) {
   const uniqueDocumentIds = [...new Set(documentIds)];
   const resolvedDocuments = uniqueDocumentIds.map(documentId => state.documentById.get(documentId)).filter(Boolean);
-  const sampled = resolvedDocuments.length < uniqueDocumentIds.length;
+  const total = documentCount ?? uniqueDocumentIds.length;
+  const sampled = resolvedDocuments.length < total;
   const groups = new Map();
   resolvedDocuments.forEach(document => {
     const assignment = documentSourceFamily(document);
@@ -6610,7 +6611,7 @@ function lineageGroupsHTML(documentIds = []) {
     return `<section class="lineage-family lineage-family-${escapeHTML(group.assignment.status)}"><header><span>${escapeHTML(label(group.assignment.status))}</span><h5>${escapeHTML(group.assignment.label)}</h5><small>${group.documents.length} supporting document${group.documents.length === 1 ? "" : "s"}${group.documents.length > 20 ? " · first 20 shown" : ""}</small></header>${assignments}</section>`;
   }).join("");
   const heading = sampled
-    ? `Stored evidence sample by likely lineage · ${resolvedDocuments.length.toLocaleString()} of ${uniqueDocumentIds.length.toLocaleString()} documents`
+    ? `Stored evidence sample by likely lineage · ${resolvedDocuments.length.toLocaleString()} of ${total.toLocaleString()} documents`
     : `Supporting documents by likely lineage · ${groups.size} ${groups.size === 1 ? "family" : "families"}`;
   const scope = sampled ? "The compact Galactic Entities view retains document metadata for stored evidence excerpts; its sample is not complete lineage accounting. " : "";
   return `<div class="evidence-list lineage-groups"><h4>${heading}</h4><p>${scope}Reviewed assignments come from published metadata. Inferred assignments expose their signals. Unknown documents remain separate and count as independent without implying confidence.${groups.size > shownGroups.length ? ` Showing the first ${shownGroups.length} families.` : ""}</p>${cards}</div>`;
@@ -6629,7 +6630,7 @@ function showInspector(category, title, metrics, evidence, note = "", subtitle =
   const inspector = $("#inspector");
   $("#builderView").classList.remove("inspector-collapsed");
   inspector.classList.add("has-selection");
-  $("#inspectorContent").innerHTML = `<p class="inspect-category">${escapeHTML(label(category))}</p><h3>${escapeHTML(title)}</h3>${subtitle ? `<p class="inspect-subtitle">${escapeHTML(subtitle)}</p>` : ""}${options.warning ? `<div class="lineage-warning" role="note">${escapeHTML(options.warning)}</div>` : ""}${note ? `<p>${escapeHTML(note)}</p>` : ""}<div class="metric-row">${metrics.map(([value, name]) => `<div class="metric"><strong>${escapeHTML(formatNumber(value))}</strong><small>${escapeHTML(name)}</small></div>`).join("")}</div>${dossierCollectorHTML(dossierItems)}${lineageGroupsHTML(options.documentIds)}<div class="evidence-list"><h4>Evidence</h4>${evidenceHTML(evidence)}</div>`;
+  $("#inspectorContent").innerHTML = `<p class="inspect-category">${escapeHTML(label(category))}</p><h3>${escapeHTML(title)}</h3>${subtitle ? `<p class="inspect-subtitle">${escapeHTML(subtitle)}</p>` : ""}${options.warning ? `<div class="lineage-warning" role="note">${escapeHTML(options.warning)}</div>` : ""}${note ? `<p>${escapeHTML(note)}</p>` : ""}<div class="metric-row">${metrics.map(([value, name]) => `<div class="metric"><strong>${escapeHTML(formatNumber(value))}</strong><small>${escapeHTML(name)}</small></div>`).join("")}</div>${dossierCollectorHTML(dossierItems)}${lineageGroupsHTML(options.documentIds, options.documentCount)}<div class="evidence-list"><h4>Evidence</h4>${evidenceHTML(evidence)}</div>`;
   renderDossierCollector(dossierItems);
   if (!options.preserveGraph) refreshGraphAfterInspectorResize();
 }
@@ -6646,7 +6647,7 @@ function inspectSolarNode(detail) {
     : target?.system === "Solar System"
       ? "Solar System entities share the Sun's position at this scale; corpus counts remain entity-specific."
       : "Position is fixed by reviewed astronomical coordinates; corpus prominence does not change it.";
-  showInspector(target?.kind || detail.kind || "astronomy", detail.name, metrics, target?.evidence || [], note, subtitle, null, { documentIds: target?.documentIds || [], preserveGraph: true });
+  showInspector(target?.kind || detail.kind || "astronomy", detail.name, metrics, target?.evidence || [], note, subtitle, null, { documentIds: target?.documentIds || [], documentCount: target?.documentCount, preserveGraph: true });
 }
 
 function inspectDuplicateCandidates() {

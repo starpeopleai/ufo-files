@@ -2167,8 +2167,9 @@ class CatalogTests(unittest.TestCase):
 
     def test_astronomy_bootstrap_omits_bulk_ids_without_changing_full_catalog(self):
         observation_ids = [f"astro-{index:012d}" for index in range(120000)]
+        document_ids = ["doc-1", *(f"doc-{i:012d}" for i in range(100000))]
         target = {"targetId": "moon", "observationIds": observation_ids,
-                  "mentionCount": len(observation_ids), "documentIds": ["doc-1"],
+                  "mentionCount": len(observation_ids), "documentIds": document_ids, "documentCount": len(document_ids),
                   "evidence": [{"documentId": "doc-1", "excerpt": "Moon"}]}
         catalog = {"schema": "catalog", "generatedAt": "today", "input": {},
                    "counts": {}, "sources": [], "documents": [{"id": "doc-1", "title": "Moon"}],
@@ -2178,7 +2179,8 @@ class CatalogTests(unittest.TestCase):
         payload = astronomy_bootstrap_payload(catalog)
         self.assertLess(len(json.dumps(payload).encode()), 2000)
         self.assertEqual(payload["astronomy"]["targets"][0],
-                         {key: value for key, value in target.items() if key != "observationIds"})
+                         {**{key: value for key, value in target.items() if key != "observationIds"}, "documentIds": ["doc-1"]})
+        self.assertEqual(catalog["astronomy"]["targets"][0]["documentIds"], document_ids)
         self.assertEqual(catalog["astronomy"]["targets"][0]["observationIds"], observation_ids)
         self.assertEqual(payload["documents"], catalog["documents"])
 

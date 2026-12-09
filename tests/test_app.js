@@ -3432,6 +3432,7 @@ test("entity inspection groups supporting documents by lineage and warns about d
   const sampledLineage = vm.runInContext(`lineageGroupsHTML(["a", "missing-document"])`, context);
   assert.match(sampledLineage, /Stored evidence sample by likely lineage · 1 of 2 documents/);
   assert.match(sampledLineage, /sample is not complete lineage accounting/);
+  assert.equal(vm.runInContext('lineageGroupsHTML(["a"], 2)', context), sampledLineage);
 });
 
 test("book inspection places the author beneath the title", () => {

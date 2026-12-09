@@ -4725,6 +4725,14 @@ def astronomy_bootstrap_payload(catalog: dict) -> dict:
         for key in ("id", "path", "title", "source", "sourceFamily")
         if key in document
     } for document in catalog.get("documents", []) if document["id"] in evidence_document_ids]
+    available_ids = {doc["id"] for doc in evidence_documents}
+    targets = []
+    for target in astronomy["targets"]:
+        compact = {key: value for key, value in target.items() if key != "observationIds"}
+        if "documentIds" in target:
+            # The startup inspector can resolve only documents included in this payload.
+            compact["documentIds"] = [doc_id for doc_id in target["documentIds"] if doc_id in available_ids]
+        targets.append(compact)
     return {
         "schema": ASTRONOMY_BOOTSTRAP_SCHEMA,
         "catalogSchema": catalog["schema"],
@@ -4737,10 +4745,7 @@ def astronomy_bootstrap_payload(catalog: dict) -> dict:
             "schema": astronomy["schema"],
             "taxonomyVersion": astronomy["taxonomyVersion"],
             "scope": astronomy["scope"],
-            # The bootstrap omits observations, so their IDs serve no purpose
-            # here and grow with every corpus update. Keep them in the full catalog.
-            "targets": [{key: value for key, value in target.items() if key != "observationIds"}
-                        for target in astronomy["targets"]],
+            "targets": targets,
             "reviewCandidates": astronomy["reviewCandidates"],
         },
     }
