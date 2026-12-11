@@ -4625,10 +4625,10 @@ async function ensureTopicCatalog(topic) {
     const payload = await response.json();
     if (payload.schema !== "ufo-files-topic-mentions/v1" || payload.topic !== topic || !Array.isArray(payload.parts) || !Array.isArray(payload.documents) || !Array.isArray(payload.terms)) throw new Error("Mention data invalid");
     const shards = await Promise.all(payload.parts.map(async part => {
-      if (!new RegExp(`^${topic}-\\d+\\.json$`).test(part)) throw new Error("Mention shard invalid");
+      if (!new RegExp(`^${topic}-\\d+\\.json(?:\\.gz)?$`).test(part)) throw new Error("Mention shard invalid");
       const result = await fetch(`data/topic-mentions/${part}`, { cache: "no-cache" });
       if (!result.ok) throw new Error(`Mention shard ${result.status}`);
-      const rows = await result.json();
+      const rows = await readGraphShard(result, part);
       if (!Array.isArray(rows)) throw new Error("Mention shard invalid");
       return rows;
     }));
@@ -4857,10 +4857,10 @@ async function ensureClockCatalog() {
       if (!Array.isArray(payload.parts)) throw new Error("Clock manifest invalid");
       const loaded = await Promise.all(payload.parts.map(async part => {
         if (!part || !["documents", "observations"].includes(part.field) || !Number.isSafeInteger(part.items) || part.items < 0
-            || typeof part.path !== "string" || !/^clock-mentions\/(documents|observations)-\d+\.json$/.test(part.path)) throw new Error("Clock manifest invalid");
+            || typeof part.path !== "string" || !/^clock-mentions\/(documents|observations)-\d+\.json(?:\.gz)?$/.test(part.path)) throw new Error("Clock manifest invalid");
         const response = await fetch(`data/${part.path}`, { cache: "no-cache" });
         if (!response.ok) throw new Error(`Clock shard ${response.status}`);
-        const rows = await response.json();
+        const rows = await readGraphShard(response, part.path);
         if (!Array.isArray(rows) || rows.length !== part.items) throw new Error("Clock shard count mismatch");
         return rows;
       }));
@@ -7937,7 +7937,7 @@ async function loadFullCatalogPayload() {
       const version = encodeURIComponent(shard.version || catalog.input?.revision || catalog.generatedAt || "current");
       const response = await fetch(`data/${shard.path}?v=${version}`);
       if (!response.ok) throw new Error(`Catalog section shard ${shard.path}: ${response.status} ${response.statusText}`);
-      const payload = await response.json();
+      const payload = await readGraphShard(response, shard.path);
       if (payload.schema !== "ufo-files-catalog-section/v1" || payload.section !== shard.section
           || payload.field !== shard.field || !Array.isArray(payload.items)) {
         throw new Error(`Catalog section shard invalid: ${shard.path}`);
@@ -7956,7 +7956,7 @@ async function loadFullCatalogPayload() {
       const shardVersion = encodeURIComponent(shard.version || catalog.input?.revision || catalog.generatedAt || "current");
       const response = await fetch(`data/${shard.path}?v=${shardVersion}`);
       if (!response.ok) throw new Error(`Document shard ${shard.source}: ${response.status} ${response.statusText}`);
-      const payload = await response.json();
+      const payload = await readGraphShard(response, shard.path);
       if (payload.schema !== "ufo-files-source-documents/v1" || payload.source !== shard.source || !Array.isArray(payload.documents)) {
         throw new Error(`Document shard invalid: ${shard.path}`);
       }
@@ -7972,7 +7972,7 @@ async function loadFullCatalogPayload() {
       const version = encodeURIComponent(shard.version || catalog.input?.revision || catalog.generatedAt || "current");
       const response = await fetch(`data/${shard.path}?v=${version}`);
       if (!response.ok) throw new Error(`Source family shard ${shard.path}: ${response.status} ${response.statusText}`);
-      const payload = await response.json();
+      const payload = await readGraphShard(response, shard.path);
       if (payload.schema !== "ufo-files-source-families/v1" || !Array.isArray(payload.sourceFamilies)) {
         throw new Error(`Source family shard invalid: ${shard.path}`);
       }
@@ -7987,6 +7987,19 @@ async function loadFullCatalogPayload() {
     }
   }
   return { catalog, claimCatalog: await claimResponse.json(), programCatalog: await programResponse.json() };
+}
+
+async function readGraphShard(response, path) {
+  if (!path.endsWith(".gz")) return response.json();
+  let stream = response.body;
+  if (response.headers.get("Content-Encoding")) {
+    // Fetch already removes HTTP content encodings. Hosts can use gzip at either layer.
+    const body = await response.blob();
+    const magic = new Uint8Array(await body.slice(0, 2).arrayBuffer());
+    if (magic[0] !== 0x1f || magic[1] !== 0x8b) return new Response(body).json();
+    stream = body.stream();
+  }
+  return new Response(stream.pipeThrough(new DecompressionStream("gzip"))).json();
 }
 
 function installFullCatalog({ catalog, claimCatalog, programCatalog }) {
