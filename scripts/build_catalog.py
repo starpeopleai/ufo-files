@@ -3962,12 +3962,17 @@ def build(
     progress_interval: float = 30,
     profile_report: Path | None = None,
     extract_only: bool = False,
+    extraction_shard: tuple[int, int] | None = None,
 ) -> dict:
     run_started = time.perf_counter()
     if workers < 1 or progress_interval < 0:
         raise ValueError("workers must be positive and progress_interval nonnegative")
     if extract_only and cache_dir is None:
         raise ValueError("extract-only requires a cache directory")
+    if extraction_shard is not None:
+        index, count = extraction_shard
+        if not extract_only or not 0 <= index < count:
+            raise ValueError("An extraction shard requires extract-only and 0 <= index < count")
     validate_input_tree(input_root)
     paths = machine_data_paths(input_root, paired_language, claim_source_paths(input_root, claims_path))
     data_dir = Path(__file__).resolve().parents[1] / "data"
@@ -4026,6 +4031,10 @@ def build(
     if extract_only:
         if require_data and not paths:
             raise ValueError("No input documents available for extraction")
+        if extraction_shard is not None:
+            index, count = extraction_shard
+            paths = paths[index::count]
+            stats["documents"] = len(paths)
         for _path, _extracted in iter_extracted_documents(
                 paths, context, extract_document, fingerprint, cache_dir,
                 workers, progress_interval, stats):
@@ -4942,6 +4951,8 @@ def main() -> None:
     )
     parser.add_argument("--workers", type=int, default=1, help="Bounded document extraction processes (default: 1).")
     parser.add_argument("--extract-only", action="store_true", help="Populate verified document checkpoints without assembling or publishing a catalog.")
+    parser.add_argument("--extraction-shard", nargs=2, type=int, metavar=("INDEX", "COUNT"),
+                        help="Extract one partition of the sorted document list (zero-based).")
     parser.add_argument("--cache-dir", type=Path, help="Persistent document checkpoints; omit for uncached extraction.")
     parser.add_argument("--progress-interval", type=float, default=30, help="Progress heartbeat seconds; 0 disables logging.")
     parser.add_argument("--profile-report", type=Path, help="Write phase and summed worker extractor timings as JSON.")
@@ -4961,6 +4972,7 @@ def main() -> None:
         paired_language=args.paired_language,
         workers=args.workers, cache_dir=args.cache_dir,
         progress_interval=args.progress_interval, profile_report=args.profile_report, extract_only=args.extract_only,
+        extraction_shard=args.extraction_shard,
     )
     print(json.dumps({"output": str(args.output), **catalog["counts"]}, indent=2))
 
