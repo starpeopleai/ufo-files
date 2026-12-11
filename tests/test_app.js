@@ -72,6 +72,22 @@ test("startup loads and validates source-specific document shards", () => {
   assert.match(source, /Document shard count mismatch/);
 });
 
+test("published graph shards decode with file gzip, HTTP encoding, and plain JSON", async () => {
+  const source = fs.readFileSync("app.js", "utf8");
+  const context = vm.createContext({ DecompressionStream, Response });
+  vm.runInContext(source.slice(source.indexOf("async function readGraphShard("), source.indexOf("function installFullCatalog(")), context);
+  const json = JSON.stringify({ documents: ["証言"] });
+  const gzip = require("node:zlib").gzipSync(json);
+  const encoded = { headers: { "Content-Encoding": "gzip" } };
+  for (const [path, response] of [
+    ["part.json", new Response(json)], ["part.json.gz", new Response(gzip)],
+    ["part.json.gz", new Response(json, encoded)], ["part.json.gz", new Response(gzip, encoded)]
+  ]) {
+    assert.deepEqual(await context.readGraphShard(response, path), JSON.parse(json));
+  }
+  await assert.rejects(context.readGraphShard(new Response("invalid"), "part.json.gz"));
+});
+
 test("full catalog loader restores ordered section shards and rejects incomplete data", async () => {
   const source = fs.readFileSync("app.js", "utf8");
   const loader = source.slice(source.indexOf("async function loadFullCatalogPayload()"), source.indexOf("function installFullCatalog("));
@@ -1222,7 +1238,7 @@ test("astronomical view owns its controls, lifecycle, export metadata, and gener
 
 test("Pages deployment includes every first-class JavaScript view module", () => {
   const workflow = fs.readFileSync(".github/workflows/deploy-pages.yml", "utf8");
-  assert.match(workflow, /cp index\.html app\.js map-globe\.js solar-system\.js styles\.css \.nojekyll _site\//);
+  assert.match(workflow, /python3 scripts\/stage_pages\.py _site/);
 });
 
 test("stage actions do not wrap or compress the fullscreen square", () => {
@@ -5098,6 +5114,7 @@ test("Topic data loader rejects partial shard data and allows a complete retry",
       ? { schema: "ufo-files-topic-mentions/v1", topic: "drugs", documents: [], terms: [], parts: ["drugs-001.json"], counts: { mentions: 1 } }
       : complete ? [{ id: "one" }] : [] };
   } });
+  vm.runInContext(source.slice(source.indexOf("async function readGraphShard("), source.indexOf("function installFullCatalog(")), context);
   vm.runInContext(source.slice(source.indexOf("async function ensureTopicCatalog("), source.indexOf("function filteredTopicMentions(")), context);
   await assert.rejects(context.ensureTopicCatalog("drugs"), /Mention count mismatch/);
   assert.equal(state.topicCatalogs.drugs, undefined);
@@ -5235,6 +5252,7 @@ test("clock loader reassembles shards, retries failures, and retains inline comp
   const state = {};
   const context = vm.createContext({ state, fetch: async url => ({ ok: !(failed && url.includes("observations-")), status: 503,
     json: async () => url === "data/clock_times.json" ? structuredClone(manifest) : url.includes("documents-") ? documents : observations }) });
+  vm.runInContext(source.slice(source.indexOf("async function readGraphShard("), source.indexOf("function installFullCatalog(")), context);
   vm.runInContext(loader, context);
   await assert.rejects(context.ensureClockCatalog(), /Clock shard 503/);
   assert.equal(state.clockPromise, null);

@@ -1,8 +1,8 @@
 name: Deploy latest graph to Pages
 
 on:
-  # Production uses Pages' configured main-branch publication. Keep this
-  # artifact deployment as an explicit operator fallback only.
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -10,10 +10,6 @@ permissions:
 
 jobs:
   deploy:
-    if: >-
-      github.event_name == 'workflow_dispatch' ||
-      github.event.workflow_run.conclusion == 'success'
-    # Skipped rebuilds must not replace a successful deployment in the queue.
     concurrency:
       group: relationship-graph-pages-deploy
       cancel-in-progress: false
@@ -31,14 +27,9 @@ jobs:
         uses: actions/checkout@v7
         with:
           persist-credentials: false
-          ref: main
 
       - name: Stage static site
-        run: |
-          mkdir -p _site
-          cp index.html app.js map-globe.js solar-system.js styles.css .nojekyll _site/
-          cp whitepaper.html whitepaper.js whitepaper.css _site/
-          cp -R assets data vendor _site/
+        run: python3 scripts/stage_pages.py _site
 
       - name: Configure Pages
         uses: actions/configure-pages@v6

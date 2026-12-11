@@ -26,8 +26,9 @@ The `HOMEPAGE_REFRESH_DEPLOY_KEY` secret is a deploy key scoped to the homepage
 repository. It writes the request branch; protected `main` stays under its
 existing pull-request rules. Configure the homepage workflow before enabling
 the final stage. GitHub schedules may start after the requested minute when
-Actions is busy. The graph's legacy Pages main-branch publisher remains active;
-the artifact-based Deploy latest graph workflow is manual-only.
+Actions is busy. The Deploy latest graph to Pages workflow publishes pushes to main and supports manual retries.
+It compresses the JSON shards in the Pages artifact and updates their manifest paths.
+Downloads ending in `.json.gz` decompress to the original JSON, with the same content hashes.
 
 ## Graph types
 
@@ -440,7 +441,7 @@ node --check app.js
 node --check map-globe.js
 ```
 
-For GitHub Pages, publish this directory as the site root. `.nojekyll` is included.
+For a production-equivalent preview, run `python3 scripts/stage_pages.py _site` and serve the resulting directory. The repository checkout also works directly with the uncompressed JSON shards.
 
 ## Automatic updates
 
