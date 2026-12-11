@@ -136,7 +136,10 @@ function timestamp(ms) {
     .map((n, i) => i ? String(n).padStart(2, "0") : n).join(":");
 }
 
-function sourceUrl(path) { return SOURCE + manifest.revision + "/" + path.split("/").map(encodeURIComponent).join("/"); }
+function sourceUrl(doc) {
+  const base = doc[4] === "lfs" ? "https://media.githubusercontent.com/media/starpeopleai/machine-data/" : SOURCE;
+  return base + manifest.revision + "/" + doc[0].split("/").map(encodeURIComponent).join("/");
+}
 
 async function showRecord(doc, button, verified) {
   const ticket = ++selection;
@@ -147,7 +150,7 @@ async function showRecord(doc, button, verified) {
   const [path, title, kind, lang] = doc;
   const detail = find("#detail");
   detail.replaceChildren(element("small", [path.split("/")[0], lang].filter(Boolean).join(" · ")), element("h2", title));
-  const url = sourceUrl(path);
+  const url = sourceUrl(doc);
   const pane = detail.closest(".record");
   pane.scrollTop = 0;
   const source = element("a", "Open original record ↗");
@@ -218,7 +221,7 @@ async function moreResults() {
       const rows = await Promise.all(ids.map(async id => {
         const doc = (await shard("docs-" + Math.floor(id / manifest.chunk)))[id % manifest.chunk];
         if (!phrases.length) return {doc};
-        const raw = await (await request(sourceUrl(doc[0]))).text();
+        const raw = await (await request(sourceUrl(doc))).text();
         const body = recordBody(raw, doc[2]);
         if (phrases.every(pattern => body.text.search(pattern) >= 0)) return {doc, body};
       }));

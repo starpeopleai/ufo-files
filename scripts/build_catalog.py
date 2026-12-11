@@ -2019,7 +2019,13 @@ def comparison_key(value: str) -> str:
     value = HONORIFIC.sub("", clean_space(value))
     value = value.replace("’", "'").replace("U. S.", "U.S.")
     value = unicodedata.normalize("NFKD", value.casefold()).replace("œ", "oe").replace("æ", "ae")
-    value = "".join(character for character in value if not unicodedata.combining(character))
+    if len(value) > 1024 * 1024:
+        # Joining a generator of individual characters creates a pointer per
+        # character. A translation table only needs the document's alphabet.
+        marks = {ord(character): None for character in set(value) if unicodedata.combining(character)}
+        value = value.translate(marks)
+    else:
+        value = "".join(character for character in value if not unicodedata.combining(character))
     return re.sub(r"[^a-z0-9]+", " ", value).strip()
 
 
@@ -3924,7 +3930,13 @@ def _extract_document(path: Path, context: dict, measured) -> dict | None:
         evidence["astronomy"] = measured("astronomy", astronomy_observations_for_segment, segment, doc_id, source, signal_segment,
             context["astronomy_taxonomy"], context["compiled_astronomy_taxonomy"], context_segments=segments, context_segment_index=number)
         evidence["mentions"] = measured("entities", extract_mentions, segment, registry)
-        result["evidence"].append(evidence)
+        # A book-length transcript can have millions of segments. Keep each
+        # segment's position while only retaining categories with actual hits.
+        evidence["topics"] = {topic: rows for topic, rows in evidence["topics"].items() if rows}
+        for category in ("craft", "species", "astronomy"):
+            if not any(evidence[category]):
+                del evidence[category]
+        result["evidence"].append({key: value for key, value in evidence.items() if value} or None)
     return result
 
 
@@ -3962,12 +3974,17 @@ def build(
     progress_interval: float = 30,
     profile_report: Path | None = None,
     extract_only: bool = False,
+    extraction_shard: tuple[int, int] | None = None,
 ) -> dict:
     run_started = time.perf_counter()
     if workers < 1 or progress_interval < 0:
         raise ValueError("workers must be positive and progress_interval nonnegative")
     if extract_only and cache_dir is None:
         raise ValueError("extract-only requires a cache directory")
+    if extraction_shard is not None:
+        index, count = extraction_shard
+        if not extract_only or not 0 <= index < count:
+            raise ValueError("An extraction shard requires extract-only and 0 <= index < count")
     validate_input_tree(input_root)
     paths = machine_data_paths(input_root, paired_language, claim_source_paths(input_root, claims_path))
     data_dir = Path(__file__).resolve().parents[1] / "data"
@@ -4026,6 +4043,10 @@ def build(
     if extract_only:
         if require_data and not paths:
             raise ValueError("No input documents available for extraction")
+        if extraction_shard is not None:
+            index, count = extraction_shard
+            paths = paths[index::count]
+            stats["documents"] = len(paths)
         for _path, _extracted in iter_extracted_documents(
                 paths, context, extract_document, fingerprint, cache_dir,
                 workers, progress_interval, stats):
@@ -4157,7 +4178,9 @@ def build(
                     angle["series"] = "597821"
                 sighting_angles.append(dict(angle, documentId=doc_id, source=source, segment=signal_segment, path=relative))
             evidence = extracted["evidence"][number]
-            detected_qualifiers = evidence["qualifiers"]
+            if evidence is None:
+                continue
+            detected_qualifiers = evidence.get("qualifiers", ())
             if detected_qualifiers:
                 document_qualifiers.extend(detected_qualifiers)
                 for qualifier in detected_qualifiers:
@@ -4169,21 +4192,21 @@ def build(
                     if qualifier not in target_qualifiers:
                         target_qualifiers.append(qualifier)
             qualifiers = epistemic_qualifiers_by_segment.get(sid, [])
-            signal_observations.extend(evidence["signals"])
-            blood_type_observations.extend(evidence["blood"])
-            clock_observations.extend(evidence["clock"])
-            for topic, rows in evidence["topics"].items():
+            signal_observations.extend(evidence.get("signals", ()))
+            blood_type_observations.extend(evidence.get("blood", ()))
+            clock_observations.extend(evidence.get("clock", ()))
+            for topic, rows in evidence.get("topics", {}).items():
                 topic_observations[topic].extend(rows)
-            observations, review_items = evidence["craft"]
+            observations, review_items = evidence.get("craft", ((), ()))
             craft_observations.extend(observations)
             craft_candidates.extend(review_items)
-            species_matches, species_review_items = evidence["species"]
+            species_matches, species_review_items = evidence.get("species", ((), ()))
             species_observations.extend(species_matches)
             species_candidates.extend(species_review_items)
-            astronomy_matches, astronomy_review_items = evidence["astronomy"]
+            astronomy_matches, astronomy_review_items = evidence.get("astronomy", ((), ()))
             astronomy_observations.extend(astronomy_matches)
             astronomy_candidates.extend(astronomy_review_items)
-            mentions = evidence["mentions"]
+            mentions = evidence.get("mentions", ())
             keys = []
             for raw, canonical, category, confidence, curated in mentions:
                 key = f"{category}:{entity_key(canonical, category)}"
@@ -4942,6 +4965,8 @@ def main() -> None:
     )
     parser.add_argument("--workers", type=int, default=1, help="Bounded document extraction processes (default: 1).")
     parser.add_argument("--extract-only", action="store_true", help="Populate verified document checkpoints without assembling or publishing a catalog.")
+    parser.add_argument("--extraction-shard", nargs=2, type=int, metavar=("INDEX", "COUNT"),
+                        help="Extract one partition of the sorted document list (zero-based).")
     parser.add_argument("--cache-dir", type=Path, help="Persistent document checkpoints; omit for uncached extraction.")
     parser.add_argument("--progress-interval", type=float, default=30, help="Progress heartbeat seconds; 0 disables logging.")
     parser.add_argument("--profile-report", type=Path, help="Write phase and summed worker extractor timings as JSON.")
@@ -4961,6 +4986,7 @@ def main() -> None:
         paired_language=args.paired_language,
         workers=args.workers, cache_dir=args.cache_dir,
         progress_interval=args.progress_interval, profile_report=args.profile_report, extract_only=args.extract_only,
+        extraction_shard=args.extraction_shard,
     )
     print(json.dumps({"output": str(args.output), **catalog["counts"]}, indent=2))
 

@@ -17,11 +17,30 @@ CHUNK = 512
 BUCKETS = 1024
 WORDS = re.compile(r"[^\W_]+")
 OCR = {"ufo-files-archive-ocr/v1", "ufo-files-archive-html/v1"}
+LFS_POINTER = re.compile(rb"version https://git-lfs.github.com/spec/v1\noid sha256:([0-9a-f]{64})\nsize (\d+)\n")
 
 
 def tokens(text):
     normalized = unicodedata.normalize("NFKD", text.lower())
     return WORDS.findall("".join(c for c in normalized if not unicodedata.category(c).startswith("M")) if not normalized.isascii() else normalized)
+
+
+def document_terms(text):
+    words, pairs = set(), set()
+    start, previous = 0, None
+    while start < len(text):
+        end = start + 1024 * 1024
+        boundary = re.compile(r"\s").search(text, end) if end < len(text) else None
+        end = boundary.end() if boundary else len(text)
+        sequence = tokens(text[start:end])
+        start = end
+        if sequence:
+            words.update(sequence)
+            if previous is not None:
+                pairs.add(zlib.crc32((previous + " " + sequence[0]).encode()))
+            pairs.update(zlib.crc32((a + " " + b).encode()) for a, b in zip(sequence, sequence[1:]))
+            previous = sequence[-1]
+    return words, pairs
 
 
 @lru_cache(maxsize=16384)
@@ -60,6 +79,7 @@ def build(root, revision, out):
     scratch = TemporaryDirectory()
     partitions = [open(Path(scratch.name) / str(i), "wb") for i in range(64)]
     docs, count = [], 0
+    large_files = set()
     out.mkdir(parents=True, exist_ok=True)
     with subprocess.Popen(["git", "-C", root, "cat-file", "--batch"], stdin=subprocess.PIPE, stdout=subprocess.PIPE) as git:
         def blob(path):
@@ -71,6 +91,15 @@ def build(root, revision, out):
             value = git.stdout.read(int(parts[2]))
             if git.stdout.read(1) != b"\n":
                 raise IOError("Incomplete blob")
+            if value.startswith(b"version https://git-lfs.github.com/spec/v1\n"):
+                pointer = LFS_POINTER.fullmatch(value)
+                if not pointer:
+                    raise ValueError(f"Invalid LFS pointer for {path}")
+                value = subprocess.run(["git", "-C", root, "lfs", "smudge", "--", path],
+                                       input=value, stdout=subprocess.PIPE, check=True).stdout
+                if len(value) != int(pointer[2]) or hashlib.sha256(value).hexdigest().encode() != pointer[1]:
+                    raise ValueError(f"LFS content mismatch for {path}")
+                large_files.add(path)
             return value.decode(errors="replace")
 
         for path in files:
@@ -106,20 +135,19 @@ def build(root, revision, out):
                     body = rest if kind == "paired-header" else first + "\n" + rest
                 else:
                     continue
-            sequence = tokens(body)
-            words = set(sequence)
+            words, pairs = document_terms(body)
             if not words:
                 continue
             fallback = name.parents[1].name if "/paired/" in path else name.stem
             title = meta.get("source_title") or Path(str(meta.get("source_file") or fallback)).stem
             docs.append([path, str(title).replace("-", " ").replace("_", " "), kind, language])
+            if path in large_files:
+                docs[-1].append("lfs")
             for word in words:
                 if word not in index:
                     index[word] = bytearray()
                 index[word].extend(delta(count - last.get(word, 0)))
                 last[word] = count
-            pairs = {zlib.crc32((left + " " + right).encode())
-                     for left, right in zip(sequence, sequence[1:])}
             batches = {}
             for code in pairs:
                 partition = code % len(partitions)

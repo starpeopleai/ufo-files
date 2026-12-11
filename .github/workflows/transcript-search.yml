@@ -33,7 +33,8 @@ jobs:
         if: steps.version.outputs.build == 'true'
         run: |
           git init --bare "$RUNNER_TEMP/source.git"
-          git -C "$RUNNER_TEMP/source.git" fetch --no-tags --depth=1 https://github.com/starpeopleai/machine-data.git "${{ steps.version.outputs.revision }}"
+          git -C "$RUNNER_TEMP/source.git" remote add origin https://github.com/starpeopleai/machine-data.git
+          git -C "$RUNNER_TEMP/source.git" fetch --no-tags --depth=1 origin "${{ steps.version.outputs.revision }}"
       - name: Build and publish immutable index
         if: steps.version.outputs.build == 'true'
         run: |

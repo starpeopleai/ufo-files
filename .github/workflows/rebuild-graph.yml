@@ -187,6 +187,7 @@ jobs:
         with:
           persist-credentials: false
           repository: starpeopleai/machine-data
+          lfs: true
           path: _machine-data
           sparse-checkout: ${{ matrix.source }}
 
@@ -281,6 +282,10 @@ jobs:
     if: needs.changes.outputs.catalog == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        partition: [0, 1, 2, 3]
     steps:
       - name: Reserve disk for source data and checkpoint transfer
         run: |
@@ -301,6 +306,7 @@ jobs:
         with:
           persist-credentials: false
           repository: starpeopleai/machine-data
+          lfs: true
           ref: ${{ needs.changes.outputs.input_revision }}
           path: _machine-data
       - uses: actions/setup-python@v7
@@ -309,21 +315,21 @@ jobs:
       - name: Extract independent document evidence
         run: |
           python3 scripts/build_catalog.py --input _machine-data \
-            --paired-language en --workers 4 --extract-only --require-data \
+            --paired-language en --workers 4 --extract-only --require-data --extraction-shard ${{ matrix.partition }} ${{ strategy.job-total }} \
             --cache-dir "$RUNNER_TEMP/extraction" \
             --profile-report "$RUNNER_TEMP/extraction-profile.json"
       - name: Package verified checkpoints
-        run: tar -cf "$RUNNER_TEMP/extraction.tar" -C "$RUNNER_TEMP/extraction" .
+        run: tar -cf "$RUNNER_TEMP/extraction-${{ matrix.partition }}.tar" -C "$RUNNER_TEMP/extraction" .
       - uses: actions/upload-artifact@v4
         with:
-          name: document-extraction
-          path: ${{ runner.temp }}/extraction.tar
+          name: document-extraction-${{ matrix.partition }}
+          path: ${{ runner.temp }}/extraction-${{ matrix.partition }}.tar
           compression-level: 0
           retention-days: 1
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: extraction-diagnostics
+          name: extraction-diagnostics-${{ matrix.partition }}
           path: ${{ runner.temp }}/extraction-profile.json
           retention-days: 7
           if-no-files-found: ignore
@@ -367,6 +373,7 @@ jobs:
         with:
           persist-credentials: false
           repository: starpeopleai/machine-data
+          lfs: true
           ref: ${{ needs.changes.outputs.input_revision }}
           path: _machine-data
 
@@ -382,13 +389,17 @@ jobs:
 
       - uses: actions/download-artifact@v4
         with:
-          name: document-extraction
+          pattern: document-extraction-*
+          merge-multiple: true
           path: ${{ runner.temp }}/evidence-artifact
       - name: Restore verified document checkpoints
         run: |
           mkdir -p "$RUNNER_TEMP/extraction"
-          tar -xf "$RUNNER_TEMP/evidence-artifact/extraction.tar" -C "$RUNNER_TEMP/extraction"
-          rm "$RUNNER_TEMP/evidence-artifact/extraction.tar"
+          for partition in 0 1 2 3; do
+            archive="$RUNNER_TEMP/evidence-artifact/extraction-$partition.tar"
+            tar -xf "$archive" -C "$RUNNER_TEMP/extraction"
+            rm "$archive"
+          done
 
       - name: Build catalog
         shell: bash
@@ -492,6 +503,7 @@ jobs:
         with:
           persist-credentials: false
           repository: starpeopleai/machine-data
+          lfs: true
           ref: ${{ needs.changes.outputs.input_revision }}
           path: _machine-data
 
@@ -507,13 +519,17 @@ jobs:
 
       - uses: actions/download-artifact@v4
         with:
-          name: document-extraction
+          pattern: document-extraction-*
+          merge-multiple: true
           path: ${{ runner.temp }}/evidence-artifact
       - name: Restore verified document checkpoints
         run: |
           mkdir -p "$RUNNER_TEMP/extraction"
-          tar -xf "$RUNNER_TEMP/evidence-artifact/extraction.tar" -C "$RUNNER_TEMP/extraction"
-          rm "$RUNNER_TEMP/evidence-artifact/extraction.tar"
+          for partition in 0 1 2 3; do
+            archive="$RUNNER_TEMP/evidence-artifact/extraction-$partition.tar"
+            tar -xf "$archive" -C "$RUNNER_TEMP/extraction"
+            rm "$archive"
+          done
 
       - name: Build catalog
         shell: bash

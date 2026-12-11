@@ -13,7 +13,7 @@ import unittest
 import zlib
 from unittest.mock import patch
 
-from scripts.build_catalog import Candidate, IndexedAliasPattern, build, catalog_gc_policy, context_key, significance_metrics, write_clock_catalog
+from scripts.build_catalog import Candidate, IndexedAliasPattern, build, catalog_gc_policy, comparison_key, context_key, significance_metrics, write_clock_catalog
 from scripts.benchmark_catalog import compare_outputs
 from scripts.extraction_runtime import (
     document_key, extraction_fingerprint, extract_one, read_checkpoint,
@@ -83,6 +83,12 @@ class CatalogGCPolicyTests(unittest.TestCase):
 
 
 class AliasIndexTests(unittest.TestCase):
+    def test_book_length_comparison_key_preserves_normalization(self):
+        passage = "Étoile, Œuvre, Straße, co\u0308operate, U. S. Bureau"
+        count = 32_000
+        self.assertEqual(comparison_key("Dr. " + (passage + "\n") * count),
+                         " ".join([comparison_key(passage)] * count))
+
     def test_index_preserves_regex_boundaries_unicode_precedence_and_overlaps(self):
         aliases = ["a", "a a", "a a a", "a b", "a b a", "b a", "A B",
                    "U.S.", "NASA", "I", "İan", "Straße", "Σ", "foo", "(foo)",
@@ -248,11 +254,12 @@ class ExtractionCacheTests(unittest.TestCase):
                     "source_bytes": 128, "created_at": "2026-08-24T00:00:00Z", "backend": "test",
                 }))
             preparation = root / "preparation"
-            prepared = build(root / "input", preparation / "catalog.json", 100, 100,
-                             require_data=True, workers=2, cache_dir=root / "prepared-cache",
-                             extract_only=True, progress_interval=0)
-            self.assertTrue(prepared["extractionOnly"])
-            self.assertEqual(prepared["counts"]["documents"], 3)
+            for index in range(4):
+                prepared = build(root / "input", preparation / "catalog.json", 100, 100,
+                                 require_data=True, workers=2, cache_dir=root / "prepared-cache",
+                                 extract_only=True, extraction_shard=(index, 4), progress_interval=0)
+                self.assertTrue(prepared["extractionOnly"])
+                self.assertEqual(prepared["counts"]["documents"], int(index < 3))
             self.assertFalse(preparation.exists(), "Extraction must not publish partial catalogs")
             for mode, workers, cache in [("serial", 1, None), ("cold", 2, root / "cache"), ("warm", 2, root / "cache"), ("prepared", 1, root / "prepared-cache")]:
                 output = root / mode
