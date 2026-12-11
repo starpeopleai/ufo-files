@@ -2019,7 +2019,13 @@ def comparison_key(value: str) -> str:
     value = HONORIFIC.sub("", clean_space(value))
     value = value.replace("’", "'").replace("U. S.", "U.S.")
     value = unicodedata.normalize("NFKD", value.casefold()).replace("œ", "oe").replace("æ", "ae")
-    value = "".join(character for character in value if not unicodedata.combining(character))
+    if len(value) > 1024 * 1024:
+        # Joining a generator of individual characters creates a pointer per
+        # character. A translation table only needs the document's alphabet.
+        marks = {ord(character): None for character in set(value) if unicodedata.combining(character)}
+        value = value.translate(marks)
+    else:
+        value = "".join(character for character in value if not unicodedata.combining(character))
     return re.sub(r"[^a-z0-9]+", " ", value).strip()
 
 
@@ -3924,7 +3930,13 @@ def _extract_document(path: Path, context: dict, measured) -> dict | None:
         evidence["astronomy"] = measured("astronomy", astronomy_observations_for_segment, segment, doc_id, source, signal_segment,
             context["astronomy_taxonomy"], context["compiled_astronomy_taxonomy"], context_segments=segments, context_segment_index=number)
         evidence["mentions"] = measured("entities", extract_mentions, segment, registry)
-        result["evidence"].append(evidence)
+        # A book-length transcript can have millions of segments. Keep each
+        # segment's position while only retaining categories with actual hits.
+        evidence["topics"] = {topic: rows for topic, rows in evidence["topics"].items() if rows}
+        for category in ("craft", "species", "astronomy"):
+            if not any(evidence[category]):
+                del evidence[category]
+        result["evidence"].append({key: value for key, value in evidence.items() if value} or None)
     return result
 
 
@@ -4166,7 +4178,9 @@ def build(
                     angle["series"] = "597821"
                 sighting_angles.append(dict(angle, documentId=doc_id, source=source, segment=signal_segment, path=relative))
             evidence = extracted["evidence"][number]
-            detected_qualifiers = evidence["qualifiers"]
+            if evidence is None:
+                continue
+            detected_qualifiers = evidence.get("qualifiers", ())
             if detected_qualifiers:
                 document_qualifiers.extend(detected_qualifiers)
                 for qualifier in detected_qualifiers:
@@ -4178,21 +4192,21 @@ def build(
                     if qualifier not in target_qualifiers:
                         target_qualifiers.append(qualifier)
             qualifiers = epistemic_qualifiers_by_segment.get(sid, [])
-            signal_observations.extend(evidence["signals"])
-            blood_type_observations.extend(evidence["blood"])
-            clock_observations.extend(evidence["clock"])
-            for topic, rows in evidence["topics"].items():
+            signal_observations.extend(evidence.get("signals", ()))
+            blood_type_observations.extend(evidence.get("blood", ()))
+            clock_observations.extend(evidence.get("clock", ()))
+            for topic, rows in evidence.get("topics", {}).items():
                 topic_observations[topic].extend(rows)
-            observations, review_items = evidence["craft"]
+            observations, review_items = evidence.get("craft", ((), ()))
             craft_observations.extend(observations)
             craft_candidates.extend(review_items)
-            species_matches, species_review_items = evidence["species"]
+            species_matches, species_review_items = evidence.get("species", ((), ()))
             species_observations.extend(species_matches)
             species_candidates.extend(species_review_items)
-            astronomy_matches, astronomy_review_items = evidence["astronomy"]
+            astronomy_matches, astronomy_review_items = evidence.get("astronomy", ((), ()))
             astronomy_observations.extend(astronomy_matches)
             astronomy_candidates.extend(astronomy_review_items)
-            mentions = evidence["mentions"]
+            mentions = evidence.get("mentions", ())
             keys = []
             for raw, canonical, category, confidence, curated in mentions:
                 key = f"{category}:{entity_key(canonical, category)}"

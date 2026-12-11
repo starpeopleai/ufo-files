@@ -13,7 +13,7 @@ import unittest
 import zlib
 from unittest.mock import patch
 
-from scripts.build_catalog import Candidate, IndexedAliasPattern, build, catalog_gc_policy, context_key, significance_metrics, write_clock_catalog
+from scripts.build_catalog import Candidate, IndexedAliasPattern, build, catalog_gc_policy, comparison_key, context_key, significance_metrics, write_clock_catalog
 from scripts.benchmark_catalog import compare_outputs
 from scripts.extraction_runtime import (
     document_key, extraction_fingerprint, extract_one, read_checkpoint,
@@ -83,6 +83,12 @@ class CatalogGCPolicyTests(unittest.TestCase):
 
 
 class AliasIndexTests(unittest.TestCase):
+    def test_book_length_comparison_key_preserves_normalization(self):
+        passage = "Étoile, Œuvre, Straße, co\u0308operate, U. S. Bureau"
+        count = 32_000
+        self.assertEqual(comparison_key("Dr. " + (passage + "\n") * count),
+                         " ".join([comparison_key(passage)] * count))
+
     def test_index_preserves_regex_boundaries_unicode_precedence_and_overlaps(self):
         aliases = ["a", "a a", "a a a", "a b", "a b a", "b a", "A B",
                    "U.S.", "NASA", "I", "İan", "Straße", "Σ", "foo", "(foo)",
