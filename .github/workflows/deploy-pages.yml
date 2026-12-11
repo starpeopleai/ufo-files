@@ -8,20 +8,16 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: relationship-graph-pages-deploy
+  cancel-in-progress: false
+
 jobs:
-  deploy:
-    concurrency:
-      group: relationship-graph-pages-deploy
-      cancel-in-progress: false
-    # Deploy independently while the hosted workflow rebuilds the catalog.
+  package:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      pages: read
     steps:
       - name: Check out latest graph
         uses: actions/checkout@v7
@@ -39,6 +35,16 @@ jobs:
         with:
           path: _site
 
+  deploy:
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
