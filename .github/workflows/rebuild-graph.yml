@@ -118,6 +118,7 @@ jobs:
           if ! git diff --quiet "$base_sha" "$head_sha" -- \
             .machine-data-revision \
             scripts/build_catalog.py \
+            scripts/crash_site_review.py \
             scripts/sighting_angles.py \
             scripts/field_observations.py \
             scripts/extraction_runtime.py \
@@ -607,7 +608,7 @@ jobs:
           PUBLISH_SSH_KEY: ${{ secrets.MAIN_AUTOMATION_DEPLOY_KEY }}
         shell: bash
         run: |
-          if [ -z "$(git status --porcelain -- assets/field-rf-profiles.json data/catalog.json data/astronomy.json data/clock_times.json data/clock-mentions data/topic-mentions data/source-documents data/source-families data/duplicate_candidates.json data/date_review.json data/date-review data/catalog-sections)" ]; then
+          if [ -z "$(git status --porcelain -- assets/field-rf-profiles.json data/catalog.json data/astronomy.json data/crash-site-review data/clock_times.json data/clock-mentions data/topic-mentions data/source-documents data/source-families data/duplicate_candidates.json data/date_review.json data/date-review data/catalog-sections)" ]; then
             exit 0
           fi
           # Materialize write authentication only after ingestion and validation.
@@ -622,7 +623,7 @@ jobs:
           git remote set-url origin "git@github.com:$GITHUB_REPOSITORY.git"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/field-rf-profiles.json data/catalog.json data/astronomy.json data/clock_times.json data/clock-mentions data/topic-mentions data/source-documents data/source-families data/duplicate_candidates.json data/date_review.json data/date-review data/catalog-sections
+          git add assets/field-rf-profiles.json data/catalog.json data/astronomy.json data/crash-site-review data/clock_times.json data/clock-mentions data/topic-mentions data/source-documents data/source-families data/duplicate_candidates.json data/date_review.json data/date-review data/catalog-sections
           git commit -m "Rebuild graph from machine-data@${UPSTREAM_REVISION:0:7}"
           for attempt in 1 2 3; do
             if git push origin HEAD:main; then

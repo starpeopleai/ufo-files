@@ -30,12 +30,14 @@ from typing import Iterable
 
 
 try:
+    from .crash_site_review import find_mentions, locate_passages, transcript_rows, write_review
     from .field_observations import load_field_observations
     from .sighting_angles import blue_book_case_pdf, reported_angles
     from .extraction_runtime import extraction_fingerprint, iter_extracted_documents
     from .time_mentions import time_observations_for_segment
     from .topic_mentions import TOPICS, topic_observations_for_segment, write_topic_catalogs
 except ImportError:
+    from crash_site_review import find_mentions, locate_passages, transcript_rows, write_review
     from field_observations import load_field_observations
     from sighting_angles import blue_book_case_pdf, reported_angles
     from extraction_runtime import extraction_fingerprint, iter_extracted_documents
@@ -2528,15 +2530,12 @@ def read_tsv(path: Path) -> tuple[dict, list[str], int] | None:
     if metadata.get("schema") != "ufo-files-archive-media-transcripts/v1":
         return None
     segments, duration = [], 0
-    for line in lines:
-        fields = line.split("\t", 2)
-        if len(fields) != 3 or fields[0].lower() == "start":
-            continue
+    for _, _, end, raw_text in transcript_rows(lines):
         try:
-            duration = max(duration, int(float(fields[1])))
+            duration = max(duration, int(float(end)))
         except ValueError:
             pass
-        value = clean_space(fields[2])
+        value = clean_space(raw_text)
         if value:
             segments.append(value)
     return metadata, segments, duration
@@ -4016,6 +4015,7 @@ def build(
     document_ids_by_path: dict[str, str] = {}
     events: list[dict] = []
     date_review: list[dict] = []
+    crash_site_review = []
     craft_observations: list[dict] = []
     craft_candidates: list[dict] = []
     species_observations: list[dict] = []
@@ -4122,6 +4122,13 @@ def build(
         events.extend(document_events)
         if review_candidates:
             date_review.append({"documentId": doc_id, "path": relative, "candidates": review_candidates})
+        mentions = find_mentions(segments)
+        if mentions:
+            locate_passages(mentions, path, segment_ids, clean_space)
+            evidence_path = relative if path.name == "document.json" else path.relative_to(input_root).as_posix()
+            for mention in mentions:
+                crash_site_review.append(dict(mention, source=source, title=title,
+                                              path=evidence_path, createdAt=document.get("createdAt") or ""))
         documents.append(document)
         lineage_records.append({
             "id": doc_id,
@@ -4604,6 +4611,8 @@ def build(
         **catalog, "documents": [], "documentShards": document_shards,
         "sourceFamilies": [], "sourceFamilyShards": family_shards,
     }
+    published_catalog["crashSiteReview"] = write_review(output.parent / "crash-site-review", crash_site_review,
+                                                      input_repository, input_revision)
     published_catalog = write_catalog_section_shards(published_catalog, output.parent)
     output.write_text(json.dumps(published_catalog, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     write_astronomy_bootstrap(output.with_name("astronomy.json"), catalog)
