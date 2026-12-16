@@ -5,11 +5,11 @@
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "4e54dc1bf9346d397dfbe087d6b644a5f2db71d8"
+    "revision": "b2adef57a0e0c0d694584592568acc1bad6f8217"
   },
-  "count": 12097,
-  "totalCount": 12097,
-  "shownCount": 12097,
+  "count": 12112,
+  "totalCount": 12112,
+  "shownCount": 12112,
   "candidates": [
     {
       "category": "organization",
@@ -622,6 +622,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "COMDR AIR TECH INTELLIGENCE CEN WPAFB",
+        "mentions": 7,
+        "documentCount": 7
+      },
+      "right": {
+        "name": "COMDR AIR TECH INTELLIGENCE CENT WPAFB",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.987,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "University Affiliated Research Centers",
         "mentions": 4,
         "documentCount": 4
@@ -1151,8 +1167,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Cente",
@@ -1167,8 +1183,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Centers",
@@ -1599,8 +1615,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Paterson Air Force Base",
@@ -1615,8 +1631,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Airforce Base",
@@ -1631,8 +1647,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wight-Patterson Air Force Base",
@@ -1647,8 +1663,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WrightPatterson Air Force Base",
@@ -1663,8 +1679,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerospce Technologies Division",
@@ -1679,8 +1695,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerspace Technologies Division",
@@ -2479,8 +2495,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Reconnaissance Office",
-        "mentions": 5067,
-        "documentCount": 1834
+        "mentions": 5071,
+        "documentCount": 1836
       },
       "right": {
         "name": "National Reconnaisance Office",
@@ -2927,8 +2943,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligence Agency",
-        "mentions": 22804,
-        "documentCount": 9119
+        "mentions": 22813,
+        "documentCount": 9123
       },
       "right": {
         "name": "DEF-ENSE INTELLIGENCE AGENCY",
@@ -2943,8 +2959,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "FOREIGHN TECHNOLOGY DIVISION",
@@ -2959,8 +2975,8 @@
       "category": "organization",
       "left": {
         "name": "Food and Drug Administration",
-        "mentions": 472,
-        "documentCount": 406
+        "mentions": 474,
+        "documentCount": 407
       },
       "right": {
         "name": "Food and Drugs Administration",
@@ -3007,8 +3023,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Bureau of Standards",
-        "mentions": 227,
-        "documentCount": 92
+        "mentions": 228,
+        "documentCount": 93
       },
       "right": {
         "name": "National Bureau of Standard",
@@ -3071,8 +3087,8 @@
       "category": "organization",
       "left": {
         "name": "AIR INTELLIGENCE REQUIREMENTS",
-        "mentions": 61,
-        "documentCount": 16
+        "mentions": 62,
+        "documentCount": 17
       },
       "right": {
         "name": "Air Intelligence Requirement",
@@ -3260,6 +3276,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "COMDR ADC ENT AIR FORCE BASE",
+        "mentions": 22,
+        "documentCount": 22
+      },
+      "right": {
+        "name": "CMDR ADC ENT AIR FORCE BASE",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.982,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "government_agency",
       "left": {
         "name": "Scientific Bureau of Invest",
@@ -3270,22 +3302,6 @@
         "name": "Scientific Bureau of Investi",
         "mentions": 4,
         "documentCount": 4
-      },
-      "similarity": 0.982,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "COMDR ADC ENT AIR FORCE BASE",
-        "mentions": 21,
-        "documentCount": 21
-      },
-      "right": {
-        "name": "CMDR ADC ENT AIR FORCE BASE",
-        "mentions": 3,
-        "documentCount": 3
       },
       "similarity": 0.982,
       "reason": "similar name",
@@ -4143,8 +4159,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 5259,
-        "documentCount": 1688
+        "mentions": 5260,
+        "documentCount": 1689
       },
       "right": {
         "name": "University of Californiao",
@@ -4484,8 +4500,8 @@
       },
       "right": {
         "name": "Wright-Patterson Ar Base",
-        "mentions": 5,
-        "documentCount": 5
+        "mentions": 6,
+        "documentCount": 6
       },
       "similarity": 0.98,
       "reason": "similar name",
@@ -4495,8 +4511,8 @@
       "category": "location",
       "left": {
         "name": "NO THUNDERSTORMS IN AREA",
-        "mentions": 39,
-        "documentCount": 39
+        "mentions": 40,
+        "documentCount": 40
       },
       "right": {
         "name": "NO THUNDER STORMS IN AREA",
@@ -5551,8 +5567,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 5259,
-        "documentCount": 1688
+        "mentions": 5260,
+        "documentCount": 1689
       },
       "right": {
         "name": "University of Californa",
@@ -5567,8 +5583,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 5259,
-        "documentCount": 1688
+        "mentions": 5260,
+        "documentCount": 1689
       },
       "right": {
         "name": "University of Californi",
@@ -5583,8 +5599,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 5259,
-        "documentCount": 1688
+        "mentions": 5260,
+        "documentCount": 1689
       },
       "right": {
         "name": "University of Califoria",
@@ -6767,8 +6783,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1788,
-        "documentCount": 1046
+        "mentions": 1790,
+        "documentCount": 1047
       },
       "right": {
         "name": "Kirtland Airforce Base",
@@ -6948,8 +6964,8 @@
       },
       "right": {
         "name": "Non-Profit Organization",
-        "mentions": 261,
-        "documentCount": 96
+        "mentions": 262,
+        "documentCount": 97
       },
       "similarity": 0.978,
       "reason": "similar name",
@@ -7238,6 +7254,22 @@
         "name": "Federal Bureau of Inve",
         "mentions": 7,
         "documentCount": 6
+      },
+      "similarity": 0.978,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "location",
+      "left": {
+        "name": "County Sheriffs Office",
+        "mentions": 20,
+        "documentCount": 20
+      },
+      "right": {
+        "name": "County Sheriffis Office",
+        "mentions": 2,
+        "documentCount": 2
       },
       "similarity": 0.978,
       "reason": "similar name",
@@ -7759,8 +7791,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15741,
-        "documentCount": 6143
+        "mentions": 15745,
+        "documentCount": 6145
       },
       "right": {
         "name": "Department of Denfense",
@@ -9087,8 +9119,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of the Air",
-        "mentions": 1382,
-        "documentCount": 853
+        "mentions": 1386,
+        "documentCount": 854
       },
       "right": {
         "name": "DEPARTMENT OF THE AI",
@@ -9103,8 +9135,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of the Air",
-        "mentions": 1382,
-        "documentCount": 853
+        "mentions": 1386,
+        "documentCount": 854
       },
       "right": {
         "name": "Department of the Ar",
@@ -10495,13 +10527,13 @@
       "category": "organization",
       "left": {
         "name": "Headquarters Foreign Technology Division",
-        "mentions": 1622,
-        "documentCount": 1521
+        "mentions": 1629,
+        "documentCount": 1523
       },
       "right": {
         "name": "HEADQUARTERS FOREION TECHNOLOGY DIVISION",
-        "mentions": 8,
-        "documentCount": 7
+        "mentions": 9,
+        "documentCount": 8
       },
       "similarity": 0.975,
       "reason": "similar name",
@@ -10511,8 +10543,8 @@
       "category": "organization",
       "left": {
         "name": "Headquarters Foreign Technology Division",
-        "mentions": 1622,
-        "documentCount": 1521
+        "mentions": 1629,
+        "documentCount": 1523
       },
       "right": {
         "name": "HEADQUARTERS FOREIGN TECHHOLOGY DIVISION",
@@ -10527,8 +10559,8 @@
       "category": "organization",
       "left": {
         "name": "Headquarters Foreign Technology Division",
-        "mentions": 1622,
-        "documentCount": 1521
+        "mentions": 1629,
+        "documentCount": 1523
       },
       "right": {
         "name": "HEADQUARTERS FORSIGN TECHNOLOGY DIVISION",
@@ -10543,8 +10575,8 @@
       "category": "organization",
       "left": {
         "name": "Headquarters Foreign Technology Division",
-        "mentions": 1622,
-        "documentCount": 1521
+        "mentions": 1629,
+        "documentCount": 1523
       },
       "right": {
         "name": "HEADQUARTERS POREIGN TECHNOLOGY DIVISION",
@@ -10559,8 +10591,8 @@
       "category": "organization",
       "left": {
         "name": "Headquarters Foreign Technology Division",
-        "mentions": 1622,
-        "documentCount": 1521
+        "mentions": 1629,
+        "documentCount": 1523
       },
       "right": {
         "name": "HEADQUARTERS FORZIGN TECHNOLOGY DIVISION",
@@ -10612,8 +10644,8 @@
       },
       "right": {
         "name": "HEADQUARTERS FOREION TECHNOLOGY DIVISION",
-        "mentions": 8,
-        "documentCount": 7
+        "mentions": 9,
+        "documentCount": 8
       },
       "similarity": 0.975,
       "reason": "similar name",
@@ -11983,8 +12015,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Center",
-        "mentions": 1653,
-        "documentCount": 1203
+        "mentions": 1654,
+        "documentCount": 1204
       },
       "right": {
         "name": "Intelligence CentE",
@@ -11999,8 +12031,8 @@
       "category": "location",
       "left": {
         "name": "RETURN TO AIR FORCE BASE INVESTIGATOR",
-        "mentions": 824,
-        "documentCount": 780
+        "mentions": 832,
+        "documentCount": 782
       },
       "right": {
         "name": "RETURN TO AIR FORCE BASE INVESTICATOR",
@@ -12092,6 +12124,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "government_agency",
+      "left": {
+        "name": "District Office No",
+        "mentions": 219,
+        "documentCount": 160
+      },
+      "right": {
+        "name": "District Office Noe",
+        "mentions": 3,
+        "documentCount": 2
+      },
+      "similarity": 0.973,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "organization",
       "left": {
         "name": "Directorate of Special Investigations",
@@ -12101,22 +12149,6 @@
       "right": {
         "name": "Directorate of Spacial Investigations",
         "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.973,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "government_agency",
-      "left": {
-        "name": "District Office No",
-        "mentions": 218,
-        "documentCount": 159
-      },
-      "right": {
-        "name": "District Office Noe",
-        "mentions": 3,
         "documentCount": 2
       },
       "similarity": 0.973,
@@ -13583,8 +13615,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence CenterrE",
@@ -13599,8 +13631,8 @@
       "category": "organization",
       "left": {
         "name": "Harvard University",
-        "mentions": 1462,
-        "documentCount": 1007
+        "mentions": 1463,
+        "documentCount": 1008
       },
       "right": {
         "name": "Havard University",
@@ -14367,8 +14399,8 @@
       "category": "organization",
       "left": {
         "name": "AIR INTELLIGENCE EVALUATION RECORD",
-        "mentions": 26,
-        "documentCount": 23
+        "mentions": 27,
+        "documentCount": 24
       },
       "right": {
         "name": "AIR INTELLIGENCE EYALUATION RECORD",
@@ -15983,8 +16015,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12385,
-        "documentCount": 4400
+        "mentions": 12386,
+        "documentCount": 4401
       },
       "right": {
         "name": "Stanton Friedmans",
@@ -15999,8 +16031,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12385,
-        "documentCount": 4400
+        "mentions": 12386,
+        "documentCount": 4401
       },
       "right": {
         "name": "Stanton Friedmann",
@@ -16015,8 +16047,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12385,
-        "documentCount": 4400
+        "mentions": 12386,
+        "documentCount": 4401
       },
       "right": {
         "name": "Stanton Friendman",
@@ -16047,8 +16079,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Conter",
@@ -16063,8 +16095,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Genter",
@@ -16079,8 +16111,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Canter",
@@ -16095,8 +16127,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Centar",
@@ -16111,8 +16143,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Senter",
@@ -16127,8 +16159,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Cen'er",
@@ -16143,8 +16175,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Oenter",
@@ -16159,8 +16191,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Centor",
@@ -16175,8 +16207,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Jenter",
@@ -16191,8 +16223,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Centes",
@@ -16879,8 +16911,8 @@
       "category": "organization",
       "left": {
         "name": "University of New",
-        "mentions": 142,
-        "documentCount": 128
+        "mentions": 143,
+        "documentCount": 129
       },
       "right": {
         "name": "University of Ne",
@@ -17404,6 +17436,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "Galveston Island",
+        "mentions": 29,
+        "documentCount": 25
+      },
+      "right": {
+        "name": "Galveeston Island",
+        "mentions": 12,
+        "documentCount": 12
+      },
+      "similarity": 0.97,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "organization",
       "left": {
         "name": "Committee Reports",
@@ -17414,22 +17462,6 @@
         "name": "Committee Report",
         "mentions": 23,
         "documentCount": 9
-      },
-      "similarity": 0.97,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "Galveston Island",
-        "mentions": 28,
-        "documentCount": 24
-      },
-      "right": {
-        "name": "Galveeston Island",
-        "mentions": 12,
-        "documentCount": 12
       },
       "similarity": 0.97,
       "reason": "similar name",
@@ -19311,8 +19343,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Cntr",
@@ -19807,8 +19839,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50244,
-        "documentCount": 12945
+        "mentions": 50268,
+        "documentCount": 12951
       },
       "right": {
         "name": "FEDERAL BUREAU GF INVESTIGATION",
@@ -19823,8 +19855,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50244,
-        "documentCount": 12945
+        "mentions": 50268,
+        "documentCount": 12951
       },
       "right": {
         "name": "Federal Bureau of Inveatigation",
@@ -19839,8 +19871,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50244,
-        "documentCount": 12945
+        "mentions": 50268,
+        "documentCount": 12951
       },
       "right": {
         "name": "Federal Bureau of Investization",
@@ -19855,8 +19887,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50244,
-        "documentCount": 12945
+        "mentions": 50268,
+        "documentCount": 12951
       },
       "right": {
         "name": "FEDERAL BUREAU Of TINESTIGATION",
@@ -19871,8 +19903,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50244,
-        "documentCount": 12945
+        "mentions": 50268,
+        "documentCount": 12951
       },
       "right": {
         "name": "Federal Bureau of Investlgation",
@@ -19887,8 +19919,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50244,
-        "documentCount": 12945
+        "mentions": 50268,
+        "documentCount": 12951
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATIDN",
@@ -19903,8 +19935,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50244,
-        "documentCount": 12945
+        "mentions": 50268,
+        "documentCount": 12951
       },
       "right": {
         "name": "Federal Bureau of Investigetion",
@@ -19919,8 +19951,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12385,
-        "documentCount": 4400
+        "mentions": 12386,
+        "documentCount": 4401
       },
       "right": {
         "name": "Stanton Friedma",
@@ -19935,8 +19967,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRICHT-PATTERSON AIR FORCE BASE",
@@ -19951,8 +19983,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Fatterson Air Force Base",
@@ -19967,8 +19999,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Petterson Air Force Base",
@@ -19983,8 +20015,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Pattergon Air Force Base",
@@ -19999,8 +20031,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Air Torce Base",
@@ -20015,8 +20047,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Weight-Patterson Air Force Base",
@@ -20031,8 +20063,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patteraon Air Force Base",
@@ -20047,8 +20079,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Air Foroe Base",
@@ -20063,8 +20095,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRIGHT-PATTERSON AIR FORCS BASE",
@@ -20079,8 +20111,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Pattereon Air Force Base",
@@ -20095,8 +20127,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Pattercon Air Force Base",
@@ -20111,8 +20143,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Aix Force Base",
@@ -20127,8 +20159,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wrighü-Patterson Air Force Base",
@@ -20143,8 +20175,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wrigat-Patterson Air Force Base",
@@ -20159,8 +20191,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRIGHT-PATTERBON AIR FORCE BASE",
@@ -20175,8 +20207,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Air Jorce Base",
@@ -20191,8 +20223,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRIGHT-PATTERSON AIR FOPCE BASE",
@@ -20207,8 +20239,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRIGHT PATTIRSON AIR FORCE BASE",
@@ -20223,8 +20255,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Pattermon Air Force Base",
@@ -20239,8 +20271,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Afr Force Base",
@@ -20255,8 +20287,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Air Forco Base",
@@ -20271,8 +20303,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Pattarson Air Force Base",
@@ -20287,8 +20319,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Atr Force Base",
@@ -20303,8 +20335,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Batterson Air Force Base",
@@ -20319,8 +20351,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRIGHT-PITTERSON AIR FORCE BASE",
@@ -20335,8 +20367,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRIGHT-PATTERSON AIR FOACE BASE",
@@ -20351,8 +20383,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Air Farce Base",
@@ -20367,8 +20399,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRIGHT PATThRSON AIR FORCE BASE",
@@ -20383,8 +20415,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRIGHT-PATTERRON AIR FORCE BASE",
@@ -20399,8 +20431,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRIGHT-PATTERJON AIR FORCE BASE",
@@ -20415,8 +20447,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRIGHT-PATTERSON AIK FORCE BASE",
@@ -20431,8 +20463,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Air Forge Base",
@@ -20447,8 +20479,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-ratterson Air Force Base",
@@ -20463,8 +20495,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WHIGHT-PATTERSON AIR FORCE BASE",
@@ -20479,8 +20511,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "WRISHT-PATTERSON AIR FORCE BASE",
@@ -20495,8 +20527,8 @@
       "category": "person",
       "left": {
         "name": "Richard Saunders",
-        "mentions": 2560,
-        "documentCount": 1124
+        "mentions": 2561,
+        "documentCount": 1125
       },
       "right": {
         "name": "Richard Sanders",
@@ -20559,8 +20591,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerospace Technologies Diviaion",
@@ -20575,8 +20607,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerospece Technologies Division",
@@ -20591,8 +20623,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Acrospace Technologies Division",
@@ -20607,8 +20639,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aercspace Technologies Division",
@@ -20623,8 +20655,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerespace Technologies Division",
@@ -20639,8 +20671,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerospace Pechnologies Division",
@@ -20655,8 +20687,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerospace Technologies Divieion",
@@ -20671,8 +20703,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerospace Technologies Divigion",
@@ -20687,8 +20719,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerospace Technologias Division",
@@ -20703,8 +20735,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerospace Technologiea Division",
@@ -20719,8 +20751,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerospaae Technologies Division",
@@ -20735,8 +20767,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Asrospace Technologies Division",
@@ -22895,8 +22927,8 @@
       "category": "location",
       "left": {
         "name": "Vright-Patterson Air Force Base",
-        "mentions": 15,
-        "documentCount": 15
+        "mentions": 16,
+        "documentCount": 16
       },
       "right": {
         "name": "Vricht-Patterson Air Force Base",
@@ -22911,8 +22943,8 @@
       "category": "location",
       "left": {
         "name": "Vright-Patterson Air Force Base",
-        "mentions": 15,
-        "documentCount": 15
+        "mentions": 16,
+        "documentCount": 16
       },
       "right": {
         "name": "Vrignt-Patterson Air Force Base",
@@ -26543,8 +26575,8 @@
       "category": "person",
       "left": {
         "name": "Bruce Maccabee",
-        "mentions": 10818,
-        "documentCount": 1443
+        "mentions": 10819,
+        "documentCount": 1444
       },
       "right": {
         "name": "Bruce Maccabbee",
@@ -26559,8 +26591,8 @@
       "category": "person",
       "left": {
         "name": "Bruce Maccabee",
-        "mentions": 10818,
-        "documentCount": 1443
+        "mentions": 10819,
+        "documentCount": 1444
       },
       "right": {
         "name": "Bruce Maccabees",
@@ -26703,8 +26735,8 @@
       "category": "person",
       "left": {
         "name": "Robert Bigelow",
-        "mentions": 3524,
-        "documentCount": 1592
+        "mentions": 3525,
+        "documentCount": 1593
       },
       "right": {
         "name": "Robert Bigelowâ",
@@ -26831,8 +26863,8 @@
       "category": "person",
       "left": {
         "name": "Neil Armstrong",
-        "mentions": 1264,
-        "documentCount": 715
+        "mentions": 1265,
+        "documentCount": 716
       },
       "right": {
         "name": "Neil Armstrongs",
@@ -27103,8 +27135,8 @@
       "category": "organization",
       "left": {
         "name": "Rice University",
-        "mentions": 385,
-        "documentCount": 258
+        "mentions": 386,
+        "documentCount": 259
       },
       "right": {
         "name": "Ric University",
@@ -28079,8 +28111,8 @@
       "category": "organization",
       "left": {
         "name": "AIR INTELLIGENCE REQUIREMENTS",
-        "mentions": 61,
-        "documentCount": 16
+        "mentions": 62,
+        "documentCount": 17
       },
       "right": {
         "name": "AIR INTELLIGENCE REQUIREMENTE",
@@ -30972,6 +31004,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "person",
+      "left": {
+        "name": "Scott Shepherds",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "Scott Shepherd",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.966,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Munsö Sweden Stockholm County",
@@ -32367,8 +32415,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108001,
-        "documentCount": 23970
+        "mentions": 108042,
+        "documentCount": 23978
       },
       "right": {
         "name": "CENTRAL INTELLICENCE AGENCY",
@@ -32383,8 +32431,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108001,
-        "documentCount": 23970
+        "mentions": 108042,
+        "documentCount": 23978
       },
       "right": {
         "name": "The Central IAtelligence Agency",
@@ -32399,8 +32447,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108001,
-        "documentCount": 23970
+        "mentions": 108042,
+        "documentCount": 23978
       },
       "right": {
         "name": "Centrai Intelligence Agency",
@@ -32415,8 +32463,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108001,
-        "documentCount": 23970
+        "mentions": 108042,
+        "documentCount": 23978
       },
       "right": {
         "name": "CENTRAL INTELLIGZNCE AGENCY",
@@ -32431,8 +32479,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108001,
-        "documentCount": 23970
+        "mentions": 108042,
+        "documentCount": 23978
       },
       "right": {
         "name": "Contral Intelligence Agency",
@@ -32463,8 +32511,8 @@
       "category": "person",
       "left": {
         "name": "Bruce Maccabee",
-        "mentions": 10818,
-        "documentCount": 1443
+        "mentions": 10819,
+        "documentCount": 1444
       },
       "right": {
         "name": "Bruce Macabee",
@@ -32479,8 +32527,8 @@
       "category": "person",
       "left": {
         "name": "Bruce Maccabee",
-        "mentions": 10818,
-        "documentCount": 1443
+        "mentions": 10819,
+        "documentCount": 1444
       },
       "right": {
         "name": "Bruce Maccabe",
@@ -32543,8 +32591,8 @@
       "category": "person",
       "left": {
         "name": "Edgar Mitchell",
-        "mentions": 5611,
-        "documentCount": 2364
+        "mentions": 5613,
+        "documentCount": 2366
       },
       "right": {
         "name": "Edgar Mitchel",
@@ -32559,8 +32607,8 @@
       "category": "person",
       "left": {
         "name": "Edgar Mitchell",
-        "mentions": 5611,
-        "documentCount": 2364
+        "mentions": 5613,
+        "documentCount": 2366
       },
       "right": {
         "name": "Edgar Michell",
@@ -32623,8 +32671,8 @@
       "category": "person",
       "left": {
         "name": "Richard Dolan",
-        "mentions": 5283,
-        "documentCount": 2198
+        "mentions": 5285,
+        "documentCount": 2200
       },
       "right": {
         "name": "Richard Dolans",
@@ -32655,8 +32703,8 @@
       "category": "location",
       "left": {
         "name": "Salt Lake City",
-        "mentions": 3993,
-        "documentCount": 2252
+        "mentions": 4011,
+        "documentCount": 2254
       },
       "right": {
         "name": "Salt Lake Cit",
@@ -32687,8 +32735,8 @@
       "category": "person",
       "left": {
         "name": "Robert Bigelow",
-        "mentions": 3524,
-        "documentCount": 1592
+        "mentions": 3525,
+        "documentCount": 1593
       },
       "right": {
         "name": "Robert Biglow",
@@ -32783,8 +32831,8 @@
       "category": "book",
       "left": {
         "name": "Flying Saucers",
-        "mentions": 2647,
-        "documentCount": 1597
+        "mentions": 2649,
+        "documentCount": 1599
       },
       "right": {
         "name": "Flying Saucer",
@@ -32831,8 +32879,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "FOREIGH TECHNOLOGY DIVISION",
@@ -32847,8 +32895,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "FOREIGN TECHMOLOGY DIVISION",
@@ -32863,8 +32911,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "FOREION TECHNOLOGY DIVISION",
@@ -32879,8 +32927,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "FOREIGN TECHROLOGY DIVISION",
@@ -32895,8 +32943,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "Foreiga Technology Division",
@@ -32911,8 +32959,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "FOREIGM TECHNOLOGY DIVISION",
@@ -32927,8 +32975,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "Foriegn Technology Division",
@@ -32943,8 +32991,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "Fereign Technology Division",
@@ -32959,8 +33007,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "FOREIGK TECHNOLOGY DIVISION",
@@ -33007,8 +33055,8 @@
       "category": "person",
       "left": {
         "name": "John Burroughs",
-        "mentions": 1532,
-        "documentCount": 592
+        "mentions": 1533,
+        "documentCount": 593
       },
       "right": {
         "name": "John Burrough's",
@@ -33023,8 +33071,8 @@
       "category": "person",
       "left": {
         "name": "John Burroughs",
-        "mentions": 1532,
-        "documentCount": 592
+        "mentions": 1533,
+        "documentCount": 593
       },
       "right": {
         "name": "John Buroughs",
@@ -33039,8 +33087,8 @@
       "category": "person",
       "left": {
         "name": "Neil Armstrong",
-        "mentions": 1264,
-        "documentCount": 715
+        "mentions": 1265,
+        "documentCount": 716
       },
       "right": {
         "name": "Neil Amstrong",
@@ -40476,6 +40524,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "Publie Informetion Division",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Publie Inform-tion Division",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.963,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "government_agency",
       "left": {
         "name": "Navy Commander David Fravor",
@@ -40782,22 +40846,6 @@
     {
       "category": "organization",
       "left": {
-        "name": "Publie Informetion Division",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "right": {
-        "name": "Publie Inform-tion Division",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.963,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
         "name": "Public Inrormation Division",
         "mentions": 2,
         "documentCount": 2
@@ -40879,8 +40927,8 @@
       "category": "organization",
       "left": {
         "name": "University of Pennsylvania",
-        "mentions": 1101,
-        "documentCount": 451
+        "mentions": 1102,
+        "documentCount": 452
       },
       "right": {
         "name": "University of Ponnsylvania",
@@ -40895,8 +40943,8 @@
       "category": "organization",
       "left": {
         "name": "University of Pennsylvania",
-        "mentions": 1101,
-        "documentCount": 451
+        "mentions": 1102,
+        "documentCount": 452
       },
       "right": {
         "name": "University of Pennsylvanis",
@@ -40911,8 +40959,8 @@
       "category": "organization",
       "left": {
         "name": "University of Pennsylvania",
-        "mentions": 1101,
-        "documentCount": 451
+        "mentions": 1102,
+        "documentCount": 452
       },
       "right": {
         "name": "University of Pennsylvanta",
@@ -40927,8 +40975,8 @@
       "category": "organization",
       "left": {
         "name": "University of Pennsylvania",
-        "mentions": 1101,
-        "documentCount": 451
+        "mentions": 1102,
+        "documentCount": 452
       },
       "right": {
         "name": "University of Pennsylyania",
@@ -40943,8 +40991,8 @@
       "category": "organization",
       "left": {
         "name": "University of Pennsylvania",
-        "mentions": 1101,
-        "documentCount": 451
+        "mentions": 1102,
+        "documentCount": 452
       },
       "right": {
         "name": "UNIVERSITY of PENNSTLVANIA",
@@ -41247,8 +41295,8 @@
       "category": "organization",
       "left": {
         "name": "STAFF INTELLIGENCE OFFICER",
-        "mentions": 49,
-        "documentCount": 49
+        "mentions": 50,
+        "documentCount": 50
       },
       "right": {
         "name": "SIAFF INTELLIGENCE OFFICER",
@@ -42239,8 +42287,8 @@
       "category": "person",
       "left": {
         "name": "George Knapp",
-        "mentions": 6859,
-        "documentCount": 2408
+        "mentions": 6863,
+        "documentCount": 2410
       },
       "right": {
         "name": "George Knapps",
@@ -42255,8 +42303,8 @@
       "category": "person",
       "left": {
         "name": "George Knapp",
-        "mentions": 6859,
-        "documentCount": 2408
+        "mentions": 6863,
+        "documentCount": 2410
       },
       "right": {
         "name": "George Knappâ",
@@ -42271,8 +42319,8 @@
       "category": "person",
       "left": {
         "name": "Donald Trump",
-        "mentions": 5280,
-        "documentCount": 2126
+        "mentions": 5281,
+        "documentCount": 2127
       },
       "right": {
         "name": "Donald Trumpâ",
@@ -42335,8 +42383,8 @@
       "category": "person",
       "left": {
         "name": "Timothy Good",
-        "mentions": 2652,
-        "documentCount": 1292
+        "mentions": 2653,
+        "documentCount": 1293
       },
       "right": {
         "name": "Timothy Goods",
@@ -42367,7 +42415,7 @@
       "category": "person",
       "left": {
         "name": "Richard Doty",
-        "mentions": 2460,
+        "mentions": 2635,
         "documentCount": 861
       },
       "right": {
@@ -42495,8 +42543,8 @@
       "category": "location",
       "left": {
         "name": "Rhode Island",
-        "mentions": 1897,
-        "documentCount": 1107
+        "mentions": 1898,
+        "documentCount": 1108
       },
       "right": {
         "name": "Rhodes Island",
@@ -43407,8 +43455,8 @@
       "category": "organization",
       "left": {
         "name": "Wing Intelligence Officer",
-        "mentions": 383,
-        "documentCount": 314
+        "mentions": 384,
+        "documentCount": 315
       },
       "right": {
         "name": "WINS INTELLIGENCE OFFICER",
@@ -43423,8 +43471,8 @@
       "category": "organization",
       "left": {
         "name": "Wing Intelligence Officer",
-        "mentions": 383,
-        "documentCount": 314
+        "mentions": 384,
+        "documentCount": 315
       },
       "right": {
         "name": "Wing Intelligence Officey",
@@ -44094,6 +44142,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Helene Cooper",
+        "mentions": 146,
+        "documentCount": 93
+      },
+      "right": {
+        "name": "Helen Cooper",
+        "mentions": 16,
+        "documentCount": 16
+      },
+      "similarity": 0.96,
+      "reason": "similar person name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Joe Simonton",
         "mentions": 149,
         "documentCount": 90
@@ -44105,22 +44169,6 @@
       },
       "similarity": 0.96,
       "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Helene Cooper",
-        "mentions": 144,
-        "documentCount": 92
-      },
-      "right": {
-        "name": "Helen Cooper",
-        "mentions": 16,
-        "documentCount": 16
-      },
-      "similarity": 0.96,
-      "reason": "similar person name",
       "aliasFile": "data/entity_aliases.json"
     },
     {
@@ -45790,6 +45838,22 @@
     {
       "category": "location",
       "left": {
+        "name": "NEWFOUNDLAND BASE COMMAND",
+        "mentions": 41,
+        "documentCount": 29
+      },
+      "right": {
+        "name": "Newfoundland Base Conmand",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.96,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "location",
+      "left": {
         "name": "Ocean County",
         "mentions": 33,
         "documentCount": 19
@@ -45830,22 +45894,6 @@
         "name": "Michael Salwa",
         "mentions": 4,
         "documentCount": 4
-      },
-      "similarity": 0.96,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "NEWFOUNDLAND BASE COMMAND",
-        "mentions": 39,
-        "documentCount": 28
-      },
-      "right": {
-        "name": "Newfoundland Base Conmand",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.96,
       "reason": "similar name",
@@ -46428,6 +46476,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "AAF Base Unit",
+        "mentions": 13,
+        "documentCount": 10
+      },
+      "right": {
+        "name": "AF Base Unit",
+        "mentions": 16,
+        "documentCount": 15
+      },
+      "similarity": 0.96,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Tom Paladino",
@@ -46454,22 +46518,6 @@
         "name": "University Medical Centre",
         "mentions": 2,
         "documentCount": 2
-      },
-      "similarity": 0.96,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "AAF Base Unit",
-        "mentions": 12,
-        "documentCount": 9
-      },
-      "right": {
-        "name": "AF Base Unit",
-        "mentions": 16,
-        "documentCount": 15
       },
       "similarity": 0.96,
       "reason": "similar name",
@@ -46910,6 +46958,22 @@
     {
       "category": "person",
       "left": {
+        "name": "David Talbot",
+        "mentions": 5,
+        "documentCount": 5
+      },
+      "right": {
+        "name": "David Talbott",
+        "mentions": 17,
+        "documentCount": 11
+      },
+      "similarity": 0.96,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "John Sanford",
         "mentions": 18,
         "documentCount": 18
@@ -46966,22 +47030,6 @@
         "name": "Charles Muley",
         "mentions": 14,
         "documentCount": 2
-      },
-      "similarity": 0.96,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "David Talbot",
-        "mentions": 4,
-        "documentCount": 4
-      },
-      "right": {
-        "name": "David Talbott",
-        "mentions": 17,
-        "documentCount": 11
       },
       "similarity": 0.96,
       "reason": "similar name",
@@ -50926,6 +50974,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "COMDR AIR TECH INTELLIGENCE CENT WPAFB",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "CONDR AIR TECH INTELLIGENCE CEN WPAFB",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.96,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "COMDR AIR TECHNICAL INTELLIGENCE CEN",
         "mentions": 2,
         "documentCount": 2
@@ -51199,8 +51263,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Security Agency",
-        "mentions": 14740,
-        "documentCount": 5219
+        "mentions": 14744,
+        "documentCount": 5222
       },
       "right": {
         "name": "National Secu-ity Agency",
@@ -51215,8 +51279,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Security Agency",
-        "mentions": 14740,
-        "documentCount": 5219
+        "mentions": 14744,
+        "documentCount": 5222
       },
       "right": {
         "name": "National Sccurity Agency",
@@ -51295,8 +51359,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 5259,
-        "documentCount": 1688
+        "mentions": 5260,
+        "documentCount": 1689
       },
       "right": {
         "name": "University of Celifornia",
@@ -51311,8 +51375,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 5259,
-        "documentCount": 1688
+        "mentions": 5260,
+        "documentCount": 1689
       },
       "right": {
         "name": "University of Californie",
@@ -52460,6 +52524,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "Wright-Patterson Ar Base",
+        "mentions": 6,
+        "documentCount": 6
+      },
+      "right": {
+        "name": "Wright-Patterson AT Base",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.958,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Frederick Paul Valentich",
@@ -52550,22 +52630,6 @@
         "name": "Office of Naval Resarch",
         "mentions": 3,
         "documentCount": 2
-      },
-      "similarity": 0.958,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "Wright-Patterson Ar Base",
-        "mentions": 5,
-        "documentCount": 5
-      },
-      "right": {
-        "name": "Wright-Patterson AT Base",
-        "mentions": 3,
-        "documentCount": 3
       },
       "similarity": 0.958,
       "reason": "similar name",
@@ -53535,8 +53599,8 @@
       "category": "person",
       "left": {
         "name": "Tom DeLonge",
-        "mentions": 6687,
-        "documentCount": 1784
+        "mentions": 6692,
+        "documentCount": 1785
       },
       "right": {
         "name": "Tom Delonges",
@@ -53551,8 +53615,8 @@
       "category": "person",
       "left": {
         "name": "Tom DeLonge",
-        "mentions": 6687,
-        "documentCount": 1784
+        "mentions": 6692,
+        "documentCount": 1785
       },
       "right": {
         "name": "Tom DeLongeâ",
@@ -53567,8 +53631,8 @@
       "category": "person",
       "left": {
         "name": "Tom DeLonge",
-        "mentions": 6687,
-        "documentCount": 1784
+        "mentions": 6692,
+        "documentCount": 1785
       },
       "right": {
         "name": "Tom Delounge",
@@ -53583,8 +53647,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 5259,
-        "documentCount": 1688
+        "mentions": 5260,
+        "documentCount": 1689
       },
       "right": {
         "name": "University of Californ",
@@ -53631,8 +53695,8 @@
       "category": "person",
       "left": {
         "name": "Timothy Good",
-        "mentions": 2652,
-        "documentCount": 1292
+        "mentions": 2653,
+        "documentCount": 1293
       },
       "right": {
         "name": "Timothy Goo",
@@ -53647,8 +53711,8 @@
       "category": "person",
       "left": {
         "name": "Timothy Good",
-        "mentions": 2652,
-        "documentCount": 1292
+        "mentions": 2653,
+        "documentCount": 1293
       },
       "right": {
         "name": "Timothy God's",
@@ -53679,8 +53743,8 @@
       "category": "person",
       "left": {
         "name": "James Randi",
-        "mentions": 2348,
-        "documentCount": 1319
+        "mentions": 2353,
+        "documentCount": 1320
       },
       "right": {
         "name": "James Randin",
@@ -53695,8 +53759,8 @@
       "category": "person",
       "left": {
         "name": "James Randi",
-        "mentions": 2348,
-        "documentCount": 1319
+        "mentions": 2353,
+        "documentCount": 1320
       },
       "right": {
         "name": "James Randis",
@@ -53711,8 +53775,8 @@
       "category": "person",
       "left": {
         "name": "James Randi",
-        "mentions": 2348,
-        "documentCount": 1319
+        "mentions": 2353,
+        "documentCount": 1320
       },
       "right": {
         "name": "James Randia",
@@ -53759,8 +53823,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1788,
-        "documentCount": 1046
+        "mentions": 1790,
+        "documentCount": 1047
       },
       "right": {
         "name": "Kirkland Air Force Base",
@@ -53775,13 +53839,13 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1788,
-        "documentCount": 1046
+        "mentions": 1790,
+        "documentCount": 1047
       },
       "right": {
         "name": "Kirtland Air Porce Base",
-        "mentions": 8,
-        "documentCount": 8
+        "mentions": 9,
+        "documentCount": 9
       },
       "similarity": 0.957,
       "reason": "similar name",
@@ -53791,8 +53855,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1788,
-        "documentCount": 1046
+        "mentions": 1790,
+        "documentCount": 1047
       },
       "right": {
         "name": "Kircland Air Force Base",
@@ -53807,8 +53871,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1788,
-        "documentCount": 1046
+        "mentions": 1790,
+        "documentCount": 1047
       },
       "right": {
         "name": "KIRTIAND AIR FORCE BASE",
@@ -53823,8 +53887,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1788,
-        "documentCount": 1046
+        "mentions": 1790,
+        "documentCount": 1047
       },
       "right": {
         "name": "Kirtland Alr Force Base",
@@ -53839,8 +53903,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1788,
-        "documentCount": 1046
+        "mentions": 1790,
+        "documentCount": 1047
       },
       "right": {
         "name": "Kirtland Air Ferce Base",
@@ -53855,8 +53919,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1788,
-        "documentCount": 1046
+        "mentions": 1790,
+        "documentCount": 1047
       },
       "right": {
         "name": "Kirbland Air Force Base",
@@ -53871,8 +53935,8 @@
       "category": "location",
       "left": {
         "name": "Kirtland Air Force Base",
-        "mentions": 1788,
-        "documentCount": 1046
+        "mentions": 1790,
+        "documentCount": 1047
       },
       "right": {
         "name": "Kirtland Air Forse Base",
@@ -53887,8 +53951,8 @@
       "category": "person",
       "left": {
         "name": "Edgar Cayce",
-        "mentions": 1765,
-        "documentCount": 887
+        "mentions": 1767,
+        "documentCount": 888
       },
       "right": {
         "name": "Edgar Cayces",
@@ -54908,6 +54972,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "Non-Profit Organization",
+        "mentions": 262,
+        "documentCount": 97
+      },
+      "right": {
+        "name": "NONP ROFIT ORGANIZATION",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "similarity": 0.957,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Claude Maugé",
@@ -54918,22 +54998,6 @@
         "name": "Claude Maug",
         "mentions": 8,
         "documentCount": 7
-      },
-      "similarity": 0.957,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "Non-Profit Organization",
-        "mentions": 261,
-        "documentCount": 96
-      },
-      "right": {
-        "name": "NONP ROFIT ORGANIZATION",
-        "mentions": 4,
-        "documentCount": 4
       },
       "similarity": 0.957,
       "reason": "similar name",
@@ -55486,6 +55550,22 @@
     {
       "category": "person",
       "left": {
+        "name": "George Adams",
+        "mentions": 65,
+        "documentCount": 62
+      },
+      "right": {
+        "name": "George Adam",
+        "mentions": 86,
+        "documentCount": 79
+      },
+      "similarity": 0.957,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Jack Barnet",
         "mentions": 8,
         "documentCount": 6
@@ -55510,22 +55590,6 @@
         "name": "David Clarck",
         "mentions": 3,
         "documentCount": 3
-      },
-      "similarity": 0.957,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "George Adams",
-        "mentions": 65,
-        "documentCount": 62
-      },
-      "right": {
-        "name": "George Adam",
-        "mentions": 85,
-        "documentCount": 78
       },
       "similarity": 0.957,
       "reason": "similar name",
@@ -55583,8 +55647,8 @@
       "category": "person",
       "left": {
         "name": "John Michael",
-        "mentions": 104,
-        "documentCount": 50
+        "mentions": 106,
+        "documentCount": 51
       },
       "right": {
         "name": "John Michel",
@@ -57022,14 +57086,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Allen Hyneks",
-        "mentions": 43,
-        "documentCount": 37
+        "name": "John Goodwin",
+        "mentions": 31,
+        "documentCount": 13
       },
       "right": {
-        "name": "Allen Hynes",
-        "mentions": 3,
-        "documentCount": 3
+        "name": "John Godwin",
+        "mentions": 16,
+        "documentCount": 13
       },
       "similarity": 0.957,
       "reason": "similar name",
@@ -57038,14 +57102,14 @@
     {
       "category": "person",
       "left": {
-        "name": "John Goodwin",
-        "mentions": 30,
-        "documentCount": 12
+        "name": "Allen Hyneks",
+        "mentions": 43,
+        "documentCount": 37
       },
       "right": {
-        "name": "John Godwin",
-        "mentions": 16,
-        "documentCount": 13
+        "name": "Allen Hynes",
+        "mentions": 3,
+        "documentCount": 3
       },
       "similarity": 0.957,
       "reason": "similar name",
@@ -60190,6 +60254,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Henry Bowers",
+        "mentions": 7,
+        "documentCount": 7
+      },
+      "right": {
+        "name": "Henry Bower",
+        "mentions": 6,
+        "documentCount": 6
+      },
+      "similarity": 0.957,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Philip Baca",
         "mentions": 9,
         "documentCount": 9
@@ -60486,22 +60566,6 @@
         "name": "John Bennet",
         "mentions": 4,
         "documentCount": 4
-      },
-      "similarity": 0.957,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Henry Bowers",
-        "mentions": 6,
-        "documentCount": 6
-      },
-      "right": {
-        "name": "Henry Bower",
-        "mentions": 6,
-        "documentCount": 6
       },
       "similarity": 0.957,
       "reason": "similar name",
@@ -64319,8 +64383,8 @@
       "category": "organization",
       "left": {
         "name": "University of Maryland",
-        "mentions": 630,
-        "documentCount": 365
+        "mentions": 631,
+        "documentCount": 366
       },
       "right": {
         "name": "University of Haryland",
@@ -65180,6 +65244,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "Seattle Tacoma Airport",
+        "mentions": 22,
+        "documentCount": 19
+      },
+      "right": {
+        "name": "Seattle Tacona Airport",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.955,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "government_agency",
       "left": {
         "name": "OSI District Office No",
@@ -65190,22 +65270,6 @@
         "name": "OSI District Office Nr",
         "mentions": 14,
         "documentCount": 11
-      },
-      "similarity": 0.955,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "Seattle Tacoma Airport",
-        "mentions": 21,
-        "documentCount": 18
-      },
-      "right": {
-        "name": "Seattle Tacona Airport",
-        "mentions": 3,
-        "documentCount": 3
       },
       "similarity": 0.955,
       "reason": "similar name",
@@ -66591,8 +66655,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Conte",
@@ -67311,8 +67375,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15741,
-        "documentCount": 6143
+        "mentions": 15745,
+        "documentCount": 6145
       },
       "right": {
         "name": "Department of De-ense",
@@ -67327,8 +67391,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15741,
-        "documentCount": 6143
+        "mentions": 15745,
+        "documentCount": 6145
       },
       "right": {
         "name": "Department of Derense",
@@ -67359,8 +67423,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Cen",
@@ -67375,8 +67439,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Ctr",
@@ -67391,8 +67455,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of the Air",
-        "mentions": 1382,
-        "documentCount": 853
+        "mentions": 1386,
+        "documentCount": 854
       },
       "right": {
         "name": "Department of the Arm",
@@ -68127,8 +68191,8 @@
       "category": "location",
       "left": {
         "name": "Mather Air Force Base",
-        "mentions": 49,
-        "documentCount": 29
+        "mentions": 50,
+        "documentCount": 30
       },
       "right": {
         "name": "Mather Air Porce Base",
@@ -68326,6 +68390,22 @@
         "name": "Intelligence Resources",
         "mentions": 5,
         "documentCount": 4
+      },
+      "similarity": 0.952,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "government_agency",
+      "left": {
+        "name": "States Weather Bureau",
+        "mentions": 27,
+        "documentCount": 27
+      },
+      "right": {
+        "name": "States Feather Bureau",
+        "mentions": 2,
+        "documentCount": 2
       },
       "similarity": 0.952,
       "reason": "similar name",
@@ -70287,8 +70367,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50244,
-        "documentCount": 12945
+        "mentions": 50268,
+        "documentCount": 12951
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGAnON",
@@ -70303,8 +70383,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Mr Force Base",
@@ -70319,8 +70399,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wrightratterson Air Force Base",
@@ -70335,8 +70415,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Write-Patterson Air Force Base",
@@ -70351,8 +70431,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright Faterson Air Force Base",
@@ -70559,8 +70639,8 @@
       "category": "organization",
       "left": {
         "name": "AIR INTELLIGENCE REQUIREMENTS",
-        "mentions": 61,
-        "documentCount": 16
+        "mentions": 62,
+        "documentCount": 17
       },
       "right": {
         "name": "Air Intelligence Requirements No",
@@ -74383,8 +74463,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15741,
-        "documentCount": 6143
+        "mentions": 15745,
+        "documentCount": 6145
       },
       "right": {
         "name": "Department of Defen",
@@ -74399,8 +74479,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Energy",
-        "mentions": 9545,
-        "documentCount": 4112
+        "mentions": 9561,
+        "documentCount": 4116
       },
       "right": {
         "name": "Department of Engery",
@@ -74415,8 +74495,8 @@
       "category": "organization",
       "left": {
         "name": "Headquarters Foreign Technology Division",
-        "mentions": 1622,
-        "documentCount": 1521
+        "mentions": 1629,
+        "documentCount": 1523
       },
       "right": {
         "name": "HEADOUARTERS FOREION TECHNOLOGY DIVISION",
@@ -74431,8 +74511,8 @@
       "category": "organization",
       "left": {
         "name": "Defense Intelligence",
-        "mentions": 1376,
-        "documentCount": 699
+        "mentions": 1377,
+        "documentCount": 700
       },
       "right": {
         "name": "Defonse Intelligence",
@@ -74908,6 +74988,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "Utah Central Airport",
+        "mentions": 56,
+        "documentCount": 31
+      },
+      "right": {
+        "name": "Utan Central Airport",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.95,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "organization",
       "left": {
         "name": "FMS Foundation Newsle",
@@ -75292,6 +75388,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "HEADQUARTERS FOREIGN TECHHOLOGY DIVISION",
+        "mentions": 7,
+        "documentCount": 7
+      },
+      "right": {
+        "name": "HEADQUARTERS FOREION TECHNOLOGY DIVISION",
+        "mentions": 9,
+        "documentCount": 8
+      },
+      "similarity": 0.95,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Capitol City Airport",
@@ -75356,22 +75468,6 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
-      "category": "organization",
-      "left": {
-        "name": "HEADQUARTERS FOREIGN TECHHOLOGY DIVISION",
-        "mentions": 7,
-        "documentCount": 7
-      },
-      "right": {
-        "name": "HEADQUARTERS FOREION TECHNOLOGY DIVISION",
-        "mentions": 8,
-        "documentCount": 7
-      },
-      "similarity": 0.95,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
       "category": "government_agency",
       "left": {
         "name": "DISTRICT OFFICE OF SPECIAL INVESTICATIONS",
@@ -75404,6 +75500,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "HEADQUARTERS FORSIGN TECHNOLOGY DIVISION",
+        "mentions": 5,
+        "documentCount": 5
+      },
+      "right": {
+        "name": "HEADQUARTERS FOREION TECHNOLOGY DIVISION",
+        "mentions": 9,
+        "documentCount": 8
+      },
+      "similarity": 0.95,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "government_agency",
       "left": {
         "name": "Department of the Ar",
@@ -75414,22 +75526,6 @@
         "name": "DEPARTMENT OF THE AL",
         "mentions": 10,
         "documentCount": 9
-      },
-      "similarity": 0.95,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "HEADQUARTERS FORSIGN TECHNOLOGY DIVISION",
-        "mentions": 5,
-        "documentCount": 5
-      },
-      "right": {
-        "name": "HEADQUARTERS FOREION TECHNOLOGY DIVISION",
-        "mentions": 8,
-        "documentCount": 7
       },
       "similarity": 0.95,
       "reason": "similar name",
@@ -75470,6 +75566,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "HEADQUARTERS POREIGN TECHNOLOGY DIVISION",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "HEADQUARTERS FOREION TECHNOLOGY DIVISION",
+        "mentions": 9,
+        "documentCount": 8
+      },
+      "similarity": 0.95,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "HEADQUARTERS FORSIGN TECHNOLOGY DIVISION",
         "mentions": 5,
         "documentCount": 5
@@ -75478,6 +75590,22 @@
         "name": "HEADQUARTERS FOREIGN TECHHOLOGY DIVISION",
         "mentions": 7,
         "documentCount": 7
+      },
+      "similarity": 0.95,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
+        "name": "HEADQUARTERS FORZIGN TECHNOLOGY DIVISION",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "HEADQUARTERS FOREION TECHNOLOGY DIVISION",
+        "mentions": 9,
+        "documentCount": 8
       },
       "similarity": 0.95,
       "reason": "similar name",
@@ -75534,30 +75662,14 @@
     {
       "category": "organization",
       "left": {
-        "name": "HEADQUARTERS POREIGN TECHNOLOGY DIVISION",
-        "mentions": 3,
-        "documentCount": 3
+        "name": "HEADQUARTERS PORTION TECHNOLOGY DIVISION",
+        "mentions": 2,
+        "documentCount": 2
       },
       "right": {
         "name": "HEADQUARTERS FOREION TECHNOLOGY DIVISION",
-        "mentions": 8,
-        "documentCount": 7
-      },
-      "similarity": 0.95,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "HEADQUARTERS FORZIGN TECHNOLOGY DIVISION",
-        "mentions": 3,
-        "documentCount": 3
-      },
-      "right": {
-        "name": "HEADQUARTERS FOREION TECHNOLOGY DIVISION",
-        "mentions": 8,
-        "documentCount": 7
+        "mentions": 9,
+        "documentCount": 8
       },
       "similarity": 0.95,
       "reason": "similar name",
@@ -75622,22 +75734,6 @@
         "name": "HEADQUARTERS FORZIGN TECHNOLOGY DIVISION",
         "mentions": 3,
         "documentCount": 3
-      },
-      "similarity": 0.95,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "HEADQUARTERS PORTION TECHNOLOGY DIVISION",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "right": {
-        "name": "HEADQUARTERS FOREION TECHNOLOGY DIVISION",
-        "mentions": 8,
-        "documentCount": 7
       },
       "similarity": 0.95,
       "reason": "similar name",
@@ -75877,6 +75973,22 @@
       "right": {
         "name": "Stephen Holly Marten",
         "mentions": 4,
+        "documentCount": 2
+      },
+      "similarity": 0.95,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "government_agency",
+      "left": {
+        "name": "Post Office Building",
+        "mentions": 6,
+        "documentCount": 6
+      },
+      "right": {
+        "name": "Post Office Builaing",
+        "mentions": 2,
         "documentCount": 2
       },
       "similarity": 0.95,
@@ -76607,8 +76719,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50244,
-        "documentCount": 12945
+        "mentions": 50268,
+        "documentCount": 12951
       },
       "right": {
         "name": "FEDERAL BUREAU INVESTIGATION",
@@ -77631,8 +77743,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Energy",
-        "mentions": 9545,
-        "documentCount": 4112
+        "mentions": 9561,
+        "documentCount": 4116
       },
       "right": {
         "name": "Department of Ener",
@@ -77679,8 +77791,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Center",
-        "mentions": 1653,
-        "documentCount": 1203
+        "mentions": 1654,
+        "documentCount": 1204
       },
       "right": {
         "name": "Intelligence Conter",
@@ -77695,8 +77807,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Center",
-        "mentions": 1653,
-        "documentCount": 1203
+        "mentions": 1654,
+        "documentCount": 1204
       },
       "right": {
         "name": "Intelligence Genter",
@@ -77830,6 +77942,22 @@
         "name": "Department of National Defe",
         "mentions": 11,
         "documentCount": 7
+      },
+      "similarity": 0.947,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "location",
+      "left": {
+        "name": "Hill Air Force Base",
+        "mentions": 837,
+        "documentCount": 341
+      },
+      "right": {
+        "name": "HilI Air Force Base",
+        "mentions": 2,
+        "documentCount": 2
       },
       "similarity": 0.947,
       "reason": "similar name",
@@ -78239,8 +78367,8 @@
       "category": "organization",
       "left": {
         "name": "University of Maine",
-        "mentions": 62,
-        "documentCount": 43
+        "mentions": 63,
+        "documentCount": 44
       },
       "right": {
         "name": "University of Minne",
@@ -78287,8 +78415,8 @@
       "category": "organization",
       "left": {
         "name": "University of Maine",
-        "mentions": 62,
-        "documentCount": 43
+        "mentions": 63,
+        "documentCount": 44
       },
       "right": {
         "name": "University of Mainz",
@@ -81199,8 +81327,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "FOREIGN TECHtjOLOGY DiVISION",
@@ -81444,8 +81572,8 @@
       },
       "right": {
         "name": "District Office of Special In",
-        "mentions": 2,
-        "documentCount": 2
+        "mentions": 3,
+        "documentCount": 3
       },
       "similarity": 0.945,
       "reason": "similar name",
@@ -82287,8 +82415,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Center",
-        "mentions": 1653,
-        "documentCount": 1203
+        "mentions": 1654,
+        "documentCount": 1204
       },
       "right": {
         "name": "Intelligence Cent",
@@ -82303,8 +82431,8 @@
       "category": "organization",
       "left": {
         "name": "Harvard University",
-        "mentions": 1462,
-        "documentCount": 1007
+        "mentions": 1463,
+        "documentCount": 1008
       },
       "right": {
         "name": "Harward University",
@@ -82319,8 +82447,8 @@
       "category": "person",
       "left": {
         "name": "Christopher Mellon",
-        "mentions": 749,
-        "documentCount": 287
+        "mentions": 750,
+        "documentCount": 288
       },
       "right": {
         "name": "Christopher Meloni",
@@ -82415,8 +82543,8 @@
       "category": "government_agency",
       "left": {
         "name": "District Office No",
-        "mentions": 218,
-        "documentCount": 159
+        "mentions": 219,
+        "documentCount": 160
       },
       "right": {
         "name": "District Office Nr",
@@ -82447,8 +82575,8 @@
       "category": "government_agency",
       "left": {
         "name": "District Office No",
-        "mentions": 218,
-        "documentCount": 159
+        "mentions": 219,
+        "documentCount": 160
       },
       "right": {
         "name": "DISTRICE OFFICE NO",
@@ -82463,8 +82591,8 @@
       "category": "government_agency",
       "left": {
         "name": "District Office No",
-        "mentions": 218,
-        "documentCount": 159
+        "mentions": 219,
+        "documentCount": 160
       },
       "right": {
         "name": "DISTRIOT OFFICE NO",
@@ -82479,8 +82607,8 @@
       "category": "government_agency",
       "left": {
         "name": "District Office No",
-        "mentions": 218,
-        "documentCount": 159
+        "mentions": 219,
+        "documentCount": 160
       },
       "right": {
         "name": "DISTRICT OFFICE Ho",
@@ -82495,8 +82623,8 @@
       "category": "government_agency",
       "left": {
         "name": "District Office No",
-        "mentions": 218,
-        "documentCount": 159
+        "mentions": 219,
+        "documentCount": 160
       },
       "right": {
         "name": "Diatrict Office No",
@@ -82655,8 +82783,8 @@
       "category": "organization",
       "left": {
         "name": "University of Maine",
-        "mentions": 62,
-        "documentCount": 43
+        "mentions": 63,
+        "documentCount": 44
       },
       "right": {
         "name": "University of Min",
@@ -82671,8 +82799,8 @@
       "category": "organization",
       "left": {
         "name": "University of Maine",
-        "mentions": 62,
-        "documentCount": 43
+        "mentions": 63,
+        "documentCount": 44
       },
       "right": {
         "name": "University of Man",
@@ -82844,6 +82972,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "Intelligence Dept",
+        "mentions": 53,
+        "documentCount": 48
+      },
+      "right": {
+        "name": "Intelligence Depart",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.944,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Linda Moulton Howes",
@@ -82870,22 +83014,6 @@
         "name": "High Intelligence",
         "mentions": 14,
         "documentCount": 10
-      },
-      "similarity": 0.944,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "Intelligence Dept",
-        "mentions": 52,
-        "documentCount": 47
-      },
-      "right": {
-        "name": "Intelligence Depart",
-        "mentions": 3,
-        "documentCount": 3
       },
       "similarity": 0.944,
       "reason": "similar name",
@@ -84174,6 +84302,22 @@
     {
       "category": "government_agency",
       "left": {
+        "name": "Alaskan Department",
+        "mentions": 9,
+        "documentCount": 9
+      },
+      "right": {
+        "name": "Alastan Department",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.944,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "government_agency",
+      "left": {
         "name": "Department of Nat",
         "mentions": 9,
         "documentCount": 7
@@ -85260,6 +85404,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "COMDR AIR TECH INTELLIGENCE CEN WP",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "COMDR AIR TECH INTELLIGENCE CENT WPAFB",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.944,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "book",
       "left": {
         "name": "Phenomenes aerospatiaux non identifies",
@@ -85295,8 +85455,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligence Agency",
-        "mentions": 22804,
-        "documentCount": 9119
+        "mentions": 22813,
+        "documentCount": 9123
       },
       "right": {
         "name": "Defense Intelligent Agency",
@@ -86222,6 +86382,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "Publie Infomation Division",
+        "mentions": 5,
+        "documentCount": 5
+      },
+      "right": {
+        "name": "Publie Inform-tion Division",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.943,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "AIR INTELLIGENCE JNFORMATION REPORT",
         "mentions": 2,
         "documentCount": 2
@@ -86372,22 +86548,6 @@
       },
       "right": {
         "name": "Publie Inforration Division",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.943,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "Publie Infomation Division",
-        "mentions": 5,
-        "documentCount": 5
-      },
-      "right": {
-        "name": "Publie Inform-tion Division",
         "mentions": 2,
         "documentCount": 2
       },
@@ -86812,6 +86972,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "Publie Inform-tion Division",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "Public Infom-tion Division",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.943,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "government_agency",
       "left": {
         "name": "Army Airforce Intelligence",
@@ -87132,22 +87308,6 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
-      "category": "organization",
-      "left": {
-        "name": "Public Infom-tion Division",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "right": {
-        "name": "Publie Inform-tion Division",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.943,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
       "category": "book",
       "left": {
         "name": "Alfred Watkins of Hereford",
@@ -87247,8 +87407,8 @@
       "category": "organization",
       "left": {
         "name": "University of Pennsylvania",
-        "mentions": 1101,
-        "documentCount": 451
+        "mentions": 1102,
+        "documentCount": 452
       },
       "right": {
         "name": "University of PeMSylvania",
@@ -87327,8 +87487,8 @@
       "category": "government_agency",
       "left": {
         "name": "Police Department",
-        "mentions": 810,
-        "documentCount": 656
+        "mentions": 811,
+        "documentCount": 657
       },
       "right": {
         "name": "Pollce Department",
@@ -87343,8 +87503,8 @@
       "category": "government_agency",
       "left": {
         "name": "Police Department",
-        "mentions": 810,
-        "documentCount": 656
+        "mentions": 811,
+        "documentCount": 657
       },
       "right": {
         "name": "Polioe Department",
@@ -87519,8 +87679,8 @@
       "category": "location",
       "left": {
         "name": "Municipal Airport",
-        "mentions": 298,
-        "documentCount": 229
+        "mentions": 300,
+        "documentCount": 230
       },
       "right": {
         "name": "Mhnicipal Airport",
@@ -87535,8 +87695,8 @@
       "category": "location",
       "left": {
         "name": "Municipal Airport",
-        "mentions": 298,
-        "documentCount": 229
+        "mentions": 300,
+        "documentCount": 230
       },
       "right": {
         "name": "Municipel Airport",
@@ -87551,8 +87711,8 @@
       "category": "location",
       "left": {
         "name": "Municipal Airport",
-        "mentions": 298,
-        "documentCount": 229
+        "mentions": 300,
+        "documentCount": 230
       },
       "right": {
         "name": "Munieipal Airport",
@@ -87679,8 +87839,8 @@
       "category": "organization",
       "left": {
         "name": "University of New",
-        "mentions": 142,
-        "documentCount": 128
+        "mentions": 143,
+        "documentCount": 129
       },
       "right": {
         "name": "University of NSW",
@@ -87695,8 +87855,8 @@
       "category": "organization",
       "left": {
         "name": "University of New",
-        "mentions": 142,
-        "documentCount": 128
+        "mentions": 143,
+        "documentCount": 129
       },
       "right": {
         "name": "University of Now",
@@ -90764,6 +90924,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "Mountain Standard",
+        "mentions": 7,
+        "documentCount": 7
+      },
+      "right": {
+        "name": "Mountain Staadard",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.941,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "organization",
       "left": {
         "name": "COMDR AIR TECHNICAL INTELLIGENCE",
@@ -93023,8 +93199,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technioal Intelligence Conter",
@@ -93039,8 +93215,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Teohnical Intelligence Conter",
@@ -93055,8 +93231,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Cantar",
@@ -93071,8 +93247,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Tochnical Intelligence Conter",
@@ -93087,8 +93263,8 @@
       "category": "organization",
       "left": {
         "name": "University of Pennsylvania",
-        "mentions": 1101,
-        "documentCount": 451
+        "mentions": 1102,
+        "documentCount": 452
       },
       "right": {
         "name": "University of Pennsylva",
@@ -93103,8 +93279,8 @@
       "category": "organization",
       "left": {
         "name": "University of Pennsylvania",
-        "mentions": 1101,
-        "documentCount": 451
+        "mentions": 1102,
+        "documentCount": 452
       },
       "right": {
         "name": "University Pennsylvania",
@@ -93407,8 +93583,8 @@
       "category": "location",
       "left": {
         "name": "NO THUNDERSTORMS IN AREA",
-        "mentions": 39,
-        "documentCount": 39
+        "mentions": 40,
+        "documentCount": 40
       },
       "right": {
         "name": "NO THUNDER STROMS IN AREA",
@@ -95855,8 +96031,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12385,
-        "documentCount": 4400
+        "mentions": 12386,
+        "documentCount": 4401
       },
       "right": {
         "name": "Stanton Freidman",
@@ -95871,8 +96047,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12385,
-        "documentCount": 4400
+        "mentions": 12386,
+        "documentCount": 4401
       },
       "right": {
         "name": "Stanton Freedman",
@@ -96268,6 +96444,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "RAND Corporation",
+        "mentions": 406,
+        "documentCount": 281
+      },
+      "right": {
+        "name": "R-nd Corporation",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.938,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Elizabeth Loftus",
@@ -96278,22 +96470,6 @@
         "name": "Elizabeth Lortus",
         "mentions": 12,
         "documentCount": 12
-      },
-      "similarity": 0.938,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "RAND Corporation",
-        "mentions": 405,
-        "documentCount": 280
-      },
-      "right": {
-        "name": "R-nd Corporation",
-        "mentions": 3,
-        "documentCount": 3
       },
       "similarity": 0.938,
       "reason": "similar name",
@@ -96351,8 +96527,8 @@
       "category": "location",
       "left": {
         "name": "Municipal Airport",
-        "mentions": 298,
-        "documentCount": 229
+        "mentions": 300,
+        "documentCount": 230
       },
       "right": {
         "name": "Munical Airport",
@@ -96972,6 +97148,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "Intelligence De",
+        "mentions": 9,
+        "documentCount": 9
+      },
+      "right": {
+        "name": "Intelligence Dept",
+        "mentions": 53,
+        "documentCount": 48
+      },
+      "similarity": 0.938,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Vincent DiPietro",
@@ -96998,22 +97190,6 @@
         "name": "Hall University",
         "mentions": 4,
         "documentCount": 4
-      },
-      "similarity": 0.938,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "Intelligence De",
-        "mentions": 9,
-        "documentCount": 9
-      },
-      "right": {
-        "name": "Intelligence Dept",
-        "mentions": 52,
-        "documentCount": 47
       },
       "similarity": 0.938,
       "reason": "similar name",
@@ -104095,8 +104271,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Security Agency",
-        "mentions": 14740,
-        "documentCount": 5219
+        "mentions": 14744,
+        "documentCount": 5222
       },
       "right": {
         "name": "NatiOnal Secunty Agency's",
@@ -104127,8 +104303,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 5259,
-        "documentCount": 1688
+        "mentions": 5260,
+        "documentCount": 1689
       },
       "right": {
         "name": "University of Califomia",
@@ -104159,8 +104335,8 @@
       "category": "organization",
       "left": {
         "name": "University of Minnesota",
-        "mentions": 502,
-        "documentCount": 339
+        "mentions": 503,
+        "documentCount": 340
       },
       "right": {
         "name": "University of Afinnesota",
@@ -105404,6 +105580,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "NO AIR TRAF IN AREA AT",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "right": {
+        "name": "NO AIR TRAFFIC IN AREA AT",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "similarity": 0.936,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "government_agency",
       "left": {
         "name": "Department of Traneport",
@@ -105590,22 +105782,6 @@
         "name": "Holloman Air Porce Base",
         "mentions": 5,
         "documentCount": 5
-      },
-      "similarity": 0.936,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "NO AIR TRAF IN AREA AT",
-        "mentions": 3,
-        "documentCount": 3
-      },
-      "right": {
-        "name": "NO AIR TRAFFIC IN AREA AT",
-        "mentions": 4,
-        "documentCount": 4
       },
       "similarity": 0.936,
       "reason": "similar name",
@@ -106527,8 +106703,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50244,
-        "documentCount": 12945
+        "mentions": 50268,
+        "documentCount": 12951
       },
       "right": {
         "name": "FEDERAL BUREAU OF IRVESTIGATIOR",
@@ -106543,8 +106719,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright Patterson Air Porco Base",
@@ -106559,8 +106735,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Fattorson Air Force Base",
@@ -106575,8 +106751,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Fattergon Air Force Base",
@@ -106591,8 +106767,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Pattorcon Air Force Base",
@@ -106607,8 +106783,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Pattereon Air Porce Base",
@@ -106623,8 +106799,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patsarson Air Force Base",
@@ -106639,8 +106815,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Patterson Air Foros Base",
@@ -106655,8 +106831,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Wright-Pattercon Air Porce Base",
@@ -106671,8 +106847,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1966,
-        "documentCount": 1591
+        "mentions": 1968,
+        "documentCount": 1593
       },
       "right": {
         "name": "Air Technical Intelligence Ce",
@@ -106687,8 +106863,8 @@
       "category": "organization",
       "left": {
         "name": "Aerospace Technologies Division",
-        "mentions": 1271,
-        "documentCount": 1133
+        "mentions": 1278,
+        "documentCount": 1135
       },
       "right": {
         "name": "Aerospace Tochmologies Division",
@@ -110686,6 +110862,22 @@
     {
       "category": "location",
       "left": {
+        "name": "Fright-Patterson Air Porce Base",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "Fright-Fatterson Air Force Base",
+        "mentions": 7,
+        "documentCount": 7
+      },
+      "similarity": 0.935,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "location",
+      "left": {
         "name": "Wright-Patteraon Air Force Base",
         "mentions": 8,
         "documentCount": 8
@@ -111414,22 +111606,6 @@
         "name": "Institute of Higher Studies for National",
         "mentions": 7,
         "documentCount": 5
-      },
-      "similarity": 0.935,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "Fright-Patterson Air Porce Base",
-        "mentions": 3,
-        "documentCount": 3
-      },
-      "right": {
-        "name": "Fright-Fatterson Air Force Base",
-        "mentions": 6,
-        "documentCount": 6
       },
       "similarity": 0.935,
       "reason": "similar name",
@@ -118895,8 +119071,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50244,
-        "documentCount": 12945
+        "mentions": 50268,
+        "documentCount": 12951
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATE",
@@ -118911,8 +119087,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12385,
-        "documentCount": 4400
+        "mentions": 12386,
+        "documentCount": 4401
       },
       "right": {
         "name": "Stanton Friedm",
@@ -118927,8 +119103,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5784,
-        "documentCount": 4260
+        "mentions": 5792,
+        "documentCount": 4265
       },
       "right": {
         "name": "Write Patterson Airforce Base",
@@ -118959,8 +119135,8 @@
       "category": "organization",
       "left": {
         "name": "University of California",
-        "mentions": 5259,
-        "documentCount": 1688
+        "mentions": 5260,
+        "documentCount": 1689
       },
       "right": {
         "name": "University of Califor",
@@ -118975,8 +119151,8 @@
       "category": "person",
       "left": {
         "name": "Richard Saunders",
-        "mentions": 2560,
-        "documentCount": 1124
+        "mentions": 2561,
+        "documentCount": 1125
       },
       "right": {
         "name": "Richard Sauder",
@@ -118991,8 +119167,8 @@
       "category": "book",
       "left": {
         "name": "Flying Saucers",
-        "mentions": 2647,
-        "documentCount": 1597
+        "mentions": 2649,
+        "documentCount": 1599
       },
       "right": {
         "name": "Flying Saucerers",
@@ -119007,8 +119183,8 @@
       "category": "book",
       "left": {
         "name": "Flying Saucers",
-        "mentions": 2647,
-        "documentCount": 1597
+        "mentions": 2649,
+        "documentCount": 1599
       },
       "right": {
         "name": "Flyin-g Sau..cers",
@@ -119567,8 +119743,8 @@
       "category": "organization",
       "left": {
         "name": "University of Washington",
-        "mentions": 601,
-        "documentCount": 450
+        "mentions": 602,
+        "documentCount": 451
       },
       "right": {
         "name": "University of Washing",
@@ -119583,8 +119759,8 @@
       "category": "organization",
       "left": {
         "name": "University of Minnesota",
-        "mentions": 502,
-        "documentCount": 339
+        "mentions": 503,
+        "documentCount": 340
       },
       "right": {
         "name": "University of Mimesota",
@@ -123068,6 +123244,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "COMDR ADC ENT AIR FORCE BASE",
+        "mentions": 22,
+        "documentCount": 22
+      },
+      "right": {
+        "name": "COMMANDER ADC ENT AIR FORCE BASE",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.933,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "George Van Tas",
@@ -123126,22 +123318,6 @@
         "name": "Research Organization's",
         "mentions": 5,
         "documentCount": 5
-      },
-      "similarity": 0.933,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "COMDR ADC ENT AIR FORCE BASE",
-        "mentions": 21,
-        "documentCount": 21
-      },
-      "right": {
-        "name": "COMMANDER ADC ENT AIR FORCE BASE",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.933,
       "reason": "similar name",
@@ -124462,6 +124638,22 @@
     {
       "category": "location",
       "left": {
+        "name": "Wright-Patterson Base",
+        "mentions": 9,
+        "documentCount": 8
+      },
+      "right": {
+        "name": "Wright-Patterson Ar Base",
+        "mentions": 6,
+        "documentCount": 6
+      },
+      "similarity": 0.933,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "location",
+      "left": {
         "name": "Wright-Patterson Airforce Base",
         "mentions": 11,
         "documentCount": 10
@@ -124638,22 +124830,6 @@
     {
       "category": "location",
       "left": {
-        "name": "Wright-Patterson Base",
-        "mentions": 9,
-        "documentCount": 8
-      },
-      "right": {
-        "name": "Wright-Patterson Ar Base",
-        "mentions": 5,
-        "documentCount": 5
-      },
-      "similarity": 0.933,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
         "name": "High Desert Star",
         "mentions": 6,
         "documentCount": 5
@@ -124694,6 +124870,22 @@
         "name": "Aahiya Air Base",
         "mentions": 2,
         "documentCount": 2
+      },
+      "similarity": 0.933,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "location",
+      "left": {
+        "name": "Kirtland Airforce Base",
+        "mentions": 5,
+        "documentCount": 5
+      },
+      "right": {
+        "name": "Kirtland Air Porce Base",
+        "mentions": 9,
+        "documentCount": 9
       },
       "similarity": 0.933,
       "reason": "similar name",
@@ -124937,22 +125129,6 @@
       },
       "similarity": 0.933,
       "reason": "similar person name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "Kirtland Airforce Base",
-        "mentions": 5,
-        "documentCount": 5
-      },
-      "right": {
-        "name": "Kirtland Air Porce Base",
-        "mentions": 8,
-        "documentCount": 8
-      },
-      "similarity": 0.933,
-      "reason": "similar name",
       "aliasFile": "data/entity_aliases.json"
     },
     {
@@ -127542,6 +127718,22 @@
         "name": "Office of ALLEN",
         "mentions": 2,
         "documentCount": 2
+      },
+      "similarity": 0.933,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
+        "name": "Walter Schroeder",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "Walter Schrode",
+        "mentions": 4,
+        "documentCount": 4
       },
       "similarity": 0.933,
       "reason": "similar name",
@@ -130959,8 +131151,8 @@
       "category": "location",
       "left": {
         "name": "RETURN TO AIR FORCE BASE INVESTIGATOR",
-        "mentions": 824,
-        "documentCount": 780
+        "mentions": 832,
+        "documentCount": 782
       },
       "right": {
         "name": "RETURN TO ME FORCE BASE INVESTIGATOR",
@@ -132319,8 +132511,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of the Air",
-        "mentions": 1382,
-        "documentCount": 853
+        "mentions": 1386,
+        "documentCount": 854
       },
       "right": {
         "name": "Department of the Army",
@@ -132335,8 +132527,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of the Air",
-        "mentions": 1382,
-        "documentCount": 853
+        "mentions": 1386,
+        "documentCount": 854
       },
       "right": {
         "name": "The Department of the Armr",
@@ -132351,8 +132543,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of the Air",
-        "mentions": 1382,
-        "documentCount": 853
+        "mentions": 1386,
+        "documentCount": 854
       },
       "right": {
         "name": "Department of the Aray",
@@ -132447,8 +132639,8 @@
       "category": "organization",
       "left": {
         "name": "University of Minnesota",
-        "mentions": 502,
-        "documentCount": 339
+        "mentions": 503,
+        "documentCount": 340
       },
       "right": {
         "name": "University Minnesota",
@@ -132836,6 +133028,22 @@
       },
       "right": {
         "name": "University of Southor",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.93,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "location",
+      "left": {
+        "name": "Utah Central Airport",
+        "mentions": 56,
+        "documentCount": 31
+      },
+      "right": {
+        "name": "UTAH CENTRAL AIRPORT ON",
         "mentions": 2,
         "documentCount": 2
       },
@@ -133852,6 +134060,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "New Castle County Air",
+        "mentions": 7,
+        "documentCount": 7
+      },
+      "right": {
+        "name": "New Castle County Aprt",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.93,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "organization",
       "left": {
         "name": "Former Director of National Intelligence",
@@ -134022,22 +134246,6 @@
         "name": "Hickham Air Force Base",
         "mentions": 2,
         "documentCount": 2
-      },
-      "similarity": 0.93,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "New Castle County Air",
-        "mentions": 6,
-        "documentCount": 6
-      },
-      "right": {
-        "name": "New Castle County Aprt",
-        "mentions": 3,
-        "documentCount": 3
       },
       "similarity": 0.93,
       "reason": "similar name",
@@ -135535,8 +135743,8 @@
       "category": "person",
       "left": {
         "name": "Bruce Maccabee",
-        "mentions": 10818,
-        "documentCount": 1443
+        "mentions": 10819,
+        "documentCount": 1444
       },
       "right": {
         "name": "Bruce Macabbee",
@@ -135551,8 +135759,8 @@
       "category": "person",
       "left": {
         "name": "Bruce Maccabee",
-        "mentions": 10818,
-        "documentCount": 1443
+        "mentions": 10819,
+        "documentCount": 1444
       },
       "right": {
         "name": "Bruce Maccabbe",
@@ -135567,8 +135775,8 @@
       "category": "person",
       "left": {
         "name": "Bruce Maccabee",
-        "mentions": 10818,
-        "documentCount": 1443
+        "mentions": 10819,
+        "documentCount": 1444
       },
       "right": {
         "name": "Bruce Maccabce",
@@ -135583,8 +135791,8 @@
       "category": "person",
       "left": {
         "name": "Bruce Maccabee",
-        "mentions": 10818,
-        "documentCount": 1443
+        "mentions": 10819,
+        "documentCount": 1444
       },
       "right": {
         "name": "Bruce Macabees",
@@ -135887,8 +136095,8 @@
       "category": "location",
       "left": {
         "name": "Salt Lake City",
-        "mentions": 3993,
-        "documentCount": 2252
+        "mentions": 4011,
+        "documentCount": 2254
       },
       "right": {
         "name": "Selt Lake City",
@@ -135903,8 +136111,8 @@
       "category": "location",
       "left": {
         "name": "Salt Lake City",
-        "mentions": 3993,
-        "documentCount": 2252
+        "mentions": 4011,
+        "documentCount": 2254
       },
       "right": {
         "name": "Sait Lake City",
@@ -135919,8 +136127,8 @@
       "category": "location",
       "left": {
         "name": "Salt Lake City",
-        "mentions": 3993,
-        "documentCount": 2252
+        "mentions": 4011,
+        "documentCount": 2254
       },
       "right": {
         "name": "Sald Lake City",
@@ -135935,8 +136143,8 @@
       "category": "location",
       "left": {
         "name": "Salt Lake City",
-        "mentions": 3993,
-        "documentCount": 2252
+        "mentions": 4011,
+        "documentCount": 2254
       },
       "right": {
         "name": "Salt Lake Oity",
@@ -135951,8 +136159,8 @@
       "category": "location",
       "left": {
         "name": "Salt Lake City",
-        "mentions": 3993,
-        "documentCount": 2252
+        "mentions": 4011,
+        "documentCount": 2254
       },
       "right": {
         "name": "Salt Lake Citz",
@@ -135967,8 +136175,8 @@
       "category": "person",
       "left": {
         "name": "Robert Bigelow",
-        "mentions": 3524,
-        "documentCount": 1592
+        "mentions": 3525,
+        "documentCount": 1593
       },
       "right": {
         "name": "Robert Bigalow",
@@ -136015,8 +136223,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "Foreign Technologies Division",
@@ -136031,8 +136239,8 @@
       "category": "person",
       "left": {
         "name": "John Burroughs",
-        "mentions": 1532,
-        "documentCount": 592
+        "mentions": 1533,
+        "documentCount": 593
       },
       "right": {
         "name": "John Borroughs",
@@ -136047,8 +136255,8 @@
       "category": "person",
       "left": {
         "name": "Neil Armstrong",
-        "mentions": 1264,
-        "documentCount": 715
+        "mentions": 1265,
+        "documentCount": 716
       },
       "right": {
         "name": "Neil Armstrang",
@@ -136063,8 +136271,8 @@
       "category": "government_agency",
       "left": {
         "name": "Weather Bureau",
-        "mentions": 1203,
-        "documentCount": 930
+        "mentions": 1205,
+        "documentCount": 932
       },
       "right": {
         "name": "Westher Bureau",
@@ -136079,8 +136287,8 @@
       "category": "government_agency",
       "left": {
         "name": "Weather Bureau",
-        "mentions": 1203,
-        "documentCount": 930
+        "mentions": 1205,
+        "documentCount": 932
       },
       "right": {
         "name": "Weatner Bureau",
@@ -137055,8 +137263,8 @@
       "category": "location",
       "left": {
         "name": "Suffolk County",
-        "mentions": 191,
-        "documentCount": 126
+        "mentions": 198,
+        "documentCount": 127
       },
       "right": {
         "name": "Saffolk County",
@@ -139020,6 +139228,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "government_agency",
+      "left": {
+        "name": "Weather Office",
+        "mentions": 43,
+        "documentCount": 41
+      },
+      "right": {
+        "name": "Weatber Office",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.929,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Robert Shaffer",
@@ -139030,22 +139254,6 @@
         "name": "Robert Schafer",
         "mentions": 17,
         "documentCount": 15
-      },
-      "similarity": 0.929,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "government_agency",
-      "left": {
-        "name": "Weather Office",
-        "mentions": 42,
-        "documentCount": 40
-      },
-      "right": {
-        "name": "Weatber Office",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.929,
       "reason": "similar name",
@@ -147647,8 +147855,8 @@
       "category": "location",
       "left": {
         "name": "RETURN TO AIR FORCE BASE INVESTIGATOR",
-        "mentions": 824,
-        "documentCount": 780
+        "mentions": 832,
+        "documentCount": 782
       },
       "right": {
         "name": "RETURN TO AIR FORCE BASE INVESTI",
@@ -148223,8 +148431,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of the Air",
-        "mentions": 1382,
-        "documentCount": 853
+        "mentions": 1386,
+        "documentCount": 854
       },
       "right": {
         "name": "DEPARTMENT OF THE AL",
@@ -148239,8 +148447,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of the Air",
-        "mentions": 1382,
-        "documentCount": 853
+        "mentions": 1386,
+        "documentCount": 854
       },
       "right": {
         "name": "Department of the In",
@@ -148303,8 +148511,8 @@
       "category": "location",
       "left": {
         "name": "Hill Air Force Base",
-        "mentions": 829,
-        "documentCount": 340
+        "mentions": 837,
+        "documentCount": 341
       },
       "right": {
         "name": "Hacdill Air Force Base",
@@ -148719,8 +148927,8 @@
       "category": "organization",
       "left": {
         "name": "Dir of Intelligence",
-        "mentions": 47,
-        "documentCount": 46
+        "mentions": 48,
+        "documentCount": 47
       },
       "right": {
         "name": "DIR OF INTELLIGENCE DC",
@@ -150559,8 +150767,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "FOREIGH TECHHOLOGY DIVISION",
@@ -150575,8 +150783,8 @@
       "category": "organization",
       "left": {
         "name": "Foreign Technology Division",
-        "mentions": 2061,
-        "documentCount": 1584
+        "mentions": 2065,
+        "documentCount": 1587
       },
       "right": {
         "name": "FORLIGH TECHNOLOGY DIVISION",
@@ -152990,6 +153198,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "Public Informetion Division",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "right": {
+        "name": "Publie Inform-tion Division",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.926,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "Public Inforcation Division",
         "mentions": 2,
         "documentCount": 2
@@ -153492,22 +153716,6 @@
       },
       "right": {
         "name": "Public Inforcation Division",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.926,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "Public Informetion Division",
-        "mentions": 4,
-        "documentCount": 4
-      },
-      "right": {
-        "name": "Publie Inform-tion Division",
         "mentions": 2,
         "documentCount": 2
       },
@@ -154252,6 +154460,54 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "Publie Inforsation Division",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Publie Inform-tion Division",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.926,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
+        "name": "Publie Inforration Division",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Publie Inform-tion Division",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.926,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
+        "name": "Publie Inform-tion Division",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "Publie Intormation Division",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.926,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligent Agency",
@@ -154931,22 +155187,6 @@
         "documentCount": 2
       },
       "right": {
-        "name": "Publie Inform-tion Division",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.926,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "Publie Inforsation Division",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "right": {
         "name": "Publie Intormation Division",
         "mentions": 2,
         "documentCount": 2
@@ -155059,22 +155299,6 @@
         "documentCount": 2
       },
       "right": {
-        "name": "Publie Inform-tion Division",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.926,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "Publie Inforration Division",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "right": {
         "name": "Publie Intormation Division",
         "mentions": 2,
         "documentCount": 2
@@ -155156,22 +155380,6 @@
       },
       "right": {
         "name": "PUBLIC INPORMATION DIVISION",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.926,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "Publie Inform-tion Division",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "right": {
-        "name": "Publie Intormation Division",
         "mentions": 2,
         "documentCount": 2
       },
@@ -155231,8 +155439,8 @@
       "category": "organization",
       "left": {
         "name": "Headquarters Foreign Technology Division",
-        "mentions": 1622,
-        "documentCount": 1521
+        "mentions": 1629,
+        "documentCount": 1523
       },
       "right": {
         "name": "HEADQUARTERS PORTION TECHNOLOGY DIVISION",
@@ -155494,6 +155702,22 @@
         "name": "The University of Texas Health Science",
         "mentions": 4,
         "documentCount": 4
+      },
+      "similarity": 0.925,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
+        "name": "COMDR AIR TECHNICAL INTELLIGENCE CEN WPAFB",
+        "mentions": 5,
+        "documentCount": 5
+      },
+      "right": {
+        "name": "COMDR AIR TECH INTELLIGENCE CENT WPAFB",
+        "mentions": 2,
+        "documentCount": 2
       },
       "similarity": 0.925,
       "reason": "similar name",
@@ -155887,8 +156111,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15741,
-        "documentCount": 6143
+        "mentions": 15745,
+        "documentCount": 6145
       },
       "right": {
         "name": "Department of Defe",
@@ -155967,8 +156191,8 @@
       "category": "location",
       "left": {
         "name": "Salt Lake City",
-        "mentions": 3993,
-        "documentCount": 2252
+        "mentions": 4011,
+        "documentCount": 2254
       },
       "right": {
         "name": "Salt Lake Ci",
@@ -155999,8 +156223,8 @@
       "category": "person",
       "left": {
         "name": "Chris Bledsoe",
-        "mentions": 3449,
-        "documentCount": 1275
+        "mentions": 3451,
+        "documentCount": 1276
       },
       "right": {
         "name": "Chris Bledose",
@@ -156207,8 +156431,8 @@
       "category": "location",
       "left": {
         "name": "Rhode Island",
-        "mentions": 1897,
-        "documentCount": 1107
+        "mentions": 1898,
+        "documentCount": 1108
       },
       "right": {
         "name": "Rhode Island--J",
@@ -156255,8 +156479,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Center",
-        "mentions": 1653,
-        "documentCount": 1203
+        "mentions": 1654,
+        "documentCount": 1204
       },
       "right": {
         "name": "Intelligence Cf'nter",
@@ -156335,8 +156559,8 @@
       "category": "organization",
       "left": {
         "name": "Harvard University",
-        "mentions": 1462,
-        "documentCount": 1007
+        "mentions": 1463,
+        "documentCount": 1008
       },
       "right": {
         "name": "Harvard University CO",
@@ -157071,8 +157295,8 @@
       "category": "organization",
       "left": {
         "name": "Food and Drug Administration",
-        "mentions": 472,
-        "documentCount": 406
+        "mentions": 474,
+        "documentCount": 407
       },
       "right": {
         "name": "Food & Drug Administration",
@@ -157727,8 +157951,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Bureau of Standards",
-        "mentions": 227,
-        "documentCount": 92
+        "mentions": 228,
+        "documentCount": 93
       },
       "right": {
         "name": "National Bureau of Stand",
@@ -158670,6 +158894,22 @@
     {
       "category": "person",
       "left": {
+        "name": "John Michael",
+        "mentions": 106,
+        "documentCount": 51
+      },
+      "right": {
+        "name": "John McMichael",
+        "mentions": 33,
+        "documentCount": 11
+      },
+      "similarity": 0.923,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Peter Lavenda",
         "mentions": 7,
         "documentCount": 6
@@ -158729,22 +158969,6 @@
       },
       "similarity": 0.923,
       "reason": "similar person name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "John Michael",
-        "mentions": 104,
-        "documentCount": 50
-      },
-      "right": {
-        "name": "John McMichael",
-        "mentions": 28,
-        "documentCount": 10
-      },
-      "similarity": 0.923,
-      "reason": "similar name",
       "aliasFile": "data/entity_aliases.json"
     },
     {
@@ -159951,8 +160175,8 @@
       "category": "organization",
       "left": {
         "name": "University of Maine",
-        "mentions": 62,
-        "documentCount": 43
+        "mentions": 63,
+        "documentCount": 44
       },
       "right": {
         "name": "University of Martin",
@@ -161020,6 +161244,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "NO THUNDERSTORMS IN AREA",
+        "mentions": 40,
+        "documentCount": 40
+      },
+      "right": {
+        "name": "NO THUNDERSTORMS IN THE AREA",
+        "mentions": 9,
+        "documentCount": 9
+      },
+      "similarity": 0.923,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Steven Greers",
@@ -161078,22 +161318,6 @@
         "name": "Pierre Kahler",
         "mentions": 5,
         "documentCount": 4
-      },
-      "similarity": 0.923,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "NO THUNDERSTORMS IN AREA",
-        "mentions": 39,
-        "documentCount": 39
-      },
-      "right": {
-        "name": "NO THUNDERSTORMS IN THE AREA",
-        "mentions": 9,
-        "documentCount": 9
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -161724,6 +161948,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "person",
+      "left": {
+        "name": "Stephen Jones",
+        "mentions": 35,
+        "documentCount": 25
+      },
+      "right": {
+        "name": "Stephen Jonas",
+        "mentions": 5,
+        "documentCount": 4
+      },
+      "similarity": 0.923,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "organization",
       "left": {
         "name": "The Hearst Corporation",
@@ -161845,22 +162085,6 @@
       "right": {
         "name": "Anthony Weir",
         "mentions": 4,
-        "documentCount": 4
-      },
-      "similarity": 0.923,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Stephen Jones",
-        "mentions": 34,
-        "documentCount": 24
-      },
-      "right": {
-        "name": "Stephen Jonas",
-        "mentions": 5,
         "documentCount": 4
       },
       "similarity": 0.923,
@@ -162188,6 +162412,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "organization",
+      "left": {
+        "name": "University Ave",
+        "mentions": 30,
+        "documentCount": 27
+      },
+      "right": {
+        "name": "University e",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "similarity": 0.923,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "government_agency",
       "left": {
         "name": "Office of Technology Assessment",
@@ -162246,22 +162486,6 @@
         "name": "Institute for Noetic",
         "mentions": 2,
         "documentCount": 2
-      },
-      "similarity": 0.923,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "University Ave",
-        "mentions": 29,
-        "documentCount": 26
-      },
-      "right": {
-        "name": "University e",
-        "mentions": 4,
-        "documentCount": 4
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -165660,6 +165884,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "AAF Base Unit",
+        "mentions": 13,
+        "documentCount": 10
+      },
+      "right": {
+        "name": "AAP Base Unit",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.923,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Andrew Tobias",
@@ -166079,13 +166319,13 @@
       "category": "location",
       "left": {
         "name": "AAF Base Unit",
-        "mentions": 12,
-        "documentCount": 9
+        "mentions": 13,
+        "documentCount": 10
       },
       "right": {
-        "name": "AAP Base Unit",
-        "mentions": 3,
-        "documentCount": 3
+        "name": "AlF Base Unit",
+        "mentions": 2,
+        "documentCount": 2
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -166422,22 +166662,6 @@
         "name": "Michael Mike",
         "mentions": 9,
         "documentCount": 9
-      },
-      "similarity": 0.923,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "AAF Base Unit",
-        "mentions": 12,
-        "documentCount": 9
-      },
-      "right": {
-        "name": "AlF Base Unit",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -175196,6 +175420,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "government_agency",
+      "left": {
+        "name": "District Office of Special Investi",
+        "mentions": 5,
+        "documentCount": 5
+      },
+      "right": {
+        "name": "District Office of Special In",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.921,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "organization",
       "left": {
         "name": "ASSISTANT CHIEF OF STAFF INTELLIGENCE HO",
@@ -175270,22 +175510,6 @@
         "name": "COMDR AIR TECHNICAL INTELLIGENCE CTR WRIGHT",
         "mentions": 6,
         "documentCount": 5
-      },
-      "similarity": 0.921,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "government_agency",
-      "left": {
-        "name": "District Office of Special Investi",
-        "mentions": 5,
-        "documentCount": 5
-      },
-      "right": {
-        "name": "District Office of Special In",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.921,
       "reason": "similar name",
@@ -181759,8 +181983,8 @@
       "category": "person",
       "left": {
         "name": "Edgar Mitchell",
-        "mentions": 5611,
-        "documentCount": 2364
+        "mentions": 5613,
+        "documentCount": 2366
       },
       "right": {
         "name": "Edward Mitchell",
@@ -183678,6 +183902,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Jane Anderson",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "right": {
+        "name": "James Anderson",
+        "mentions": 20,
+        "documentCount": 19
+      },
+      "similarity": 0.889,
+      "reason": "similar person name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Linda Bolton Howe",
         "mentions": 20,
         "documentCount": 20
@@ -183702,22 +183942,6 @@
         "name": "Charles Perkins",
         "mentions": 4,
         "documentCount": 4
-      },
-      "similarity": 0.889,
-      "reason": "similar person name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Jane Anderson",
-        "mentions": 4,
-        "documentCount": 4
-      },
-      "right": {
-        "name": "James Anderson",
-        "mentions": 19,
-        "documentCount": 18
       },
       "similarity": 0.889,
       "reason": "similar person name",
@@ -185598,6 +185822,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Richard Saunders Henrietta",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "Richard Saunders Morden Henrietta",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.881,
+      "reason": "similar person name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Nikola Tesla",
         "mentions": 1889,
         "documentCount": 911
@@ -186062,14 +186302,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Joe Kennedy",
-        "mentions": 40,
-        "documentCount": 22
+        "name": "Stephen Jones",
+        "mentions": 35,
+        "documentCount": 25
       },
       "right": {
-        "name": "Joseph Kennedy",
-        "mentions": 44,
-        "documentCount": 16
+        "name": "Steven Jones",
+        "mentions": 50,
+        "documentCount": 25
       },
       "similarity": 0.88,
       "reason": "similar person name",
@@ -186078,14 +186318,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Stephen Jones",
-        "mentions": 34,
-        "documentCount": 24
+        "name": "Joe Kennedy",
+        "mentions": 40,
+        "documentCount": 22
       },
       "right": {
-        "name": "Steven Jones",
-        "mentions": 50,
-        "documentCount": 25
+        "name": "Joseph Kennedy",
+        "mentions": 44,
+        "documentCount": 16
       },
       "similarity": 0.88,
       "reason": "similar person name",
@@ -190958,6 +191198,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Joe Joseph",
+        "mentions": 8,
+        "documentCount": 8
+      },
+      "right": {
+        "name": "Joseph Joseph",
+        "mentions": 9,
+        "documentCount": 9
+      },
+      "similarity": 0.87,
+      "reason": "similar person name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Dan Harris",
         "mentions": 8,
         "documentCount": 5
@@ -190998,22 +191254,6 @@
         "name": "Allen Warren",
         "mentions": 7,
         "documentCount": 7
-      },
-      "similarity": 0.87,
-      "reason": "similar person name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Joe Joseph",
-        "mentions": 7,
-        "documentCount": 7
-      },
-      "right": {
-        "name": "Joseph Joseph",
-        "mentions": 9,
-        "documentCount": 9
       },
       "similarity": 0.87,
       "reason": "similar person name",
@@ -191630,6 +191870,22 @@
     {
       "category": "person",
       "left": {
+        "name": "John Garrett",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "right": {
+        "name": "Joe Garrett",
+        "mentions": 6,
+        "documentCount": 3
+      },
+      "similarity": 0.87,
+      "reason": "similar person name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Lee Johnson",
         "mentions": 3,
         "documentCount": 3
@@ -191796,22 +192052,6 @@
       },
       "right": {
         "name": "George De Bay",
-        "mentions": 6,
-        "documentCount": 3
-      },
-      "similarity": 0.87,
-      "reason": "similar person name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "John Garrett",
-        "mentions": 3,
-        "documentCount": 3
-      },
-      "right": {
-        "name": "Joe Garrett",
         "mentions": 6,
         "documentCount": 3
       },
@@ -192159,8 +192399,8 @@
       "category": "person",
       "left": {
         "name": "John Burroughs",
-        "mentions": 1532,
-        "documentCount": 592
+        "mentions": 1533,
+        "documentCount": 593
       },
       "right": {
         "name": "Joseph Burroughs",
@@ -192463,8 +192703,8 @@
       "category": "person",
       "left": {
         "name": "Stephen Jones",
-        "mentions": 34,
-        "documentCount": 24
+        "mentions": 35,
+        "documentCount": 25
       },
       "right": {
         "name": "Stephen Lee Jones",
@@ -193471,8 +193711,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300566,
-        "documentCount": 41938
+        "mentions": 300578,
+        "documentCount": 41947
       },
       "right": {
         "name": "North American Space Agency",
@@ -193487,8 +193727,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300566,
-        "documentCount": 41938
+        "mentions": 300578,
+        "documentCount": 41947
       },
       "right": {
         "name": "National Aeronautics & Space Agency",
@@ -193535,8 +193775,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300566,
-        "documentCount": 41938
+        "mentions": 300578,
+        "documentCount": 41947
       },
       "right": {
         "name": "National Aeronautics and Space Agency",
