@@ -2493,6 +2493,9 @@ let crashMap, crashView, crashMapPromise;
 
 function loadCrashMap() {
   if (!crashMapPromise) {
+    fetch("data/crash-site-review/index.html", {method: "HEAD"}).then(response => {
+      $("#crashReview").hidden = !response.ok;
+    }).catch(() => {});
     crashMapPromise = Promise.all([
       fetch("data/crash-sites.json").then(response => {
         if (!response.ok) throw new Error(`Crash site reports unavailable (${response.status})`);
