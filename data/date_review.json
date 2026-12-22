@@ -1,20 +1,20 @@
 {
   "schema": "ufo-files-date-review/v2",
-  "generatedAt": "2026-12-20T18:54:11Z",
+  "generatedAt": "2026-12-22T04:04:27Z",
   "input": {
     "rootName": "machine-data",
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "b88136468b254983cf1f10936aa58d63b8a67e4d"
+    "revision": "53b5cb5330eeabb22a623e6e4c17fed148d22c40"
   },
-  "documentsWithCandidates": 59900,
+  "documentsWithCandidates": 59912,
   "recordShards": [
     {
       "path": "date-review/records-001.json",
-      "records": 21104,
-      "bytes": 83819551,
-      "version": "2201c420fd4a05b5c410020991723845753876d3611ece6258450157e8bb5d1a"
+      "records": 21112,
+      "bytes": 83824331,
+      "version": "69e757eea0311cf4cae0185cbc5c2585dcb6638d5e1761ecfadbb9d0c3953418"
     },
     {
       "path": "date-review/records-002.json",
@@ -48,9 +48,9 @@
     },
     {
       "path": "date-review/records-007.json",
-      "records": 34177,
-      "bytes": 68453684,
-      "version": "5b7a3951ae7ea96f72019569e2c02403881531c388b898ce76872d1280d978b2"
+      "records": 34181,
+      "bytes": 68456788,
+      "version": "c071fc46f1b8cdc3c583a7a029519311358748890163ae4ff729a1df98505d96"
     }
   ]
 }
