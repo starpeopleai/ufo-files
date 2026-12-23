@@ -1235,10 +1235,22 @@ function applyPreset(id) {
 }
 
 function renderTypeGrid() {
+  const selected = TYPES.find(type => type.id === state.config.type);
+  $("#currentGraph").textContent = selected.label;
   $("#typeGrid").innerHTML = TYPES.map(type => `
-    <button class="type-card ${state.config.type === type.id ? "active" : ""}" data-type="${type.id}">
+    <button class="type-card ${state.config.type === type.id ? "active" : ""}" data-type="${type.id}" aria-pressed="${state.config.type === type.id}" title="${type.scope}">
       <svg viewBox="0 0 31 20" fill="none" stroke="currentColor" stroke-width="1.5">${type.icon}</svg><span class="type-card-copy"><strong>${type.label}</strong><small>${type.scope}</small></span>
     </button>`).join("");
+  filterGraphs();
+}
+
+function filterGraphs() {
+  const query = $("#graphFilter").value.trim().toLowerCase();
+  const cards = $$("#typeGrid .type-card");
+  for (const card of cards) {
+    card.hidden = ![card.querySelector("strong").textContent, card.title].some(value => value.toLowerCase().includes(query));
+  }
+  $("#noGraphMatches").hidden = cards.some(card => !card.hidden);
 }
 
 function renderControls() {
@@ -1251,11 +1263,9 @@ function renderControls() {
       closeInspector();
       updateConfig("crashRegion", event.target.value);
     });
-    $$("[data-type]").forEach(node => node.addEventListener("click", () => setType(node.dataset.type)));
     return;
   }
   if (state.config.type === "whitepaper") {
-    $$('[data-type]').forEach(node => node.addEventListener("click", () => setType(node.dataset.type)));
     return;
   }
   const numericEntity = ["independentSourceFamilyCount", "epistemicAdjustedMentions", "contextAdjustedMentions", "mentions", "independentDocumentCount", "documentCount", "sourceCount", "inflationRate", "documentInflationRate", "classificationConfidence", "extractionConfidence"];
@@ -1644,7 +1654,6 @@ function renderControls() {
     persistHash();
     renderGraph();
   }));
-  $$('[data-type]').forEach(node => node.addEventListener("click", () => setType(node.dataset.type)));
   $("[data-preset-select]")?.addEventListener("change", event => {
     if (event.target.value) applyPreset(event.target.value);
   });
@@ -2164,11 +2173,17 @@ function drawAxes(svg, width, height, xKey, yKey, xExtent, yExtent, capped = {},
     const xPositions = xTicks.map((value, index) => typeof options.xPosition === "function"
       ? options.xPosition(value)
       : margin.left + index * (width - margin.left - margin.right) / Math.max(1, xTicks.length - 1));
-    const hideCrowdedFirstDateLabel = xPositions.length > 1 && xPositions[1] - xPositions[0] < 34;
+    // Reserve both edge labels before fitting intermediate years.
+    let previousRight = -Infinity;
+    const lastLeft = xPositions[xPositions.length - 1] - 28;
     xTicks.forEach((value, i) => {
       const x = xPositions[i];
       if (verticalGrid) svg.append(el("line", { x1: x, y1: margin.top, x2: x, y2: xGridBottom, class: "grid-line timeline-date-grid-line" }));
-      if (!(hideCrowdedFirstDateLabel && i === 0)) svg.append(el("text", { x, y: xAxisY + 18, "text-anchor": i === 0 ? "start" : i === xTicks.length - 1 ? "end" : "middle", class: "axis-label" }, new Date(value).getUTCFullYear()));
+      const last = i === xTicks.length - 1;
+      const left = i === 0 ? x : last ? lastLeft : x - 14;
+      if (!last && (left < previousRight + 6 || left + 34 > lastLeft)) return;
+      previousRight = left + 28;
+      svg.append(el("text", { x, y: xAxisY + 18, "text-anchor": i === 0 ? "start" : i === xTicks.length - 1 ? "end" : "middle", class: "axis-label" }, new Date(value).getUTCFullYear()));
     });
   }
   const xLabelY = Number.isFinite(options.xLabelY) ? options.xLabelY : height - 13;
@@ -2331,7 +2346,14 @@ function renderNetwork() {
     edgeGroup.append(line);
   });
   svg.append(edgeGroup);
-  nodes.forEach((node, index) => {
+  const networkLabels = state.config.labels === "top" ? pointLabelPlacements(
+    nodes,
+    node => positions.get(node.id), node => radii.get(node.id),
+    { left: networkCenterX - width / (2 * zoom), right: networkCenterX + width / (2 * zoom),
+      top: networkCenterY - height / (2 * zoom), bottom: networkCenterY + height / (2 * zoom) },
+    labelSize, 16, node => node.name.slice(0, 28)
+  ) : new Map();
+  nodes.forEach(node => {
     const point = positions.get(node.id);
     const radius = radii.get(node.id);
     const shade = scale(node[state.config.size], sizeExtent, [.18, .96]);
@@ -2349,12 +2371,13 @@ function renderNetwork() {
       (networkLines.get(node.id) || []).forEach(line => line.classList.remove("is-focused"));
     });
     svg.append(circle);
-    if (state.config.labels === "all" || (state.config.labels === "top" && index < 16)) {
+    const placement = networkLabels.get(node.id);
+    if (state.config.labels === "all" || placement) {
       const textAnchor = point.x < width * .2 ? "start" : point.x > width * .8 ? "end" : "middle";
       svg.append(el("text", {
-        x: point.x,
-        y: Math.min(height - 8, point.y + radius + labelSize),
-        "text-anchor": textAnchor,
+        x: placement?.x ?? point.x,
+        y: placement?.y ?? Math.min(height - 8, point.y + radius + labelSize),
+        "text-anchor": placement?.anchor ?? textAnchor,
         class: "chart-label node-label",
         style: `font-size:${labelSize}px`,
         "vector-effect": "non-scaling-stroke",
@@ -2447,6 +2470,13 @@ function renderScatter() {
     });
     svg.append(relationshipLayer);
   }
+  const scatterLabels = !categoricalX && state.config.labels === "top" ? pointLabelPlacements(
+    data, positionFor,
+    item => scale(item[state.config.size], sizeExtent, [4, 15]) +
+      (derivativeCoverageWarning(item) ? 6 : ["elevated", "high"].includes(item.inflationRisk) ? 3 : 0),
+    { left: margin.left, right: width - margin.right, top: margin.top, bottom: height - margin.bottom },
+    state.config.labelSize, 16, item => item.name.slice(0, 26)
+  ) : new Map();
   data.forEach((item, index) => {
     const { x, y } = positionFor(item);
     const radius = scale(item[state.config.size], sizeExtent, [4, 15]);
@@ -2481,7 +2511,10 @@ function renderScatter() {
       || (state.config.labels === "top" && (index < 10 || index % tickEvery === 0));
     if (categoricalX && showLabel) {
       svg.append(scatterPointLabel(item.name, x, y, radius, state.config.labelSize, height - 25, 20));
-    } else if (!categoricalX && showLabel) {
+    } else if (scatterLabels.has(item.id)) {
+      const placement = scatterLabels.get(item.id);
+      svg.append(el("text", { x: placement.x, y: placement.y, "text-anchor": placement.anchor, class: "chart-label node-label" }, placement.text));
+    } else if (!categoricalX && state.config.labels === "all") {
       svg.append(scatterPointLabel(item.name, x, y, radius, state.config.labelSize, height - margin.bottom + 18));
     }
   });
@@ -3435,19 +3468,24 @@ function timelineEventProvenance(item) {
   return candidate || reported && reviewed ? "mixed" : reported ? "reported" : "reviewed";
 }
 
-function timelineTopLabelPlacements(items, positionFor, radiusFor, bounds, labelSize, limit = 10, reserved = []) {
+function pointLabelPlacements(items, positionFor, radiusFor, bounds, labelSize, limit, textFor, reserved = []) {
   const placements = new Map();
   const occupied = [...reserved];
+  // Reserve every point even if its label is omitted. Only label high-ranked items.
+  const marks = items.map(item => ({ ...positionFor(item), radius: radiusFor(item) }));
+  const touchesMark = box => marks.some(({ x, y, radius }) =>
+    x + radius + 1 > box.left && x - radius - 1 < box.right &&
+    y + radius + 1 > box.top && y - radius - 1 < box.bottom);
   const padding = 6;
   const overlaps = box => occupied.some(other => !(
     box.right + padding < other.left || box.left - padding > other.right
     || box.bottom + padding < other.top || box.top - padding > other.bottom
   ));
-  for (const item of items) {
+  for (const item of items.slice(0, limit * 6)) {
     if (placements.size >= limit) break;
     const point = positionFor(item);
     const radius = radiusFor(item);
-    const text = item.title.slice(0, 22);
+    const text = textFor(item);
     const textWidth = Math.max(labelSize * 3, text.length * labelSize * .62);
     const textHeight = labelSize + 4;
     const gap = 5;
@@ -3462,12 +3500,16 @@ function timelineTopLabelPlacements(items, positionFor, radiusFor, bounds, label
       bottom: candidate.top + textHeight
     }));
     const placement = candidates.find(box => box.left >= bounds.left && box.right <= bounds.right
-      && box.top >= bounds.top && box.bottom <= bounds.bottom && !overlaps(box));
+      && box.top >= bounds.top && box.bottom <= bounds.bottom && !overlaps(box) && !touchesMark(box));
     if (!placement) continue;
     occupied.push(placement);
     placements.set(item.id, { ...placement, text });
   }
   return placements;
+}
+
+function timelineTopLabelPlacements(items, positionFor, radiusFor, bounds, labelSize, limit = 10, reserved = []) {
+  return pointLabelPlacements(items, positionFor, radiusFor, bounds, labelSize, limit, item => item.title.slice(0, 22), reserved);
 }
 
 function timelineHistoricalMarkerPlacements(xExtent, xRange, bounds, labelSize = 10, position = clampedScale) {
@@ -5152,8 +5194,8 @@ function renderSightingAngles() {
       const mark = field
         ? el("path", { d: `M${x} ${y-r}l${r} ${r}l${-r} ${r}l${-r} ${-r}z`, fill: "#111", class: "mark" })
         : scatterPointMark(x, y, entries.length, [1, peakCount], false, circleRadius);
-      mark.setAttribute("stroke", "none");
-      mark.setAttribute("stroke-width", "0");
+      mark.setAttribute("stroke", "#111");
+      mark.setAttribute("stroke-width", "1");
       mark.setAttribute("fill-opacity", scale(countFraction, [0, 1], [.55, .96]));
       mark.setAttribute("tabindex", "0");
       mark.setAttribute("role", "button");
@@ -6447,7 +6489,7 @@ function renderGraph() {
   if (state.config.type === "map") syncMapAnimationButton();
   $("#solarAnimationButton").hidden = state.config.type !== "solar" || state.config.solarScale === "sky";
   if (state.config.type === "solar") syncSolarAnimationButton();
-  $("#exportButton").textContent = "Export PDF";
+  if (!$("#exportButton").disabled) $("#exportLabel").textContent = "Export PDF";
   $("#graphSubtitle").textContent = state.config.type === "programs"
     ? `${state.programCatalog?.reviewedIntervalCount || 0} reviewed intervals · ${state.programCatalog?.reviewedEntityCount || 0} / ${state.programCatalog?.corpusProgramCount || 0} corpus candidates reviewed`
     : ["drugs", "technologies", "hotwords"].includes(state.config.type) ? `${formatNumber(state.topicCatalogs[state.config.type]?.counts.scannedDocuments || 0)} source documents`
@@ -7770,7 +7812,8 @@ async function exportCurrent() {
   if (!window.jspdf?.jsPDF || !window.svg2pdf) return toast("PDF export tools unavailable");
   button.disabled = true;
   button.setAttribute("aria-busy", "true");
-  button.textContent = "Building PDF…";
+  $("#exportLabel").textContent = "Building PDF…";
+  toast("Building PDF…");
   try {
     const exportedAt = new Date();
     const exportTitle = pdfExportTitle();
@@ -7791,7 +7834,7 @@ async function exportCurrent() {
   } finally {
     button.disabled = false;
     button.removeAttribute("aria-busy");
-    button.textContent = "Export PDF";
+    $("#exportLabel").textContent = "Export PDF";
   }
 }
 
@@ -8149,7 +8192,80 @@ $("#newDossier").addEventListener("click", () => {
   if (!confirm("Start a new local dossier? Export the current JSON first if you need a backup.")) return;
   state.dossier = emptyDossier(); state.dossierIsPublicReference = false; state.dossierImportMessage = ""; persistDossier(state.dossier, undefined, state.dossier.createdAt); renderDossier(); renderDossierCollector();
 });
-$("#controlsButton").addEventListener("click", event => setMobileControls(event.currentTarget.getAttribute("aria-expanded") !== "true"));
+const controlsButton = $("#controlsButton");
+const graphFilter = $("#graphFilter");
+const compactPanel = window.matchMedia("(max-width: 780px)");
+const disclosures = [$("#chartInfo"), $("#viewActions")];
+function closeDisclosure(panel) {
+  if (panel.contains(document.activeElement)) panel.querySelector("summary").focus();
+  panel.open = false;
+}
+function closeGraphPanel() {
+  setMobileControls(false);
+  controlsButton.focus({ preventScroll: true });
+}
+controlsButton.addEventListener("click", () => {
+  const open = controlsButton.getAttribute("aria-expanded") !== "true";
+  setMobileControls(open);
+  if (open && compactPanel.matches && state.selected) closeInspector();
+  if (open && document.activeElement === controlsButton && controlsButton.matches(":focus-visible")) {
+    $("#builderPanel .step-heading").focus();
+  }
+});
+graphFilter.addEventListener("input", filterGraphs);
+graphFilter.addEventListener("keydown", event => {
+  if (event.key === "Enter") {
+    const visible = $$("#typeGrid button:not([hidden])");
+    if (visible.length === 1) visible[0].click();
+    else visible[0]?.focus();
+  }
+});
+$("#typeGrid").addEventListener("click", async event => {
+  const card = event.target.closest("button[data-type]");
+  if (!card) return;
+  const type = card.dataset.type;
+  if (state.config.type !== type) await setType(type);
+  if (state.config.type !== type) return;
+  graphFilter.value = "";
+  filterGraphs();
+  if (compactPanel.matches) closeGraphPanel();
+  else if (document.activeElement === document.body || document.activeElement === graphFilter) {
+    $("#typeGrid .active")?.focus({ preventScroll: true });
+    $("#typeGrid .active")?.scrollIntoView({ block: "nearest" });
+  }
+});
+for (const panel of disclosures) {
+  panel.addEventListener("toggle", () => {
+    if (panel.open) disclosures.filter(other => other !== panel).forEach(closeDisclosure);
+  });
+}
+$("#viewActions").addEventListener("click", event => {
+  if (event.target.closest("button")) closeDisclosure($("#viewActions"));
+});
+document.querySelector(".stage").addEventListener("click", event => {
+  if (compactPanel.matches && controlsButton.getAttribute("aria-expanded") === "true") {
+    event.stopPropagation();
+    closeGraphPanel();
+  }
+}, true);
+document.addEventListener("click", event => {
+  for (const panel of disclosures) if (panel.open && !panel.contains(event.target)) closeDisclosure(panel);
+});
+document.addEventListener("focusin", event => {
+  for (const panel of disclosures) if (panel.open && !panel.contains(event.target)) panel.open = false;
+});
+document.addEventListener("keydown", event => {
+  if (event.key !== "Escape" || event.defaultPrevented || document.querySelector("dialog[open]")) return;
+  const panel = disclosures.find(item => item.open);
+  if (panel) closeDisclosure(panel);
+  else if (document.body.classList.contains("graph-fullscreen")) setGraphFullScreen(false);
+  else if (event.target === graphFilter && graphFilter.value) {
+    graphFilter.value = "";
+    filterGraphs();
+  } else if (controlsButton.getAttribute("aria-expanded") === "true") closeGraphPanel();
+  else return;
+  event.preventDefault();
+});
 $("#fullScreenButton").addEventListener("click", toggleGraphFullScreen);
 $("#mapAnimationButton").addEventListener("click", () => {
   const playing = window.ufoGlobe?.setPlaying(!window.ufoGlobe.autoRotate) || false;
@@ -8186,34 +8302,4 @@ window.addEventListener("ufo-map-select", event => {
 });
 window.addEventListener("resize", () => { clearTimeout(window.resizeTimer); window.resizeTimer = setTimeout(renderGraph, 120); });
 
-function showFirstVisitChartHint() {
-  const cookie = "ufo_chart_picker_seen";
-  try {
-    if (document.cookie.split(";").some(entry => entry.trim() === cookie + "=1")) return;
-  } catch { /* The hint also works with cookies disabled. */ }
-  const hint = $("#pickerHint"), picker = $("#controlsButton");
-  const listeners = new AbortController();
-  function dismiss() {
-    if (hint.contains(document.activeElement)) picker.focus();
-    hint.hidden = true;
-    picker.removeAttribute("aria-describedby");
-    listeners.abort();
-  }
-  hint.hidden = false;
-  picker.setAttribute("aria-describedby", "pickerHintText");
-  try {
-    document.cookie = cookie + "=1; Path=/; Max-Age=34560000; SameSite=Lax" + (location.protocol === "https:" ? "; Secure" : "");
-  } catch { /* Dismissal still applies for this page visit. */ }
-  const options = { signal: listeners.signal };
-  $("#dismissPickerHint").addEventListener("click", dismiss, options);
-  picker.addEventListener("click", dismiss, options);
-  document.addEventListener("pointerdown", event => {
-    if (!hint.contains(event.target)) dismiss();
-  }, options);
-  document.addEventListener("keydown", event => {
-    if (event.key === "Escape") dismiss();
-  }, options);
-}
-
-showFirstVisitChartHint();
 state.initialCatalogPromise = init();

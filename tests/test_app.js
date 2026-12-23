@@ -708,7 +708,7 @@ test("all view legend and metadata live beside fullscreen in the app header", ()
   const legendRule = styles.match(/\.legend \{([^}]+)\}/)?.[1] || "";
 
   assert.match(infoRule, /position:\s*relative/);
-  assert.match(html, /id="exportButton"[\s\S]*<details class="chart-info" id="chartInfo">[\s\S]*<\/details>\s*<button class="icon-button fullscreen-button"/);
+  assert.match(html, /<details class="chart-info" id="chartInfo">[\s\S]*<\/details>\s*<button class="icon-button fullscreen-button"/);
   assert.match(html, /<div class="chart-info-panel">[\s\S]*<div class="legend" id="legend"><\/div>[\s\S]*<footer class="stage-footer">[\s\S]*id="resultSummary"[\s\S]*id="policySummary"/);
   const header = html.match(/<header class="topbar">([\s\S]*?)<\/header>/)[1];
   for (const id of ["graphKicker", "headerRecordCount", "exportButton", "chartInfo", "fullScreenButton"]) assert.ok(header.includes(`id="${id}"`));
@@ -853,9 +853,11 @@ test("mobile layout gives the graph the viewport and opens controls from the hea
   const styles = fs.readFileSync("styles.css", "utf8");
   assert.match(html, /id="controlsButton"[^>]+aria-controls="builderPanel"[^>]+aria-expanded="false"/);
   assert.match(html, /class="builder-panel" id="builderPanel"/);
-  assert.match(styles, /\.app-shell\.controls-open \{ grid-template-columns: minmax\(0, 1fr\) minmax\(0, 4fr\)/);
+  assert.match(styles, /\.app-shell\.controls-open \{ grid-template-columns: clamp\(320px, 24vw, 376px\) minmax\(0, 1fr\)/);
   assert.match(styles, /body:not\(\.graph-fullscreen\) \.controls-open \.builder-panel \{ display: block; \}/);
 
+  assert.match(styles, /\.controls-open \.builder-panel \{ position: fixed;[^}]*width: min\(360px, 100%\)/);
+  assert.match(styles, /\.builder-panel \.type-grid \{ grid-template-columns: repeat\(2,minmax\(0,1fr\)\)/);
   const elements = { builderView: new FakeElement(), controlsButton: new FakeElement() };
   const document = { querySelector: selector => elements[selector.slice(1)], querySelectorAll: () => [] };
   const context = vm.createContext({ document, location: { hash: "" }, URLSearchParams });
@@ -917,7 +919,7 @@ test("full-screen control expands the shared graph stage and restores app chrome
   const html = fs.readFileSync("index.html", "utf8");
   const styles = fs.readFileSync("styles.css", "utf8");
   assert.match(html, /id="fullScreenButton"[^>]+aria-label="View full screen"[^>]+aria-pressed="false"/);
-  assert.match(html, /id="exportButton"[\s\S]*?<\/button>\s*<details class="chart-info" id="chartInfo">[\s\S]*?<\/details>\s*<button class="icon-button fullscreen-button" id="fullScreenButton"/);
+  assert.match(html, /<details class="chart-info" id="chartInfo">[\s\S]*?<\/details>\s*<button class="icon-button fullscreen-button" id="fullScreenButton"/);
   assert.match(styles, /body\.graph-fullscreen \.app-shell \{[^}]*height: 100dvh;[^}]*grid-template-columns: minmax\(0, 1fr\)/);
   assert.match(styles, /body\.graph-fullscreen \.chart-wrap \{[^}]*margin: 0;[^}]*border: 0;/);
   assert.match(styles, /body\.graph-fullscreen #chart \{[^}]*min-height: 0;/);
@@ -2496,6 +2498,19 @@ test("timeline quadrant guides cross the full-height mention-rank plot", () => {
   assert.match(styles, /\.timeline-date-baseline \{[^}]*stroke-width: 1\.5;/);
 });
 
+test("automatic point labels avoid adjacent nodes and stay inside the plot", () => {
+  const source = fs.readFileSync("app.js", "utf8").split("$$('.step-heading')")[0];
+  const context = vm.createContext({ location: { hash: "" }, URLSearchParams });
+  vm.runInContext(source, context);
+  const nodes = [{ id: "a", x: 90, y: 62 }, { id: "b", x: 90, y: 41 }];
+  const labels = context.pointLabelPlacements(nodes, node => node, () => 8,
+    { left: 0, right: 170, top: 0, bottom: 130 }, 12, 1, () => "Timeline");
+  assert.equal(labels.size, 1);
+  const label = labels.get("a");
+  assert.ok(label.top > 70 && label.bottom <= 130);
+  assert.ok(label.left >= 0 && label.right <= 170);
+});
+
 test("timeline top labels use non-overlapping alternate placements", () => {
   const context = vm.createContext({ location: { hash: "" }, URLSearchParams });
   const source = fs.readFileSync("app.js", "utf8").split("$$('.step-heading')")[0];
@@ -3599,7 +3614,7 @@ test("all graph types export a presentation PDF with UFO Files provenance", () =
   assert.equal(properties["Label size"], undefined, "presentation mechanics stay off the cover");
   assert.equal(properties["Moon transit"], undefined, "animation timing stays off the cover");
   assert.equal(Object.keys(properties).at(-1), "Entity categories");
-  assert.match(html, /id="exportButton">Export PDF<\/button>/);
+  assert.match(html, /id="viewActions"[\s\S]*id="saveButton"[\s\S]*id="shareButton"[\s\S]*id="exportButton"[\s\S]*id="exportLabel">Export PDF<\/span><\/button>/);
   assert.match(html, /vendor\/jspdf\.umd\.min\.js[\s\S]*vendor\/svg2pdf\.umd\.min\.js[\s\S]*vendor\/qrcode-generator\.js[\s\S]*app\.js/);
   assert.doesNotMatch(html, /html2canvas/i);
   assert.match(source, /const UFO_FILES_URL = "https:\/\/ufo-files\.app"/);
@@ -4247,7 +4262,7 @@ test("Signals renders a corpus-only logarithmic spectrum with evidence-backed pe
   assert.match(source, /"species", "signals", "coverage"/);
   const styles = fs.readFileSync("styles.css", "utf8");
   assert.match(styles, /\.signal-peak-line \{[^}]*stroke-width: 1;/);
-  assert.match(styles, /\.signal-peak-node \{[^}]*stroke-width: 2;/);
+  assert.match(styles, /\.signal-peak-node \{[^}]*stroke-width: 1;/);
   assert.match(styles, /\.signal-peak-node \{[^}]*fill: var\(--ink\);/);
 });
 
@@ -5152,7 +5167,7 @@ test("every view uses PDF export, including the embedded blood graph", () => {
   const exporter = source.slice(source.indexOf("async function exportCurrent()"), source.indexOf("function publicDossierPayloadFromHash()"));
   assert.doesNotMatch(exporter, /return export(?:TopicMentions|ClockTimes|BloodTypes|TriageQueue)/);
   assert.match(exporter, /await addPDFGraphPage\(pdf, exportedAt\)/);
-  assert.match(source, /\$\("#exportButton"\)\.textContent = "Export PDF"/);
+  assert.match(source, /\$\("#exportLabel"\)\.textContent = "Export PDF"/);
   assert.match(source, /\|\| \$\("#tableView \.blood-scatter"\)/);
   assert.match(source, /state\.config\.type === "triage"\) return drawPDFTriageQueue/);
 });
@@ -5379,7 +5394,7 @@ test("sighting panels share marker styling and scale to their own peaks", () => 
   const styles = panels.map(panel => panel.children.filter(node => node.attributes.role === "button")
     .map(({ attributes: a }) => [a.r, a.fill, a.stroke, a["fill-opacity"], a["stroke-width"], a.class]));
   assert.equal(styles[0].length, 3);
-  assert.ok(styles.flat().every(mark => mark[2] === "none" && mark[4] === "0"));
+  assert.ok(styles.flat().every(mark => mark[2] === "#111" && mark[4] === "1"));
   assert.deepEqual(styles[0], styles[1]);
   assert.ok(Number(styles[0][0][0]) > Number(styles[0][1][0]));
   assert.equal(Number(styles[0][1][0]), 4);

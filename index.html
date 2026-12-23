@@ -6,7 +6,7 @@
   <meta name="description" content="Build evidence-backed relationship graphs from the UFO Files archive.">
   <title>UFO Files — Star People</title>
   <link rel="icon" href="assets/brand/favicon.png?v=exception-1">
-  <link rel="stylesheet" href="styles.css?v=crash-map-3">
+  <link rel="stylesheet" href="styles.css?v=workspace-1">
 </head>
 <body>
   <header class="topbar">
@@ -17,27 +17,21 @@
       </div>
     </div>
     <div class="stage-tools">
-      <div class="picker-anchor">
-        <button class="icon-button controls-button" id="controlsButton" type="button" title="Show graph controls" aria-label="Show graph controls" aria-controls="builderPanel" aria-expanded="false">
-          <svg class="controls-open-icon" viewBox="0 0 20 20" aria-hidden="true">
-            <path d="M3 5h14M3 10h14M3 15h14M7 3v4M13 8v4M8 13v4"/>
-          </svg>
-          <svg class="controls-close-icon" viewBox="0 0 20 20" aria-hidden="true">
-            <path d="M4 4l12 12M16 4L4 16"/>
-          </svg>
-        </button>
-        <div class="picker-hint" id="pickerHint" role="note" hidden>
-          <span id="pickerHintText">Choose a chart here.</span>
-          <button type="button" id="dismissPickerHint" aria-label="Dismiss chart hint">×</button>
-        </div>
-      </div>
+      <button class="icon-button controls-button" id="controlsButton" type="button" title="Show graph controls" aria-label="Show graph controls" aria-controls="builderPanel" aria-expanded="false">
+        <svg class="controls-open-icon" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M3 5h14M3 10h14M3 15h14M7 3v4M13 8v4M8 13v4"/>
+        </svg>
+        <svg class="controls-close-icon" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M4 4l12 12M16 4L4 16"/>
+        </svg>
+        <span>Graphs</span>
+      </button>
       <a class="icon-button search-link" href="search.html" aria-label="Search transcripts" title="Search transcripts"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5"/><path d="m12.5 12.5 4 4"/></svg></a>
-      <button class="icon-button" id="resetZoom" title="Reset view" aria-label="Reset view" hidden>↺</button>
+      <button class="icon-button" id="resetZoom" title="Reset view" aria-label="Reset view" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 4v5h5M3.5 9a7 7 0 1 1 1 5"/></svg></button>
       <button class="button quiet" id="mapAnimationButton" type="button" aria-label="Play map animation" aria-pressed="false" hidden>Play</button>
       <button class="button quiet" id="solarAnimationButton" type="button" aria-label="Pause model rotation" aria-pressed="true" hidden>Pause</button>
-      <button class="button quiet" id="exportButton">Export PDF</button>
       <details class="chart-info" id="chartInfo">
-        <summary aria-label="View chart information" title="View chart information"><span aria-hidden="true">i</span></summary>
+        <summary aria-label="View chart information" title="View chart information"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.4"/><path d="M10 9v5m0-8v.4"/></svg></summary>
         <div class="chart-info-panel">
           <strong class="chart-info-title" id="graphTitle" contenteditable="true" spellcheck="false" aria-label="Custom view title">Event Sequence</strong>
           <p class="chart-detail" id="graphSubtitle"></p>
@@ -59,8 +53,18 @@
     </div>
     <div class="top-actions">
       <button class="button quiet" id="dossierButton" type="button" title="Case dossier"><svg class="dossier-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h6l2 2h8v9H2z"/></svg><span class="dossier-label">Case dossier</span> <span id="dossierCount">0</span></button>
-      <button class="button quiet" id="shareButton">Copy link</button>
-      <button class="button primary" id="saveButton">Save view</button>
+      <details class="view-actions" id="viewActions">
+        <summary aria-label="View actions" title="View actions">
+          <span>Actions</span>
+          <svg class="actions-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
+          <svg class="actions-dots" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h.1M10 10h.1M16 10h.1"/></svg>
+        </summary>
+        <div class="action-list" role="group" aria-label="View actions">
+          <button type="button" id="saveButton"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3h10v14l-5-3.5L5 17z"/></svg>Save view</button>
+          <button type="button" id="shareButton"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8 12 4-4m-5 0 3-3a3.6 3.6 0 1 1 5 5l-2 2m-6-4-2 2a3.6 3.6 0 1 0 5 5l3-3"/></svg>Copy link</button>
+          <button type="button" id="exportButton"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg><span id="exportLabel">Export PDF</span></button>
+        </div>
+      </details>
     </div>
   </header>
 
@@ -68,9 +72,11 @@
     <aside class="builder-panel" id="builderPanel" aria-label="Graph configuration">
       <section class="step open" data-step="1">
         <button class="step-heading" aria-expanded="true">
-          <span class="step-number">1</span><span><strong>Graph type</strong><small>How should the answer read?</small></span>
+          <span class="step-number">1</span><span><strong>Graph type</strong><small id="currentGraph">Timeline</small></span>
         </button>
         <div class="step-body">
+          <input type="search" id="graphFilter" class="text-input" placeholder="Find a graph…" aria-label="Find a graph" aria-controls="typeGrid" autocomplete="off">
+          <p id="noGraphMatches" role="status" hidden>No matching graphs. Try another name.</p>
           <div class="type-grid" id="typeGrid"></div>
         </div>
       </section>
@@ -196,7 +202,7 @@
   <script src="vendor/qrcode-generator.js" defer></script>
   <script src="whitepaper.js?v=chart-header-v1" defer></script>
   <script src="assets/field-evidence.js?v=2" defer></script>
-  <script src="app.js?v=packed-graph-1" defer></script>
+  <script src="app.js?v=workspace-1" defer></script>
   <script>
     window.addEventListener("error", event => {
       if (event.target?.id === "globeModule") {
