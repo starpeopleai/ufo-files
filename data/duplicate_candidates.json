@@ -5,11 +5,11 @@
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "53b5cb5330eeabb22a623e6e4c17fed148d22c40"
+    "revision": "6eebaf43b1600e21b9bea87f52688df813b58741"
   },
-  "count": 12214,
-  "totalCount": 12214,
-  "shownCount": 12214,
+  "count": 12221,
+  "totalCount": 12221,
+  "shownCount": 12221,
   "candidates": [
     {
       "category": "organization",
@@ -431,8 +431,8 @@
       "category": "organization",
       "left": {
         "name": "National Institute for Discovery Science",
-        "mentions": 625,
-        "documentCount": 407
+        "mentions": 628,
+        "documentCount": 410
       },
       "right": {
         "name": "National Institute for Discover Science",
@@ -1631,8 +1631,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Paterson Air Force Base",
@@ -1647,8 +1647,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Airforce Base",
@@ -1663,8 +1663,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wight-Patterson Air Force Base",
@@ -1679,8 +1679,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WrightPatterson Air Force Base",
@@ -2511,8 +2511,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Reconnaissance Office",
-        "mentions": 5083,
-        "documentCount": 1841
+        "mentions": 5090,
+        "documentCount": 1845
       },
       "right": {
         "name": "National Reconnaisance Office",
@@ -2527,8 +2527,8 @@
       "category": "organization",
       "left": {
         "name": "Senate Intelligence Committee",
-        "mentions": 392,
-        "documentCount": 221
+        "mentions": 399,
+        "documentCount": 224
       },
       "right": {
         "name": "Senate Intelligence Committeeâ",
@@ -2975,8 +2975,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligence Agency",
-        "mentions": 22848,
-        "documentCount": 9145
+        "mentions": 22885,
+        "documentCount": 9155
       },
       "right": {
         "name": "DEF-ENSE INTELLIGENCE AGENCY",
@@ -3023,8 +3023,8 @@
       "category": "organization",
       "left": {
         "name": "Senate Intelligence Committee",
-        "mentions": 392,
-        "documentCount": 221
+        "mentions": 399,
+        "documentCount": 224
       },
       "right": {
         "name": "Senate Intelligence Committe",
@@ -4319,8 +4319,8 @@
       "category": "government_agency",
       "left": {
         "name": "Bureau of Land Management",
-        "mentions": 259,
-        "documentCount": 111
+        "mentions": 260,
+        "documentCount": 112
       },
       "right": {
         "name": "Bureau of Land Managment",
@@ -5615,8 +5615,8 @@
       "category": "location",
       "left": {
         "name": "Malmstrom Air Force Base",
-        "mentions": 7854,
-        "documentCount": 706
+        "mentions": 7855,
+        "documentCount": 707
       },
       "right": {
         "name": "Malstrom Air Force Base",
@@ -5743,8 +5743,8 @@
       "category": "organization",
       "left": {
         "name": "Armed Services Committee",
-        "mentions": 699,
-        "documentCount": 320
+        "mentions": 703,
+        "documentCount": 324
       },
       "right": {
         "name": "Armed Service Committee",
@@ -6815,8 +6815,8 @@
       "category": "organization",
       "left": {
         "name": "University of Colorado",
-        "mentions": 2934,
-        "documentCount": 1595
+        "mentions": 2935,
+        "documentCount": 1596
       },
       "right": {
         "name": "University of Colorados",
@@ -6831,8 +6831,8 @@
       "category": "organization",
       "left": {
         "name": "University of Colorado",
-        "mentions": 2934,
-        "documentCount": 1595
+        "mentions": 2935,
+        "documentCount": 1596
       },
       "right": {
         "name": "The University of Colo-rado",
@@ -7007,8 +7007,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Committee",
-        "mentions": 323,
-        "documentCount": 188
+        "mentions": 325,
+        "documentCount": 189
       },
       "right": {
         "name": "Intelligence Committees",
@@ -7855,8 +7855,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15841,
-        "documentCount": 6177
+        "mentions": 15876,
+        "documentCount": 6190
       },
       "right": {
         "name": "Department of Denfense",
@@ -7871,8 +7871,8 @@
       "category": "location",
       "left": {
         "name": "Edwards Air Force Base",
-        "mentions": 3120,
-        "documentCount": 1440
+        "mentions": 3121,
+        "documentCount": 1441
       },
       "right": {
         "name": "Edward Air Force Base",
@@ -7887,8 +7887,8 @@
       "category": "location",
       "left": {
         "name": "Edwards Air Force Base",
-        "mentions": 3120,
-        "documentCount": 1440
+        "mentions": 3121,
+        "documentCount": 1441
       },
       "right": {
         "name": "Edwards Airforce Base",
@@ -7903,8 +7903,8 @@
       "category": "organization",
       "left": {
         "name": "University of Colorado",
-        "mentions": 2934,
-        "documentCount": 1595
+        "mentions": 2935,
+        "documentCount": 1596
       },
       "right": {
         "name": "University of Colorad",
@@ -8047,8 +8047,8 @@
       "category": "program",
       "left": {
         "name": "Operation Trojan Horse",
-        "mentions": 387,
-        "documentCount": 219
+        "mentions": 390,
+        "documentCount": 220
       },
       "right": {
         "name": "Operation Trojan Hors",
@@ -9167,8 +9167,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Advanced Research Projects Agency",
-        "mentions": 3917,
-        "documentCount": 1058
+        "mentions": 3919,
+        "documentCount": 1059
       },
       "right": {
         "name": "Defence Advanced Research Projects Agency",
@@ -9231,8 +9231,8 @@
       "category": "location",
       "left": {
         "name": "Nellis Air Force Base",
-        "mentions": 1026,
-        "documentCount": 618
+        "mentions": 1031,
+        "documentCount": 621
       },
       "right": {
         "name": "Nellis Airforce Base",
@@ -10575,8 +10575,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Advanced Research Projects Agency",
-        "mentions": 3917,
-        "documentCount": 1058
+        "mentions": 3919,
+        "documentCount": 1059
       },
       "right": {
         "name": "DEFENSE ADVANCE RESEARCH PROJECT AGENCY",
@@ -10975,8 +10975,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Geospatial-Intelligence Agency",
-        "mentions": 93,
-        "documentCount": 60
+        "mentions": 96,
+        "documentCount": 62
       },
       "right": {
         "name": "National Geospatial--lntelligence Agency",
@@ -11316,6 +11316,22 @@
       },
       "right": {
         "name": "Windridge Institute",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.974,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "government_agency",
+      "left": {
+        "name": "Office of the Undersecretary of Defense",
+        "mentions": 21,
+        "documentCount": 17
+      },
+      "right": {
+        "name": "Office of the Undersecretary of Defence",
         "mentions": 2,
         "documentCount": 2
       },
@@ -11964,6 +11980,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "Professor Farrell of the Mount Gennings",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Professor Farrell of the Mount Jennings",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.974,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "book",
       "left": {
         "name": "The Sun and the Serpent",
@@ -12239,8 +12271,8 @@
       "category": "organization",
       "left": {
         "name": "Brookings Institute",
-        "mentions": 202,
-        "documentCount": 153
+        "mentions": 203,
+        "documentCount": 154
       },
       "right": {
         "name": "Brooking Institute",
@@ -13903,8 +13935,8 @@
       "category": "book",
       "left": {
         "name": "The Day After Roswell",
-        "mentions": 453,
-        "documentCount": 293
+        "mentions": 454,
+        "documentCount": 294
       },
       "right": {
         "name": "The Day After Roswel l",
@@ -14015,8 +14047,8 @@
       "category": "person",
       "left": {
         "name": "Christopher Sharp",
-        "mentions": 133,
-        "documentCount": 46
+        "mentions": 134,
+        "documentCount": 47
       },
       "right": {
         "name": "Christopher Sharpe",
@@ -16143,8 +16175,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12392,
-        "documentCount": 4407
+        "mentions": 12394,
+        "documentCount": 4409
       },
       "right": {
         "name": "Stanton Friedmans",
@@ -16159,8 +16191,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12392,
-        "documentCount": 4407
+        "mentions": 12394,
+        "documentCount": 4409
       },
       "right": {
         "name": "Stanton Friedmann",
@@ -16175,8 +16207,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12392,
-        "documentCount": 4407
+        "mentions": 12394,
+        "documentCount": 4409
       },
       "right": {
         "name": "Stanton Friendman",
@@ -16223,8 +16255,8 @@
       "category": "person",
       "left": {
         "name": "Steven Spielberg",
-        "mentions": 1965,
-        "documentCount": 1213
+        "mentions": 1967,
+        "documentCount": 1214
       },
       "right": {
         "name": "Steven Spielbergs",
@@ -16383,8 +16415,8 @@
       "category": "person",
       "left": {
         "name": "Steven Spielberg",
-        "mentions": 1965,
-        "documentCount": 1213
+        "mentions": 1967,
+        "documentCount": 1214
       },
       "right": {
         "name": "Steven Spielbergâ",
@@ -20047,8 +20079,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50372,
-        "documentCount": 12979
+        "mentions": 50375,
+        "documentCount": 12982
       },
       "right": {
         "name": "FEDERAL BUREAU GF INVESTIGATION",
@@ -20063,8 +20095,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50372,
-        "documentCount": 12979
+        "mentions": 50375,
+        "documentCount": 12982
       },
       "right": {
         "name": "Federal Bureau of Inveatigation",
@@ -20079,8 +20111,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50372,
-        "documentCount": 12979
+        "mentions": 50375,
+        "documentCount": 12982
       },
       "right": {
         "name": "Federal Bureau of Investization",
@@ -20095,8 +20127,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50372,
-        "documentCount": 12979
+        "mentions": 50375,
+        "documentCount": 12982
       },
       "right": {
         "name": "FEDERAL BUREAU Of TINESTIGATION",
@@ -20111,8 +20143,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50372,
-        "documentCount": 12979
+        "mentions": 50375,
+        "documentCount": 12982
       },
       "right": {
         "name": "Federal Bureau of Investlgation",
@@ -20127,8 +20159,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50372,
-        "documentCount": 12979
+        "mentions": 50375,
+        "documentCount": 12982
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATIDN",
@@ -20143,8 +20175,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50372,
-        "documentCount": 12979
+        "mentions": 50375,
+        "documentCount": 12982
       },
       "right": {
         "name": "Federal Bureau of Investigetion",
@@ -20159,8 +20191,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12392,
-        "documentCount": 4407
+        "mentions": 12394,
+        "documentCount": 4409
       },
       "right": {
         "name": "Stanton Friedma",
@@ -20175,8 +20207,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRICHT-PATTERSON AIR FORCE BASE",
@@ -20191,8 +20223,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Fatterson Air Force Base",
@@ -20207,8 +20239,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Petterson Air Force Base",
@@ -20223,8 +20255,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Pattergon Air Force Base",
@@ -20239,8 +20271,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Air Torce Base",
@@ -20255,8 +20287,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Weight-Patterson Air Force Base",
@@ -20271,8 +20303,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Air Foroe Base",
@@ -20287,8 +20319,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patteraon Air Force Base",
@@ -20303,8 +20335,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRIGHT-PATTERSON AIR FORCS BASE",
@@ -20319,8 +20351,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Pattereon Air Force Base",
@@ -20335,8 +20367,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Pattercon Air Force Base",
@@ -20351,8 +20383,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Aix Force Base",
@@ -20367,8 +20399,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wrighü-Patterson Air Force Base",
@@ -20383,8 +20415,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wrigat-Patterson Air Force Base",
@@ -20399,8 +20431,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRIGHT-PATTERBON AIR FORCE BASE",
@@ -20415,8 +20447,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Air Jorce Base",
@@ -20431,8 +20463,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRIGHT-PATTERSON AIR FOPCE BASE",
@@ -20447,8 +20479,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRIGHT PATTIRSON AIR FORCE BASE",
@@ -20463,8 +20495,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Pattermon Air Force Base",
@@ -20479,8 +20511,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Afr Force Base",
@@ -20495,8 +20527,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Air Forco Base",
@@ -20511,8 +20543,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Pattarson Air Force Base",
@@ -20527,8 +20559,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Atr Force Base",
@@ -20543,8 +20575,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Batterson Air Force Base",
@@ -20559,8 +20591,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRIGHT-PITTERSON AIR FORCE BASE",
@@ -20575,8 +20607,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRIGHT-PATTERSON AIR FOACE BASE",
@@ -20591,8 +20623,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Air Farce Base",
@@ -20607,8 +20639,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRIGHT PATThRSON AIR FORCE BASE",
@@ -20623,8 +20655,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRIGHT-PATTERRON AIR FORCE BASE",
@@ -20639,8 +20671,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRIGHT-PATTERJON AIR FORCE BASE",
@@ -20655,8 +20687,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRIGHT-PATTERSON AIK FORCE BASE",
@@ -20671,8 +20703,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Air Forge Base",
@@ -20687,8 +20719,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-ratterson Air Force Base",
@@ -20703,8 +20735,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WHIGHT-PATTERSON AIR FORCE BASE",
@@ -20719,8 +20751,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "WRISHT-PATTERSON AIR FORCE BASE",
@@ -26847,8 +26879,8 @@
       "category": "person",
       "left": {
         "name": "Kenneth Arnold",
-        "mentions": 8409,
-        "documentCount": 3028
+        "mentions": 8422,
+        "documentCount": 3030
       },
       "right": {
         "name": "Kenneth Arnolds",
@@ -26863,8 +26895,8 @@
       "category": "person",
       "left": {
         "name": "Robert Hastings",
-        "mentions": 7574,
-        "documentCount": 958
+        "mentions": 7576,
+        "documentCount": 960
       },
       "right": {
         "name": "Robert Hasting",
@@ -26879,8 +26911,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques Vallees",
@@ -26895,8 +26927,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques Valllee's",
@@ -26911,8 +26943,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adamskis",
@@ -26927,8 +26959,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adamskiâ",
@@ -26943,8 +26975,8 @@
       "category": "person",
       "left": {
         "name": "Jeremy Corbell",
-        "mentions": 5346,
-        "documentCount": 1228
+        "mentions": 5374,
+        "documentCount": 1250
       },
       "right": {
         "name": "Jeremy Corbells",
@@ -26964,8 +26996,8 @@
       },
       "right": {
         "name": "Jeremy Corbell",
-        "mentions": 5346,
-        "documentCount": 1228
+        "mentions": 5374,
+        "documentCount": 1250
       },
       "similarity": 0.966,
       "reason": "similar name",
@@ -26975,8 +27007,8 @@
       "category": "person",
       "left": {
         "name": "Robert Bigelow",
-        "mentions": 3528,
-        "documentCount": 1596
+        "mentions": 3543,
+        "documentCount": 1603
       },
       "right": {
         "name": "Robert Bigelowâ",
@@ -27119,8 +27151,8 @@
       "category": "program",
       "left": {
         "name": "Project Grudge",
-        "mentions": 1106,
-        "documentCount": 575
+        "mentions": 1109,
+        "documentCount": 576
       },
       "right": {
         "name": "Project Grundge",
@@ -27135,8 +27167,8 @@
       "category": "program",
       "left": {
         "name": "Project Grudge",
-        "mentions": 1106,
-        "documentCount": 575
+        "mentions": 1109,
+        "documentCount": 576
       },
       "right": {
         "name": "Project Grudges",
@@ -27375,8 +27407,8 @@
       "category": "organization",
       "left": {
         "name": "Rice University",
-        "mentions": 386,
-        "documentCount": 259
+        "mentions": 388,
+        "documentCount": 260
       },
       "right": {
         "name": "Ric University",
@@ -27630,14 +27662,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Albert Bonniers",
-        "mentions": 187,
-        "documentCount": 8
+        "name": "James Gilliland",
+        "mentions": 192,
+        "documentCount": 123
       },
       "right": {
-        "name": "Albert Bonnier",
-        "mentions": 7,
-        "documentCount": 4
+        "name": "James Gilliand",
+        "mentions": 3,
+        "documentCount": 3
       },
       "similarity": 0.966,
       "reason": "similar name",
@@ -27646,14 +27678,14 @@
     {
       "category": "person",
       "left": {
-        "name": "James Gilliland",
-        "mentions": 191,
-        "documentCount": 122
+        "name": "Albert Bonniers",
+        "mentions": 187,
+        "documentCount": 8
       },
       "right": {
-        "name": "James Gilliand",
-        "mentions": 3,
-        "documentCount": 3
+        "name": "Albert Bonnier",
+        "mentions": 7,
+        "documentCount": 4
       },
       "similarity": 0.966,
       "reason": "similar name",
@@ -32703,8 +32735,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108156,
-        "documentCount": 24020
+        "mentions": 108184,
+        "documentCount": 24031
       },
       "right": {
         "name": "CENTRAL INTELLICENCE AGENCY",
@@ -32719,8 +32751,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108156,
-        "documentCount": 24020
+        "mentions": 108184,
+        "documentCount": 24031
       },
       "right": {
         "name": "The Central IAtelligence Agency",
@@ -32735,8 +32767,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108156,
-        "documentCount": 24020
+        "mentions": 108184,
+        "documentCount": 24031
       },
       "right": {
         "name": "Centrai Intelligence Agency",
@@ -32751,8 +32783,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108156,
-        "documentCount": 24020
+        "mentions": 108184,
+        "documentCount": 24031
       },
       "right": {
         "name": "CENTRAL INTELLIGZNCE AGENCY",
@@ -32767,8 +32799,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108156,
-        "documentCount": 24020
+        "mentions": 108184,
+        "documentCount": 24031
       },
       "right": {
         "name": "Contral Intelligence Agency",
@@ -32831,8 +32863,8 @@
       "category": "person",
       "left": {
         "name": "Kenneth Arnold",
-        "mentions": 8409,
-        "documentCount": 3028
+        "mentions": 8422,
+        "documentCount": 3030
       },
       "right": {
         "name": "Kenneth Arnol",
@@ -32847,8 +32879,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques Valle",
@@ -32863,8 +32895,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques Valee",
@@ -32879,8 +32911,8 @@
       "category": "person",
       "left": {
         "name": "Edgar Mitchell",
-        "mentions": 5614,
-        "documentCount": 2367
+        "mentions": 5616,
+        "documentCount": 2369
       },
       "right": {
         "name": "Edgar Mitchel",
@@ -32895,8 +32927,8 @@
       "category": "person",
       "left": {
         "name": "Edgar Mitchell",
-        "mentions": 5614,
-        "documentCount": 2367
+        "mentions": 5616,
+        "documentCount": 2369
       },
       "right": {
         "name": "Edgar Michell",
@@ -32911,8 +32943,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adamsk",
@@ -32927,8 +32959,8 @@
       "category": "person",
       "left": {
         "name": "Jeremy Corbell",
-        "mentions": 5346,
-        "documentCount": 1228
+        "mentions": 5374,
+        "documentCount": 1250
       },
       "right": {
         "name": "Jeremy Corbel",
@@ -32943,8 +32975,8 @@
       "category": "person",
       "left": {
         "name": "Jeremy Corbell",
-        "mentions": 5346,
-        "documentCount": 1228
+        "mentions": 5374,
+        "documentCount": 1250
       },
       "right": {
         "name": "Jeremy Cobell",
@@ -32959,8 +32991,8 @@
       "category": "person",
       "left": {
         "name": "Richard Dolan",
-        "mentions": 5286,
-        "documentCount": 2201
+        "mentions": 5289,
+        "documentCount": 2203
       },
       "right": {
         "name": "Richard Dolans",
@@ -33023,8 +33055,8 @@
       "category": "person",
       "left": {
         "name": "Robert Bigelow",
-        "mentions": 3528,
-        "documentCount": 1596
+        "mentions": 3543,
+        "documentCount": 1603
       },
       "right": {
         "name": "Robert Biglow",
@@ -33039,8 +33071,8 @@
       "category": "person",
       "left": {
         "name": "Ronald Reagan",
-        "mentions": 3509,
-        "documentCount": 1813
+        "mentions": 3512,
+        "documentCount": 1815
       },
       "right": {
         "name": "Ronald Reagans",
@@ -33103,8 +33135,8 @@
       "category": "person",
       "left": {
         "name": "Gordon Cooper",
-        "mentions": 2650,
-        "documentCount": 1060
+        "mentions": 2651,
+        "documentCount": 1061
       },
       "right": {
         "name": "Gordon Coopers",
@@ -33423,8 +33455,8 @@
       "category": "program",
       "left": {
         "name": "Project Grudge",
-        "mentions": 1106,
-        "documentCount": 575
+        "mentions": 1109,
+        "documentCount": 576
       },
       "right": {
         "name": "Project GRUDG",
@@ -33439,8 +33471,8 @@
       "category": "program",
       "left": {
         "name": "Project Grudge",
-        "mentions": 1106,
-        "documentCount": 575
+        "mentions": 1109,
+        "documentCount": 576
       },
       "right": {
         "name": "Project Grude",
@@ -33870,14 +33902,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Peter Gersten",
-        "mentions": 680,
-        "documentCount": 352
+        "name": "Jeremy Korbel",
+        "mentions": 683,
+        "documentCount": 466
       },
       "right": {
-        "name": "Peter Gerstein",
-        "mentions": 7,
-        "documentCount": 5
+        "name": "Jeremy Korbell",
+        "mentions": 4,
+        "documentCount": 4
       },
       "similarity": 0.963,
       "reason": "similar name",
@@ -33886,14 +33918,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Jeremy Korbel",
-        "mentions": 679,
-        "documentCount": 463
+        "name": "Peter Gersten",
+        "mentions": 680,
+        "documentCount": 352
       },
       "right": {
-        "name": "Jeremy Korbell",
-        "mentions": 4,
-        "documentCount": 4
+        "name": "Peter Gerstein",
+        "mentions": 7,
+        "documentCount": 5
       },
       "similarity": 0.963,
       "reason": "similar name",
@@ -33919,8 +33951,8 @@
       "category": "organization",
       "left": {
         "name": "Stanford Research Institute",
-        "mentions": 673,
-        "documentCount": 489
+        "mentions": 674,
+        "documentCount": 490
       },
       "right": {
         "name": "STANFORD HESEARCH INSTITUTE",
@@ -33935,8 +33967,8 @@
       "category": "organization",
       "left": {
         "name": "Stanford Research Institute",
-        "mentions": 673,
-        "documentCount": 489
+        "mentions": 674,
+        "documentCount": 490
       },
       "right": {
         "name": "STANFORD RESEARDH INSTITUTE",
@@ -34127,8 +34159,8 @@
       "category": "person",
       "left": {
         "name": "Kelly Johnson",
-        "mentions": 473,
-        "documentCount": 201
+        "mentions": 474,
+        "documentCount": 202
       },
       "right": {
         "name": "Kelly Johnston",
@@ -34271,8 +34303,8 @@
       "category": "program",
       "left": {
         "name": "Project Saucer",
-        "mentions": 383,
-        "documentCount": 190
+        "mentions": 384,
+        "documentCount": 191
       },
       "right": {
         "name": "Project Sauce",
@@ -34415,8 +34447,8 @@
       "category": "person",
       "left": {
         "name": "Brandon Fugal",
-        "mentions": 259,
-        "documentCount": 99
+        "mentions": 260,
+        "documentCount": 100
       },
       "right": {
         "name": "Brandon Frugal",
@@ -34943,8 +34975,8 @@
       "category": "person",
       "left": {
         "name": "John Ratcliffe",
-        "mentions": 86,
-        "documentCount": 37
+        "mentions": 87,
+        "documentCount": 38
       },
       "right": {
         "name": "John Ratcliff",
@@ -35436,6 +35468,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "location",
+      "left": {
+        "name": "Bald Mountain",
+        "mentions": 89,
+        "documentCount": 58
+      },
+      "right": {
+        "name": "Baldy Mountain",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.963,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Jacques Valle",
@@ -35446,22 +35494,6 @@
         "name": "Jacques Valles",
         "mentions": 9,
         "documentCount": 6
-      },
-      "similarity": 0.963,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "location",
-      "left": {
-        "name": "Bald Mountain",
-        "mentions": 88,
-        "documentCount": 57
-      },
-      "right": {
-        "name": "Baldy Mountain",
-        "mentions": 2,
-        "documentCount": 2
       },
       "similarity": 0.963,
       "reason": "similar name",
@@ -35935,8 +35967,8 @@
       "category": "person",
       "left": {
         "name": "Richard Haynes",
-        "mentions": 49,
-        "documentCount": 43
+        "mentions": 50,
+        "documentCount": 44
       },
       "right": {
         "name": "Richard Hayes",
@@ -36044,6 +36076,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "person",
+      "left": {
+        "name": "Richard Hynes",
+        "mentions": 5,
+        "documentCount": 5
+      },
+      "right": {
+        "name": "Richard Haynes",
+        "mentions": 50,
+        "documentCount": 44
+      },
+      "similarity": 0.963,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Mount Clements",
@@ -36070,22 +36118,6 @@
         "name": "Robert Shafer",
         "mentions": 27,
         "documentCount": 23
-      },
-      "similarity": 0.963,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Richard Hynes",
-        "mentions": 5,
-        "documentCount": 5
-      },
-      "right": {
-        "name": "Richard Haynes",
-        "mentions": 49,
-        "documentCount": 43
       },
       "similarity": 0.963,
       "reason": "similar name",
@@ -41534,14 +41566,14 @@
     {
       "category": "government_agency",
       "left": {
-        "name": "Department of Public Safety",
-        "mentions": 156,
-        "documentCount": 58
+        "name": "Department of the Interior",
+        "mentions": 164,
+        "documentCount": 92
       },
       "right": {
-        "name": "DEPARTMENT OF PUBLIC SAFE",
-        "mentions": 9,
-        "documentCount": 5
+        "name": "DEPARTMENT CF THE INTERIOR",
+        "mentions": 2,
+        "documentCount": 2
       },
       "similarity": 0.962,
       "reason": "similar name",
@@ -41550,14 +41582,14 @@
     {
       "category": "government_agency",
       "left": {
-        "name": "Department of the Interior",
-        "mentions": 163,
-        "documentCount": 91
+        "name": "Department of Public Safety",
+        "mentions": 156,
+        "documentCount": 58
       },
       "right": {
-        "name": "DEPARTMENT CF THE INTERIOR",
-        "mentions": 2,
-        "documentCount": 2
+        "name": "DEPARTMENT OF PUBLIC SAFE",
+        "mentions": 9,
+        "documentCount": 5
       },
       "similarity": 0.962,
       "reason": "similar name",
@@ -42687,8 +42719,8 @@
       "category": "person",
       "left": {
         "name": "George Knapp",
-        "mentions": 6868,
-        "documentCount": 2414
+        "mentions": 6927,
+        "documentCount": 2441
       },
       "right": {
         "name": "George Knapps",
@@ -42703,8 +42735,8 @@
       "category": "person",
       "left": {
         "name": "George Knapp",
-        "mentions": 6868,
-        "documentCount": 2414
+        "mentions": 6927,
+        "documentCount": 2441
       },
       "right": {
         "name": "George Knappâ",
@@ -42719,8 +42751,8 @@
       "category": "person",
       "left": {
         "name": "Donald Trump",
-        "mentions": 5285,
-        "documentCount": 2130
+        "mentions": 5286,
+        "documentCount": 2131
       },
       "right": {
         "name": "Donald Trumpâ",
@@ -42751,8 +42783,8 @@
       "category": "person",
       "left": {
         "name": "Ronald Reagan",
-        "mentions": 3509,
-        "documentCount": 1813
+        "mentions": 3512,
+        "documentCount": 1815
       },
       "right": {
         "name": "Ronald Regan",
@@ -42799,8 +42831,8 @@
       "category": "person",
       "left": {
         "name": "Gordon Cooper",
-        "mentions": 2650,
-        "documentCount": 1060
+        "mentions": 2651,
+        "documentCount": 1061
       },
       "right": {
         "name": "Gordon Coope",
@@ -42959,8 +42991,8 @@
       "category": "location",
       "left": {
         "name": "Mount Rainier",
-        "mentions": 1896,
-        "documentCount": 1101
+        "mentions": 1897,
+        "documentCount": 1102
       },
       "right": {
         "name": "Mount Rainie",
@@ -43071,8 +43103,8 @@
       "category": "person",
       "left": {
         "name": "Chris Mellon",
-        "mentions": 1576,
-        "documentCount": 770
+        "mentions": 1577,
+        "documentCount": 771
       },
       "right": {
         "name": "Chris Mellons",
@@ -43550,13 +43582,13 @@
     {
       "category": "person",
       "left": {
-        "name": "Steven Schiff",
+        "name": "Harry Truman",
         "mentions": 547,
-        "documentCount": 308
+        "documentCount": 400
       },
       "right": {
-        "name": "Steven Shiff",
-        "mentions": 3,
+        "name": "Harry Trumans",
+        "mentions": 4,
         "documentCount": 3
       },
       "similarity": 0.96,
@@ -43566,13 +43598,13 @@
     {
       "category": "person",
       "left": {
-        "name": "Harry Truman",
-        "mentions": 546,
-        "documentCount": 399
+        "name": "Steven Schiff",
+        "mentions": 547,
+        "documentCount": 308
       },
       "right": {
-        "name": "Harry Trumans",
-        "mentions": 4,
+        "name": "Steven Shiff",
+        "mentions": 3,
         "documentCount": 3
       },
       "similarity": 0.96,
@@ -43884,6 +43916,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "person",
+      "left": {
+        "name": "David Fravor",
+        "mentions": 379,
+        "documentCount": 85
+      },
+      "right": {
+        "name": "David Fravors",
+        "mentions": 4,
+        "documentCount": 2
+      },
+      "similarity": 0.96,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Lake Titicaca",
@@ -43893,22 +43941,6 @@
       "right": {
         "name": "Lake Titicac",
         "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.96,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "David Fravor",
-        "mentions": 376,
-        "documentCount": 82
-      },
-      "right": {
-        "name": "David Fravors",
-        "mentions": 4,
         "documentCount": 2
       },
       "similarity": 0.96,
@@ -43935,8 +43967,8 @@
       "category": "book",
       "left": {
         "name": "Missing Time",
-        "mentions": 343,
-        "documentCount": 286
+        "mentions": 345,
+        "documentCount": 288
       },
       "right": {
         "name": "The Missing Times",
@@ -43951,8 +43983,8 @@
       "category": "book",
       "left": {
         "name": "Missing Time",
-        "mentions": 343,
-        "documentCount": 286
+        "mentions": 345,
+        "documentCount": 288
       },
       "right": {
         "name": "M issing Time",
@@ -47294,6 +47326,22 @@
     {
       "category": "person",
       "left": {
+        "name": "John Sanford",
+        "mentions": 19,
+        "documentCount": 19
+      },
+      "right": {
+        "name": "John Stanford",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.96,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Paul Mahaffy",
         "mentions": 17,
         "documentCount": 13
@@ -47366,22 +47414,6 @@
         "name": "David Talbott",
         "mentions": 17,
         "documentCount": 11
-      },
-      "similarity": 0.96,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "John Sanford",
-        "mentions": 18,
-        "documentCount": 18
-      },
-      "right": {
-        "name": "John Stanford",
-        "mentions": 3,
-        "documentCount": 3
       },
       "similarity": 0.96,
       "reason": "similar name",
@@ -51663,8 +51695,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Security Agency",
-        "mentions": 14793,
-        "documentCount": 5232
+        "mentions": 14795,
+        "documentCount": 5234
       },
       "right": {
         "name": "National Secu-ity Agency",
@@ -51679,8 +51711,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Security Agency",
-        "mentions": 14793,
-        "documentCount": 5232
+        "mentions": 14795,
+        "documentCount": 5234
       },
       "right": {
         "name": "National Sccurity Agency",
@@ -51695,8 +51727,8 @@
       "category": "location",
       "left": {
         "name": "Malmstrom Air Force Base",
-        "mentions": 7854,
-        "documentCount": 706
+        "mentions": 7855,
+        "documentCount": 707
       },
       "right": {
         "name": "Maelstrom Air Force Base",
@@ -51711,8 +51743,8 @@
       "category": "location",
       "left": {
         "name": "Malmstrom Air Force Base",
-        "mentions": 7854,
-        "documentCount": 706
+        "mentions": 7855,
+        "documentCount": 707
       },
       "right": {
         "name": "Maumstrom Air Force Base",
@@ -51727,8 +51759,8 @@
       "category": "location",
       "left": {
         "name": "Malmstrom Air Force Base",
-        "mentions": 7854,
-        "documentCount": 706
+        "mentions": 7855,
+        "documentCount": 707
       },
       "right": {
         "name": "Maltstrom Air Force Base",
@@ -51743,8 +51775,8 @@
       "category": "location",
       "left": {
         "name": "Malmstrom Air Force Base",
-        "mentions": 7854,
-        "documentCount": 706
+        "mentions": 7855,
+        "documentCount": 707
       },
       "right": {
         "name": "Malvstrom Air Force Base",
@@ -54063,8 +54095,8 @@
       "category": "person",
       "left": {
         "name": "David Grusch",
-        "mentions": 10656,
-        "documentCount": 598
+        "mentions": 10831,
+        "documentCount": 611
       },
       "right": {
         "name": "David Gruch",
@@ -54175,8 +54207,8 @@
       "category": "person",
       "left": {
         "name": "Robert Salas",
-        "mentions": 4654,
-        "documentCount": 803
+        "mentions": 4655,
+        "documentCount": 804
       },
       "right": {
         "name": "Robert Sala",
@@ -54303,8 +54335,8 @@
       "category": "person",
       "left": {
         "name": "David Jacobs",
-        "mentions": 2100,
-        "documentCount": 1117
+        "mentions": 2101,
+        "documentCount": 1118
       },
       "right": {
         "name": "David Jacob",
@@ -54463,8 +54495,8 @@
       "category": "person",
       "left": {
         "name": "Chris Mellon",
-        "mentions": 1576,
-        "documentCount": 770
+        "mentions": 1577,
+        "documentCount": 771
       },
       "right": {
         "name": "Chris Melon",
@@ -54623,8 +54655,8 @@
       "category": "program",
       "left": {
         "name": "Project Sign",
-        "mentions": 1369,
-        "documentCount": 575
+        "mentions": 1376,
+        "documentCount": 576
       },
       "right": {
         "name": "Project Sig",
@@ -54876,6 +54908,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "person",
+      "left": {
+        "name": "Bill Cooper",
+        "mentions": 804,
+        "documentCount": 358
+      },
+      "right": {
+        "name": "Bill Coopers",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "similarity": 0.957,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "King Island",
@@ -54886,22 +54934,6 @@
         "name": "Kings Island",
         "mentions": 17,
         "documentCount": 12
-      },
-      "similarity": 0.957,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Bill Cooper",
-        "mentions": 798,
-        "documentCount": 357
-      },
-      "right": {
-        "name": "Bill Coopers",
-        "mentions": 4,
-        "documentCount": 4
       },
       "similarity": 0.957,
       "reason": "similar name",
@@ -55231,8 +55263,8 @@
       "category": "person",
       "left": {
         "name": "David Fravor",
-        "mentions": 376,
-        "documentCount": 82
+        "mentions": 379,
+        "documentCount": 85
       },
       "right": {
         "name": "David Favor",
@@ -55295,8 +55327,8 @@
       "category": "person",
       "left": {
         "name": "Mike Rogers",
-        "mentions": 341,
-        "documentCount": 153
+        "mentions": 342,
+        "documentCount": 154
       },
       "right": {
         "name": "Mike Rodgers",
@@ -55918,14 +55950,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Thomas Kuhn",
-        "mentions": 155,
-        "documentCount": 122
+        "name": "Chris Sharp",
+        "mentions": 175,
+        "documentCount": 64
       },
       "right": {
-        "name": "Thomas Kuhns",
-        "mentions": 21,
-        "documentCount": 21
+        "name": "Chris Sharpe",
+        "mentions": 4,
+        "documentCount": 4
       },
       "similarity": 0.957,
       "reason": "similar name",
@@ -55934,14 +55966,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Chris Sharp",
-        "mentions": 171,
-        "documentCount": 61
+        "name": "Thomas Kuhn",
+        "mentions": 155,
+        "documentCount": 122
       },
       "right": {
-        "name": "Chris Sharpe",
-        "mentions": 4,
-        "documentCount": 4
+        "name": "Thomas Kuhns",
+        "mentions": 21,
+        "documentCount": 21
       },
       "similarity": 0.957,
       "reason": "similar name",
@@ -64639,8 +64671,8 @@
       "category": "location",
       "left": {
         "name": "Edwards Air Force Base",
-        "mentions": 3120,
-        "documentCount": 1440
+        "mentions": 3121,
+        "documentCount": 1441
       },
       "right": {
         "name": "Edgards Air Force Base",
@@ -64655,8 +64687,8 @@
       "category": "organization",
       "left": {
         "name": "University of Colorado",
-        "mentions": 2934,
-        "documentCount": 1595
+        "mentions": 2935,
+        "documentCount": 1596
       },
       "right": {
         "name": "University of Colorndo",
@@ -64671,8 +64703,8 @@
       "category": "organization",
       "left": {
         "name": "University of Colorado",
-        "mentions": 2934,
-        "documentCount": 1595
+        "mentions": 2935,
+        "documentCount": 1596
       },
       "right": {
         "name": "University of Colorade",
@@ -64687,8 +64719,8 @@
       "category": "organization",
       "left": {
         "name": "University of Colorado",
-        "mentions": 2934,
-        "documentCount": 1595
+        "mentions": 2935,
+        "documentCount": 1596
       },
       "right": {
         "name": "University of Colarado",
@@ -64703,8 +64735,8 @@
       "category": "organization",
       "left": {
         "name": "University of Colorado",
-        "mentions": 2934,
-        "documentCount": 1595
+        "mentions": 2935,
+        "documentCount": 1596
       },
       "right": {
         "name": "University of Colerado",
@@ -64719,8 +64751,8 @@
       "category": "organization",
       "left": {
         "name": "University of Colorado",
-        "mentions": 2934,
-        "documentCount": 1595
+        "mentions": 2935,
+        "documentCount": 1596
       },
       "right": {
         "name": "University of Coloraao",
@@ -65007,8 +65039,8 @@
       "category": "program",
       "left": {
         "name": "Operation Trojan Horse",
-        "mentions": 387,
-        "documentCount": 219
+        "mentions": 390,
+        "documentCount": 220
       },
       "right": {
         "name": "Operation Troian Horse",
@@ -65023,8 +65055,8 @@
       "category": "program",
       "left": {
         "name": "Operation Trojan Horse",
-        "mentions": 387,
-        "documentCount": 219
+        "mentions": 390,
+        "documentCount": 220
       },
       "right": {
         "name": "Operation Trojan Borse",
@@ -67791,8 +67823,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Advanced Research Projects Agency",
-        "mentions": 3917,
-        "documentCount": 1058
+        "mentions": 3919,
+        "documentCount": 1059
       },
       "right": {
         "name": "Defense Advanced Research and Projects Agency",
@@ -67807,8 +67839,8 @@
       "category": "organization",
       "left": {
         "name": "Under Secretary of Defense for Intelligence",
-        "mentions": 211,
-        "documentCount": 101
+        "mentions": 212,
+        "documentCount": 102
       },
       "right": {
         "name": "Undersecretary for Defense for Intelligence",
@@ -67967,8 +67999,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15841,
-        "documentCount": 6177
+        "mentions": 15876,
+        "documentCount": 6190
       },
       "right": {
         "name": "Department of De-ense",
@@ -67983,8 +68015,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15841,
-        "documentCount": 6177
+        "mentions": 15876,
+        "documentCount": 6190
       },
       "right": {
         "name": "Department of Derense",
@@ -67999,8 +68031,8 @@
       "category": "organization",
       "left": {
         "name": "University of Colorado",
-        "mentions": 2934,
-        "documentCount": 1595
+        "mentions": 2935,
+        "documentCount": 1596
       },
       "right": {
         "name": "University of Colora",
@@ -68351,8 +68383,8 @@
       "category": "program",
       "left": {
         "name": "Operation Trojan Horse",
-        "mentions": 387,
-        "documentCount": 219
+        "mentions": 390,
+        "documentCount": 220
       },
       "right": {
         "name": "Operation Trojan Hor",
@@ -70478,6 +70510,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "Senate and House Intelligence Committees",
+        "mentions": 3,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Senate and the House Intelligence Committees",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.952,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "Intellitence Division",
         "mentions": 3,
         "documentCount": 2
@@ -70975,8 +71023,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50372,
-        "documentCount": 12979
+        "mentions": 50375,
+        "documentCount": 12982
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGAnON",
@@ -70991,8 +71039,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Mr Force Base",
@@ -71007,8 +71055,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wrightratterson Air Force Base",
@@ -71023,8 +71071,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Write-Patterson Air Force Base",
@@ -71039,8 +71087,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright Faterson Air Force Base",
@@ -71087,8 +71135,8 @@
       "category": "organization",
       "left": {
         "name": "Senate Intelligence Committee",
-        "mentions": 392,
-        "documentCount": 221
+        "mentions": 399,
+        "documentCount": 224
       },
       "right": {
         "name": "Senate Intelligence Committee do",
@@ -71215,8 +71263,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Geospatial-Intelligence Agency",
-        "mentions": 93,
-        "documentCount": 60
+        "mentions": 96,
+        "documentCount": 62
       },
       "right": {
         "name": "NGA National Geospatial-Intelligence Agency",
@@ -75071,8 +75119,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15841,
-        "documentCount": 6177
+        "mentions": 15876,
+        "documentCount": 6190
       },
       "right": {
         "name": "Department of Defen",
@@ -75087,8 +75135,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Energy",
-        "mentions": 9608,
-        "documentCount": 4140
+        "mentions": 9617,
+        "documentCount": 4142
       },
       "right": {
         "name": "Department of Engery",
@@ -75119,8 +75167,8 @@
       "category": "organization",
       "left": {
         "name": "Defense Intelligence",
-        "mentions": 1379,
-        "documentCount": 702
+        "mentions": 1380,
+        "documentCount": 703
       },
       "right": {
         "name": "Defonse Intelligence",
@@ -75164,27 +75212,11 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
-      "category": "organization",
-      "left": {
-        "name": "Committee for the Scientific Investigation",
-        "mentions": 663,
-        "documentCount": 304
-      },
-      "right": {
-        "name": "Committee for the Scientific Investiga",
-        "mentions": 8,
-        "documentCount": 8
-      },
-      "similarity": 0.95,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
       "category": "location",
       "left": {
         "name": "Eglin Air Force Base",
-        "mentions": 667,
-        "documentCount": 375
+        "mentions": 670,
+        "documentCount": 376
       },
       "right": {
         "name": "Eg-in Air Force Base",
@@ -75199,8 +75231,8 @@
       "category": "location",
       "left": {
         "name": "Eglin Air Force Base",
-        "mentions": 667,
-        "documentCount": 375
+        "mentions": 670,
+        "documentCount": 376
       },
       "right": {
         "name": "Eglia Air Force Base",
@@ -75215,13 +75247,29 @@
       "category": "location",
       "left": {
         "name": "Eglin Air Force Base",
-        "mentions": 667,
-        "documentCount": 375
+        "mentions": 670,
+        "documentCount": 376
       },
       "right": {
         "name": "Eglin Air Porce Base",
         "mentions": 2,
         "documentCount": 2
+      },
+      "similarity": 0.95,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
+        "name": "Committee for the Scientific Investigation",
+        "mentions": 663,
+        "documentCount": 304
+      },
+      "right": {
+        "name": "Committee for the Scientific Investiga",
+        "mentions": 8,
+        "documentCount": 8
       },
       "similarity": 0.95,
       "reason": "similar name",
@@ -77327,8 +77375,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50372,
-        "documentCount": 12979
+        "mentions": 50375,
+        "documentCount": 12982
       },
       "right": {
         "name": "FEDERAL BUREAU INVESTIGATION",
@@ -77420,14 +77468,14 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
-      "category": "government_agency",
+      "category": "organization",
       "left": {
-        "name": "Department of National Defense",
-        "mentions": 107,
-        "documentCount": 94
+        "name": "House Intelligence Committee",
+        "mentions": 108,
+        "documentCount": 68
       },
       "right": {
-        "name": "Department of National Defenr",
+        "name": "House Intelligence Subcommittee",
         "mentions": 3,
         "documentCount": 3
       },
@@ -77436,14 +77484,14 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
-      "category": "organization",
+      "category": "government_agency",
       "left": {
-        "name": "House Intelligence Committee",
-        "mentions": 106,
-        "documentCount": 66
+        "name": "Department of National Defense",
+        "mentions": 107,
+        "documentCount": 94
       },
       "right": {
-        "name": "House Intelligence Subcommittee",
+        "name": "Department of National Defenr",
         "mentions": 3,
         "documentCount": 3
       },
@@ -78351,8 +78399,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Energy",
-        "mentions": 9608,
-        "documentCount": 4140
+        "mentions": 9617,
+        "documentCount": 4142
       },
       "right": {
         "name": "Department of Ener",
@@ -78495,8 +78543,8 @@
       "category": "government_agency",
       "left": {
         "name": "Intelligence Agency",
-        "mentions": 905,
-        "documentCount": 687
+        "mentions": 906,
+        "documentCount": 688
       },
       "right": {
         "name": "I-telligence Agency",
@@ -78511,8 +78559,8 @@
       "category": "government_agency",
       "left": {
         "name": "Intelligence Agency",
-        "mentions": 905,
-        "documentCount": 687
+        "mentions": 906,
+        "documentCount": 688
       },
       "right": {
         "name": "Intclligence Agency",
@@ -78559,8 +78607,8 @@
       "category": "location",
       "left": {
         "name": "Hill Air Force Base",
-        "mentions": 837,
-        "documentCount": 341
+        "mentions": 838,
+        "documentCount": 342
       },
       "right": {
         "name": "HilI Air Force Base",
@@ -78575,8 +78623,8 @@
       "category": "organization",
       "left": {
         "name": "Stanford Research Institute",
-        "mentions": 673,
-        "documentCount": 489
+        "mentions": 674,
+        "documentCount": 490
       },
       "right": {
         "name": "Stanford Research Institute SR",
@@ -78591,8 +78639,8 @@
       "category": "organization",
       "left": {
         "name": "National Institute for Discovery Science",
-        "mentions": 625,
-        "documentCount": 407
+        "mentions": 628,
+        "documentCount": 410
       },
       "right": {
         "name": "National Institute for Discovery Sci",
@@ -82063,8 +82111,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of the Interior",
-        "mentions": 163,
-        "documentCount": 91
+        "mentions": 164,
+        "documentCount": 92
       },
       "right": {
         "name": "DEPARTMENT OF THE INTERIOR Il",
@@ -82927,8 +82975,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Navy",
-        "mentions": 8538,
-        "documentCount": 3318
+        "mentions": 8543,
+        "documentCount": 3322
       },
       "right": {
         "name": "Uniteo States Navy",
@@ -83071,8 +83119,8 @@
       "category": "person",
       "left": {
         "name": "Christopher Mellon",
-        "mentions": 750,
-        "documentCount": 288
+        "mentions": 751,
+        "documentCount": 289
       },
       "right": {
         "name": "Christopher Meloni",
@@ -86143,8 +86191,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligence Agency",
-        "mentions": 22848,
-        "documentCount": 9145
+        "mentions": 22885,
+        "documentCount": 9155
       },
       "right": {
         "name": "Defense Intelligent Agency",
@@ -97007,8 +97055,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12392,
-        "documentCount": 4407
+        "mentions": 12394,
+        "documentCount": 4409
       },
       "right": {
         "name": "Stanton Freidman",
@@ -97023,8 +97071,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12392,
-        "documentCount": 4407
+        "mentions": 12394,
+        "documentCount": 4409
       },
       "right": {
         "name": "Stanton Freedman",
@@ -97039,8 +97087,8 @@
       "category": "person",
       "left": {
         "name": "Steven Spielberg",
-        "mentions": 1965,
-        "documentCount": 1213
+        "mentions": 1967,
+        "documentCount": 1214
       },
       "right": {
         "name": "Steven Speilberg",
@@ -97055,8 +97103,8 @@
       "category": "person",
       "left": {
         "name": "Steven Spielberg",
-        "mentions": 1965,
-        "documentCount": 1213
+        "mentions": 1967,
+        "documentCount": 1214
       },
       "right": {
         "name": "Steven Spielburg",
@@ -97151,8 +97199,8 @@
       "category": "organization",
       "left": {
         "name": "Condon Committee",
-        "mentions": 1214,
-        "documentCount": 609
+        "mentions": 1218,
+        "documentCount": 611
       },
       "right": {
         "name": "Condom Committee",
@@ -105420,6 +105468,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "government_agency",
+      "left": {
+        "name": "Office of the Undersecretary for Defense",
+        "mentions": 5,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "Office of the Undersecretary of Defence",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.937,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "organization",
       "left": {
         "name": "ASSISTANT CHIEF OF STAFF INTELLIGENCE HDQS",
@@ -105487,8 +105551,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Security Agency",
-        "mentions": 14793,
-        "documentCount": 5232
+        "mentions": 14795,
+        "documentCount": 5234
       },
       "right": {
         "name": "NatiOnal Secunty Agency's",
@@ -105503,8 +105567,8 @@
       "category": "location",
       "left": {
         "name": "Malmstrom Air Force Base",
-        "mentions": 7854,
-        "documentCount": 706
+        "mentions": 7855,
+        "documentCount": 707
       },
       "right": {
         "name": "Momstrom Air Force Base",
@@ -105615,8 +105679,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Committee",
-        "mentions": 323,
-        "documentCount": 188
+        "mentions": 325,
+        "documentCount": 189
       },
       "right": {
         "name": "Intelligence Subcommittee",
@@ -105631,8 +105695,8 @@
       "category": "government_agency",
       "left": {
         "name": "Bureau of Land Management",
-        "mentions": 259,
-        "documentCount": 111
+        "mentions": 260,
+        "documentCount": 112
       },
       "right": {
         "name": "Bureau Land Management",
@@ -105711,8 +105775,8 @@
       "category": "organization",
       "left": {
         "name": "House Select Committee",
-        "mentions": 140,
-        "documentCount": 76
+        "mentions": 141,
+        "documentCount": 77
       },
       "right": {
         "name": "House Selection Committee",
@@ -107919,8 +107983,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50372,
-        "documentCount": 12979
+        "mentions": 50375,
+        "documentCount": 12982
       },
       "right": {
         "name": "FEDERAL BUREAU OF IRVESTIGATIOR",
@@ -107935,8 +107999,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright Patterson Air Porco Base",
@@ -107951,8 +108015,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Pattereon Air Porce Base",
@@ -107967,8 +108031,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Fattorson Air Force Base",
@@ -107983,8 +108047,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Fattergon Air Force Base",
@@ -107999,8 +108063,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Pattorcon Air Force Base",
@@ -108015,8 +108079,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patsarson Air Force Base",
@@ -108031,8 +108095,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Patterson Air Foros Base",
@@ -108047,8 +108111,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Wright-Pattercon Air Porce Base",
@@ -108095,8 +108159,8 @@
       "category": "organization",
       "left": {
         "name": "National Institute for Discovery Science",
-        "mentions": 625,
-        "documentCount": 407
+        "mentions": 628,
+        "documentCount": 410
       },
       "right": {
         "name": "National Institute Discovery Sciences",
@@ -120351,8 +120415,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50372,
-        "documentCount": 12979
+        "mentions": 50375,
+        "documentCount": 12982
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATE",
@@ -120367,8 +120431,8 @@
       "category": "person",
       "left": {
         "name": "Stanton Friedman",
-        "mentions": 12392,
-        "documentCount": 4407
+        "mentions": 12394,
+        "documentCount": 4409
       },
       "right": {
         "name": "Stanton Friedm",
@@ -120383,8 +120447,8 @@
       "category": "location",
       "left": {
         "name": "Wright-Patterson Air Force Base",
-        "mentions": 5837,
-        "documentCount": 4295
+        "mentions": 5842,
+        "documentCount": 4298
       },
       "right": {
         "name": "Write Patterson Airforce Base",
@@ -120399,8 +120463,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adamskiin",
@@ -121167,8 +121231,8 @@
       "category": "program",
       "left": {
         "name": "Project Saucer",
-        "mentions": 383,
-        "documentCount": 190
+        "mentions": 384,
+        "documentCount": 191
       },
       "right": {
         "name": "Project Saucer-a",
@@ -121439,8 +121503,8 @@
       "category": "program",
       "left": {
         "name": "Project Twinkle",
-        "mentions": 268,
-        "documentCount": 142
+        "mentions": 271,
+        "documentCount": 143
       },
       "right": {
         "name": "PROJECT TWlNKLE",
@@ -121871,8 +121935,8 @@
       "category": "person",
       "left": {
         "name": "Gordon Williams",
-        "mentions": 119,
-        "documentCount": 75
+        "mentions": 120,
+        "documentCount": 76
       },
       "right": {
         "name": "General Cordon Williams",
@@ -125798,6 +125862,22 @@
         "name": "Hollonan Air Force Base",
         "mentions": 11,
         "documentCount": 10
+      },
+      "similarity": 0.933,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
+        "name": "Christopher Fox",
+        "mentions": 5,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "Christopher Fix",
+        "mentions": 11,
+        "documentCount": 11
       },
       "similarity": 0.933,
       "reason": "similar name",
@@ -132780,6 +132860,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "government_agency",
+      "left": {
+        "name": "Office of the Undersecretary of Defence",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Office Of The Secretary Of Defence",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.932,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Andrews AFB and Washington National Airport",
@@ -132815,8 +132911,8 @@
       "category": "organization",
       "left": {
         "name": "Stanford Research Institute",
-        "mentions": 673,
-        "documentCount": 489
+        "mentions": 674,
+        "documentCount": 490
       },
       "right": {
         "name": "SRI Stanford Research Institute",
@@ -132831,8 +132927,8 @@
       "category": "organization",
       "left": {
         "name": "Stanford Research Institute",
-        "mentions": 673,
-        "documentCount": 489
+        "mentions": 674,
+        "documentCount": 490
       },
       "right": {
         "name": "Stanford Research Institute Hal",
@@ -132847,8 +132943,8 @@
       "category": "organization",
       "left": {
         "name": "National Institutes of Health",
-        "mentions": 319,
-        "documentCount": 236
+        "mentions": 320,
+        "documentCount": 237
       },
       "right": {
         "name": "National Institute for Health",
@@ -134287,8 +134383,8 @@
       "category": "location",
       "left": {
         "name": "Loring Air Force Base",
-        "mentions": 90,
-        "documentCount": 62
+        "mentions": 91,
+        "documentCount": 63
       },
       "right": {
         "name": "Lauring Air Force Base",
@@ -137199,8 +137295,8 @@
       "category": "person",
       "left": {
         "name": "Kenneth Arnold",
-        "mentions": 8409,
-        "documentCount": 3028
+        "mentions": 8422,
+        "documentCount": 3030
       },
       "right": {
         "name": "Kenneth Ahnold",
@@ -137215,8 +137311,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques Valley",
@@ -137231,8 +137327,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques Valles",
@@ -137247,8 +137343,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques Vailee",
@@ -137263,8 +137359,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques Vallec",
@@ -137279,8 +137375,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques Vallet",
@@ -137295,8 +137391,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques VALLtE",
@@ -137311,8 +137407,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adamsky",
@@ -137327,8 +137423,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adamskl",
@@ -137343,8 +137439,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adamaki",
@@ -137359,8 +137455,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adomski",
@@ -137375,8 +137471,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adaaski",
@@ -137391,8 +137487,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adnmski",
@@ -137407,8 +137503,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adameki",
@@ -137423,8 +137519,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adamksi",
@@ -137439,8 +137535,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adamskj",
@@ -137455,8 +137551,8 @@
       "category": "person",
       "left": {
         "name": "Jeremy Corbell",
-        "mentions": 5346,
-        "documentCount": 1228
+        "mentions": 5374,
+        "documentCount": 1250
       },
       "right": {
         "name": "Jeremy Cordell",
@@ -137471,8 +137567,8 @@
       "category": "person",
       "left": {
         "name": "Jeremy Corbell",
-        "mentions": 5346,
-        "documentCount": 1228
+        "mentions": 5374,
+        "documentCount": 1250
       },
       "right": {
         "name": "Jeremy Cornell",
@@ -137567,8 +137663,8 @@
       "category": "person",
       "left": {
         "name": "Robert Bigelow",
-        "mentions": 3528,
-        "documentCount": 1596
+        "mentions": 3543,
+        "documentCount": 1603
       },
       "right": {
         "name": "Robert Bigalow",
@@ -137759,8 +137855,8 @@
       "category": "program",
       "left": {
         "name": "Project Grudge",
-        "mentions": 1106,
-        "documentCount": 575
+        "mentions": 1109,
+        "documentCount": 576
       },
       "right": {
         "name": "Project Grudre",
@@ -137775,8 +137871,8 @@
       "category": "program",
       "left": {
         "name": "Project Grudge",
-        "mentions": 1106,
-        "documentCount": 575
+        "mentions": 1109,
+        "documentCount": 576
       },
       "right": {
         "name": "Project Grunge",
@@ -137791,8 +137887,8 @@
       "category": "program",
       "left": {
         "name": "Project Grudge",
-        "mentions": 1106,
-        "documentCount": 575
+        "mentions": 1109,
+        "documentCount": 576
       },
       "right": {
         "name": "PROJECT CRUDGE",
@@ -137876,8 +137972,8 @@
       },
       "right": {
         "name": "Richard Haynes",
-        "mentions": 49,
-        "documentCount": 43
+        "mentions": 50,
+        "documentCount": 44
       },
       "similarity": 0.929,
       "reason": "similar name",
@@ -138236,6 +138332,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "person",
+      "left": {
+        "name": "Paul Stonehill",
+        "mentions": 357,
+        "documentCount": 180
+      },
+      "right": {
+        "name": "Paul Stonehlll",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.929,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Wallops Island",
@@ -138246,22 +138358,6 @@
         "name": "Wallups Island",
         "mentions": 7,
         "documentCount": 7
-      },
-      "similarity": 0.929,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Paul Stonehill",
-        "mentions": 356,
-        "documentCount": 179
-      },
-      "right": {
-        "name": "Paul Stonehlll",
-        "mentions": 3,
-        "documentCount": 3
       },
       "similarity": 0.929,
       "reason": "similar name",
@@ -138527,8 +138623,8 @@
       "category": "person",
       "left": {
         "name": "James Gilliland",
-        "mentions": 191,
-        "documentCount": 122
+        "mentions": 192,
+        "documentCount": 123
       },
       "right": {
         "name": "James Gillian",
@@ -138623,8 +138719,8 @@
       "category": "person",
       "left": {
         "name": "Donald Hoffman",
-        "mentions": 206,
-        "documentCount": 116
+        "mentions": 207,
+        "documentCount": 117
       },
       "right": {
         "name": "Donald Hofmann",
@@ -139278,6 +139374,22 @@
     {
       "category": "person",
       "left": {
+        "name": "John Ratcliffe",
+        "mentions": 87,
+        "documentCount": 38
+      },
+      "right": {
+        "name": "John Radcliffe",
+        "mentions": 19,
+        "documentCount": 12
+      },
+      "similarity": 0.929,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Robert Roussel",
         "mentions": 101,
         "documentCount": 63
@@ -139321,22 +139433,6 @@
       },
       "similarity": 0.929,
       "reason": "similar person name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "John Ratcliffe",
-        "mentions": 86,
-        "documentCount": 37
-      },
-      "right": {
-        "name": "John Radcliffe",
-        "mentions": 19,
-        "documentCount": 12
-      },
-      "similarity": 0.929,
-      "reason": "similar name",
       "aliasFile": "data/entity_aliases.json"
     },
     {
@@ -149823,8 +149919,8 @@
       "category": "organization",
       "left": {
         "name": "University of Colorado",
-        "mentions": 2934,
-        "documentCount": 1595
+        "mentions": 2935,
+        "documentCount": 1596
       },
       "right": {
         "name": "University of Color",
@@ -149839,8 +149935,8 @@
       "category": "organization",
       "left": {
         "name": "University of Colorado",
-        "mentions": 2934,
-        "documentCount": 1595
+        "mentions": 2935,
+        "documentCount": 1596
       },
       "right": {
         "name": "University Colorado",
@@ -149903,8 +149999,8 @@
       "category": "organization",
       "left": {
         "name": "Intelligence Community",
-        "mentions": 1379,
-        "documentCount": 394
+        "mentions": 1382,
+        "documentCount": 397
       },
       "right": {
         "name": "Intelligence Commun",
@@ -149935,8 +150031,8 @@
       "category": "government_agency",
       "left": {
         "name": "Intelligence Agency",
-        "mentions": 905,
-        "documentCount": 687
+        "mentions": 906,
+        "documentCount": 688
       },
       "right": {
         "name": "Intelligence Agency do",
@@ -149951,8 +150047,8 @@
       "category": "location",
       "left": {
         "name": "Hill Air Force Base",
-        "mentions": 837,
-        "documentCount": 341
+        "mentions": 838,
+        "documentCount": 342
       },
       "right": {
         "name": "Hacdill Air Force Base",
@@ -149983,8 +150079,8 @@
       "category": "organization",
       "left": {
         "name": "National Institute for Discovery Science",
-        "mentions": 625,
-        "documentCount": 407
+        "mentions": 628,
+        "documentCount": 410
       },
       "right": {
         "name": "National Institute of Discovery of Science",
@@ -150180,8 +150276,8 @@
       },
       "right": {
         "name": "Michael Schellenberg",
-        "mentions": 6,
-        "documentCount": 6
+        "mentions": 7,
+        "documentCount": 7
       },
       "similarity": 0.927,
       "reason": "similar name",
@@ -152319,8 +152415,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Agriculture",
-        "mentions": 785,
-        "documentCount": 139
+        "mentions": 786,
+        "documentCount": 140
       },
       "right": {
         "name": "Department of the Agriculture",
@@ -157454,6 +157550,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "Dr. Jeffrey Kripal of Rice University",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Dr. Jeffrey Kripal and Rice University",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.925,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "Jensen of Brigham Young University",
         "mentions": 2,
         "documentCount": 2
@@ -157551,8 +157663,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15841,
-        "documentCount": 6177
+        "mentions": 15876,
+        "documentCount": 6190
       },
       "right": {
         "name": "Department of Defe",
@@ -157567,8 +157679,8 @@
       "category": "person",
       "left": {
         "name": "Kenneth Arnold",
-        "mentions": 8409,
-        "documentCount": 3028
+        "mentions": 8422,
+        "documentCount": 3030
       },
       "right": {
         "name": "Kenneth Arno",
@@ -157583,8 +157695,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques Vall",
@@ -157599,8 +157711,8 @@
       "category": "person",
       "left": {
         "name": "Jacques Vallee",
-        "mentions": 5866,
-        "documentCount": 2591
+        "mentions": 5869,
+        "documentCount": 2594
       },
       "right": {
         "name": "Jacques Vale",
@@ -157615,8 +157727,8 @@
       "category": "person",
       "left": {
         "name": "George Adamski",
-        "mentions": 5439,
-        "documentCount": 2421
+        "mentions": 5440,
+        "documentCount": 2422
       },
       "right": {
         "name": "George Adams",
@@ -157647,8 +157759,8 @@
       "category": "person",
       "left": {
         "name": "Ronald Reagan",
-        "mentions": 3509,
-        "documentCount": 1813
+        "mentions": 3512,
+        "documentCount": 1815
       },
       "right": {
         "name": "Ronald Reagen",
@@ -157823,8 +157935,8 @@
       "category": "person",
       "left": {
         "name": "David Jacobs",
-        "mentions": 2100,
-        "documentCount": 1117
+        "mentions": 2101,
+        "documentCount": 1118
       },
       "right": {
         "name": "David Jacobson",
@@ -157839,8 +157951,8 @@
       "category": "person",
       "left": {
         "name": "David Jacobs",
-        "mentions": 2100,
-        "documentCount": 1117
+        "mentions": 2101,
+        "documentCount": 1118
       },
       "right": {
         "name": "David Jacobsen",
@@ -157887,8 +157999,8 @@
       "category": "location",
       "left": {
         "name": "Mount Rainier",
-        "mentions": 1896,
-        "documentCount": 1101
+        "mentions": 1897,
+        "documentCount": 1102
       },
       "right": {
         "name": "Mount Raini e",
@@ -157903,8 +158015,8 @@
       "category": "location",
       "left": {
         "name": "Mount Rainier",
-        "mentions": 1896,
-        "documentCount": 1101
+        "mentions": 1897,
+        "documentCount": 1102
       },
       "right": {
         "name": "Mount Raicier",
@@ -158047,8 +158159,8 @@
       "category": "program",
       "left": {
         "name": "Project Sign",
-        "mentions": 1369,
-        "documentCount": 575
+        "mentions": 1376,
+        "documentCount": 576
       },
       "right": {
         "name": "Project Signed",
@@ -158159,8 +158271,8 @@
       "category": "program",
       "left": {
         "name": "Project Grudge",
-        "mentions": 1106,
-        "documentCount": 575
+        "mentions": 1109,
+        "documentCount": 576
       },
       "right": {
         "name": "Project Grud",
@@ -158351,8 +158463,8 @@
       "category": "organization",
       "left": {
         "name": "Armed Services Committee",
-        "mentions": 699,
-        "documentCount": 320
+        "mentions": 703,
+        "documentCount": 324
       },
       "right": {
         "name": "Armed Services Committee--was",
@@ -158750,6 +158862,38 @@
     {
       "category": "person",
       "left": {
+        "name": "Paul McCartney",
+        "mentions": 474,
+        "documentCount": 265
+      },
+      "right": {
+        "name": "Paul McCarty",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.923,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
+        "name": "Paul McCartney",
+        "mentions": 474,
+        "documentCount": 265
+      },
+      "right": {
+        "name": "Paul McCarte",
+        "mentions": 3,
+        "documentCount": 2
+      },
+      "similarity": 0.923,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Charles Bowen",
         "mentions": 468,
         "documentCount": 345
@@ -158774,38 +158918,6 @@
         "name": "Michel Bouga",
         "mentions": 8,
         "documentCount": 8
-      },
-      "similarity": 0.923,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Paul McCartney",
-        "mentions": 471,
-        "documentCount": 263
-      },
-      "right": {
-        "name": "Paul McCarty",
-        "mentions": 3,
-        "documentCount": 3
-      },
-      "similarity": 0.923,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Paul McCartney",
-        "mentions": 471,
-        "documentCount": 263
-      },
-      "right": {
-        "name": "Paul McCarte",
-        "mentions": 3,
-        "documentCount": 2
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -159039,8 +159151,8 @@
       "category": "person",
       "left": {
         "name": "Paul Stonehill",
-        "mentions": 356,
-        "documentCount": 179
+        "mentions": 357,
+        "documentCount": 180
       },
       "right": {
         "name": "Paul Stonehi",
@@ -159247,8 +159359,8 @@
       "category": "person",
       "left": {
         "name": "Brandon Fugal",
-        "mentions": 259,
-        "documentCount": 99
+        "mentions": 260,
+        "documentCount": 100
       },
       "right": {
         "name": "Brandon Fugle",
@@ -159311,8 +159423,8 @@
       "category": "person",
       "left": {
         "name": "Brandon Fugal",
-        "mentions": 259,
-        "documentCount": 99
+        "mentions": 260,
+        "documentCount": 100
       },
       "right": {
         "name": "Brandon Fugol",
@@ -159454,6 +159566,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Alex Diedrich",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "Alex Dietrich",
+        "mentions": 220,
+        "documentCount": 120
+      },
+      "similarity": 0.923,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Harry Harris",
         "mentions": 212,
         "documentCount": 125
@@ -159478,22 +159606,6 @@
         "name": "Peter Kolosi",
         "mentions": 9,
         "documentCount": 9
-      },
-      "similarity": 0.923,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Alex Diedrich",
-        "mentions": 3,
-        "documentCount": 3
-      },
-      "right": {
-        "name": "Alex Dietrich",
-        "mentions": 219,
-        "documentCount": 119
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -159790,14 +159902,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Chris Williams",
-        "mentions": 146,
-        "documentCount": 98
+        "name": "Robert Temple",
+        "mentions": 184,
+        "documentCount": 71
       },
       "right": {
-        "name": "Chris Willis",
-        "mentions": 41,
-        "documentCount": 22
+        "name": "Robert Tempie",
+        "mentions": 3,
+        "documentCount": 2
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -159806,14 +159918,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Robert Temple",
-        "mentions": 183,
-        "documentCount": 70
+        "name": "Chris Williams",
+        "mentions": 146,
+        "documentCount": 98
       },
       "right": {
-        "name": "Robert Tempie",
-        "mentions": 3,
-        "documentCount": 2
+        "name": "Chris Willis",
+        "mentions": 41,
+        "documentCount": 22
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -180463,8 +180575,8 @@
       "category": "person",
       "left": {
         "name": "Steven Spielberg",
-        "mentions": 1965,
-        "documentCount": 1213
+        "mentions": 1967,
+        "documentCount": 1214
       },
       "right": {
         "name": "Stephen Spielberg",
@@ -180500,8 +180612,8 @@
       },
       "right": {
         "name": "Colonel Phil Corso",
-        "mentions": 10,
-        "documentCount": 9
+        "mentions": 11,
+        "documentCount": 10
       },
       "similarity": 0.909,
       "reason": "similar person name",
@@ -181598,6 +181710,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Tim Kennedy",
+        "mentions": 5,
+        "documentCount": 3
+      },
+      "right": {
+        "name": "Tom Kennedy",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.909,
+      "reason": "similar person name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Allen Fitzsimmons",
         "mentions": 4,
         "documentCount": 4
@@ -181702,22 +181830,6 @@
         "name": "Brian Harris",
         "mentions": 3,
         "documentCount": 3
-      },
-      "similarity": 0.909,
-      "reason": "similar person name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Tom Kennedy",
-        "mentions": 3,
-        "documentCount": 3
-      },
-      "right": {
-        "name": "Tim Kennedy",
-        "mentions": 3,
-        "documentCount": 2
       },
       "similarity": 0.909,
       "reason": "similar person name",
@@ -182558,6 +182670,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Mary Allen",
+        "mentions": 23,
+        "documentCount": 23
+      },
+      "right": {
+        "name": "Mark Allen",
+        "mentions": 18,
+        "documentCount": 11
+      },
+      "similarity": 0.9,
+      "reason": "similar person name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Dan Martin",
         "mentions": 31,
         "documentCount": 21
@@ -182582,22 +182710,6 @@
         "name": "Mary Moore",
         "mentions": 3,
         "documentCount": 3
-      },
-      "similarity": 0.9,
-      "reason": "similar person name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Mary Allen",
-        "mentions": 23,
-        "documentCount": 23
-      },
-      "right": {
-        "name": "Mark Allen",
-        "mentions": 16,
-        "documentCount": 10
       },
       "similarity": 0.9,
       "reason": "similar person name",
@@ -182862,6 +182974,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Marc Allen",
+        "mentions": 5,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Mark Allen",
+        "mentions": 18,
+        "documentCount": 11
+      },
+      "similarity": 0.9,
+      "reason": "similar person name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Gary Davis",
         "mentions": 12,
         "documentCount": 11
@@ -182886,22 +183014,6 @@
         "name": "Gary Green",
         "mentions": 4,
         "documentCount": 3
-      },
-      "similarity": 0.9,
-      "reason": "similar person name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Marc Allen",
-        "mentions": 5,
-        "documentCount": 2
-      },
-      "right": {
-        "name": "Mark Allen",
-        "mentions": 16,
-        "documentCount": 10
       },
       "similarity": 0.9,
       "reason": "similar person name",
@@ -183583,8 +183695,8 @@
       "category": "person",
       "left": {
         "name": "Edgar Mitchell",
-        "mentions": 5614,
-        "documentCount": 2367
+        "mentions": 5616,
+        "documentCount": 2369
       },
       "right": {
         "name": "Edward Mitchell",
@@ -184415,8 +184527,8 @@
       "category": "person",
       "left": {
         "name": "Colonel John Alexander",
-        "mentions": 506,
-        "documentCount": 362
+        "mentions": 507,
+        "documentCount": 363
       },
       "right": {
         "name": "Joe Alexander",
@@ -184766,14 +184878,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Anna Anderson",
-        "mentions": 67,
-        "documentCount": 15
+        "name": "Tom Jones",
+        "mentions": 69,
+        "documentCount": 52
       },
       "right": {
-        "name": "Diana Anderson",
-        "mentions": 9,
-        "documentCount": 6
+        "name": "Tim Jones",
+        "mentions": 8,
+        "documentCount": 8
       },
       "similarity": 0.889,
       "reason": "similar person name",
@@ -184782,14 +184894,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Tom Jones",
-        "mentions": 68,
-        "documentCount": 51
+        "name": "Anna Anderson",
+        "mentions": 67,
+        "documentCount": 15
       },
       "right": {
-        "name": "Tim Jones",
-        "mentions": 8,
-        "documentCount": 8
+        "name": "Diana Anderson",
+        "mentions": 9,
+        "documentCount": 6
       },
       "similarity": 0.889,
       "reason": "similar person name",
@@ -187615,8 +187727,8 @@
       "category": "person",
       "left": {
         "name": "Jane Goodall",
-        "mentions": 128,
-        "documentCount": 104
+        "mentions": 129,
+        "documentCount": 105
       },
       "right": {
         "name": "James Goodall",
@@ -190767,8 +190879,8 @@
       "category": "person",
       "left": {
         "name": "Ryan Graves",
-        "mentions": 1639,
-        "documentCount": 466
+        "mentions": 1649,
+        "documentCount": 470
       },
       "right": {
         "name": "Brian Graves",
@@ -190783,8 +190895,8 @@
       "category": "person",
       "left": {
         "name": "Ryan Graves",
-        "mentions": 1639,
-        "documentCount": 466
+        "mentions": 1649,
+        "documentCount": 470
       },
       "right": {
         "name": "Frank Graves",
@@ -190831,8 +190943,8 @@
       "category": "person",
       "left": {
         "name": "Admiral Thomas Wilson",
-        "mentions": 600,
-        "documentCount": 229
+        "mentions": 601,
+        "documentCount": 230
       },
       "right": {
         "name": "Tom Wilson",
@@ -191039,8 +191151,8 @@
       "category": "person",
       "left": {
         "name": "Joseph Stalin",
-        "mentions": 145,
-        "documentCount": 125
+        "mentions": 148,
+        "documentCount": 127
       },
       "right": {
         "name": "Joe Stalin",
@@ -191263,8 +191375,8 @@
       "category": "person",
       "left": {
         "name": "Harold Brown",
-        "mentions": 87,
-        "documentCount": 72
+        "mentions": 88,
+        "documentCount": 73
       },
       "right": {
         "name": "Carol Brown",
@@ -191566,14 +191678,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Daniel Walker",
-        "mentions": 35,
-        "documentCount": 10
+        "name": "Daniel Inouye",
+        "mentions": 34,
+        "documentCount": 27
       },
       "right": {
-        "name": "Dan Walker",
-        "mentions": 10,
-        "documentCount": 7
+        "name": "Senator Dan Inouye",
+        "mentions": 12,
+        "documentCount": 4
       },
       "similarity": 0.87,
       "reason": "similar person name",
@@ -191582,14 +191694,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Daniel Inouye",
-        "mentions": 34,
-        "documentCount": 27
+        "name": "Daniel Walker",
+        "mentions": 35,
+        "documentCount": 10
       },
       "right": {
-        "name": "Senator Dan Inouye",
-        "mentions": 11,
-        "documentCount": 3
+        "name": "Dan Walker",
+        "mentions": 10,
+        "documentCount": 7
       },
       "similarity": 0.87,
       "reason": "similar person name",
@@ -191678,6 +191790,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Joe Wilson",
+        "mentions": 25,
+        "documentCount": 18
+      },
+      "right": {
+        "name": "Joseph Wilson",
+        "mentions": 14,
+        "documentCount": 11
+      },
+      "similarity": 0.87,
+      "reason": "similar person name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Paul Johnson",
         "mentions": 35,
         "documentCount": 33
@@ -191734,22 +191862,6 @@
         "name": "Joseph Dormer",
         "mentions": 8,
         "documentCount": 8
-      },
-      "similarity": 0.87,
-      "reason": "similar person name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Joe Wilson",
-        "mentions": 25,
-        "documentCount": 18
-      },
-      "right": {
-        "name": "Joseph Wilson",
-        "mentions": 13,
-        "documentCount": 10
       },
       "similarity": 0.87,
       "reason": "similar person name",
@@ -191886,6 +191998,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Colonel Phillip Corso",
+        "mentions": 24,
+        "documentCount": 19
+      },
+      "right": {
+        "name": "Colonel Phil Corso",
+        "mentions": 11,
+        "documentCount": 10
+      },
+      "similarity": 0.87,
+      "reason": "similar person name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Mike Russell",
         "mentions": 16,
         "documentCount": 13
@@ -191942,22 +192070,6 @@
         "name": "John Diamond",
         "mentions": 17,
         "documentCount": 12
-      },
-      "similarity": 0.87,
-      "reason": "similar person name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Colonel Phillip Corso",
-        "mentions": 24,
-        "documentCount": 19
-      },
-      "right": {
-        "name": "Colonel Phil Corso",
-        "mentions": 10,
-        "documentCount": 9
       },
       "similarity": 0.87,
       "reason": "similar person name",
@@ -194063,8 +194175,8 @@
       "category": "person",
       "left": {
         "name": "Admiral Thomas Wilson",
-        "mentions": 600,
-        "documentCount": 229
+        "mentions": 601,
+        "documentCount": 230
       },
       "right": {
         "name": "Admiral Thomas Ray Wilson",
@@ -194943,8 +195055,8 @@
       "category": "person",
       "left": {
         "name": "James E. McDonald",
-        "mentions": 2388,
-        "documentCount": 1064
+        "mentions": 2390,
+        "documentCount": 1066
       },
       "right": {
         "name": "James Edward McDonald",
@@ -195343,8 +195455,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300872,
-        "documentCount": 42009
+        "mentions": 300925,
+        "documentCount": 42018
       },
       "right": {
         "name": "North American Space Agency",
@@ -195359,8 +195471,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300872,
-        "documentCount": 42009
+        "mentions": 300925,
+        "documentCount": 42018
       },
       "right": {
         "name": "National Aeronautics & Space Agency",
@@ -195407,8 +195519,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300872,
-        "documentCount": 42009
+        "mentions": 300925,
+        "documentCount": 42018
       },
       "right": {
         "name": "National Aeronautics and Space Agency",
