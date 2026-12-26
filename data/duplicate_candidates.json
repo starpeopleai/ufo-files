@@ -5,7 +5,7 @@
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "6eebaf43b1600e21b9bea87f52688df813b58741"
+    "revision": "c6f258712522e2f34015c70798ea3a80a8238d90"
   },
   "count": 12221,
   "totalCount": 12221,
@@ -1183,8 +1183,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Cente",
@@ -1199,8 +1199,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Centers",
@@ -2975,8 +2975,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligence Agency",
-        "mentions": 22885,
-        "documentCount": 9155
+        "mentions": 22890,
+        "documentCount": 9156
       },
       "right": {
         "name": "DEF-ENSE INTELLIGENCE AGENCY",
@@ -13775,8 +13775,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence CenterrE",
@@ -14271,8 +14271,8 @@
       "category": "location",
       "left": {
         "name": "Lake Pontchartrain",
-        "mentions": 62,
-        "documentCount": 43
+        "mentions": 63,
+        "documentCount": 44
       },
       "right": {
         "name": "LAKE PONCHARTRAIN",
@@ -16223,8 +16223,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Conter",
@@ -16239,8 +16239,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Genter",
@@ -16271,8 +16271,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Canter",
@@ -16287,8 +16287,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Centar",
@@ -16303,8 +16303,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Senter",
@@ -16319,8 +16319,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Cen'er",
@@ -16335,8 +16335,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Oenter",
@@ -16351,8 +16351,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Centor",
@@ -16367,8 +16367,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Cehter",
@@ -16383,8 +16383,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Jenter",
@@ -16399,8 +16399,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Centes",
@@ -19535,8 +19535,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Cntr",
@@ -32111,8 +32111,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Weather Bureau",
-        "mentions": 94,
-        "documentCount": 81
+        "mentions": 95,
+        "documentCount": 82
       },
       "right": {
         "name": "United States Meather Bureau",
@@ -32143,8 +32143,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Weather Bureau",
-        "mentions": 94,
-        "documentCount": 81
+        "mentions": 95,
+        "documentCount": 82
       },
       "right": {
         "name": "United States Feather Bureau",
@@ -32159,8 +32159,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Weather Bureau",
-        "mentions": 94,
-        "documentCount": 81
+        "mentions": 95,
+        "documentCount": 82
       },
       "right": {
         "name": "United States Heather Bureau",
@@ -32175,8 +32175,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Weather Bureau",
-        "mentions": 94,
-        "documentCount": 81
+        "mentions": 95,
+        "documentCount": 82
       },
       "right": {
         "name": "United States Yeather Bureau",
@@ -32191,8 +32191,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Weather Bureau",
-        "mentions": 94,
-        "documentCount": 81
+        "mentions": 95,
+        "documentCount": 82
       },
       "right": {
         "name": "United States Waather Bureau",
@@ -32207,8 +32207,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Weather Bureau",
-        "mentions": 94,
-        "documentCount": 81
+        "mentions": 95,
+        "documentCount": 82
       },
       "right": {
         "name": "Unitad States Weather Bureau",
@@ -32735,8 +32735,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108184,
-        "documentCount": 24031
+        "mentions": 108185,
+        "documentCount": 24032
       },
       "right": {
         "name": "CENTRAL INTELLICENCE AGENCY",
@@ -32751,8 +32751,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108184,
-        "documentCount": 24031
+        "mentions": 108185,
+        "documentCount": 24032
       },
       "right": {
         "name": "The Central IAtelligence Agency",
@@ -32767,8 +32767,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108184,
-        "documentCount": 24031
+        "mentions": 108185,
+        "documentCount": 24032
       },
       "right": {
         "name": "Centrai Intelligence Agency",
@@ -32783,8 +32783,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108184,
-        "documentCount": 24031
+        "mentions": 108185,
+        "documentCount": 24032
       },
       "right": {
         "name": "CENTRAL INTELLIGZNCE AGENCY",
@@ -32799,8 +32799,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108184,
-        "documentCount": 24031
+        "mentions": 108185,
+        "documentCount": 24032
       },
       "right": {
         "name": "Contral Intelligence Agency",
@@ -51967,8 +51967,8 @@
       "category": "government_agency",
       "left": {
         "name": "HEADQUARTERS FOURTH ARMY",
-        "mentions": 214,
-        "documentCount": 182
+        "mentions": 215,
+        "documentCount": 183
       },
       "right": {
         "name": "HEADOUARTERS FOURTH ARMY",
@@ -64575,8 +64575,8 @@
       "category": "organization",
       "left": {
         "name": "AIR TECHNICAL INTELLIGENCE CEN WRIGHT PATTERSON",
-        "mentions": 5,
-        "documentCount": 5
+        "mentions": 6,
+        "documentCount": 6
       },
       "right": {
         "name": "AIR TECHNICAL INTELLIGENCE WRIGHT PATTERSON",
@@ -67263,8 +67263,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Conte",
@@ -68047,8 +68047,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Cen",
@@ -68063,8 +68063,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Ctr",
@@ -83519,8 +83519,8 @@
       "category": "location",
       "left": {
         "name": "Lake Pontchartrain",
-        "mentions": 62,
-        "documentCount": 43
+        "mentions": 63,
+        "documentCount": 44
       },
       "right": {
         "name": "Lake Pontchertrain",
@@ -84462,6 +84462,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "AIR TECHNICAL INTELLIGENCE CEN WRIGHT PATTERSON",
+        "mentions": 6,
+        "documentCount": 6
+      },
+      "right": {
+        "name": "AIR TECH INTELLIGENCE CEN WRIGHT PATTERSON",
+        "mentions": 11,
+        "documentCount": 11
+      },
+      "similarity": 0.944,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "University of Min",
         "mentions": 14,
         "documentCount": 14
@@ -84518,22 +84534,6 @@
         "name": "San Nicolas Island",
         "mentions": 14,
         "documentCount": 9
-      },
-      "similarity": 0.944,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "AIR TECHNICAL INTELLIGENCE CEN WRIGHT PATTERSON",
-        "mentions": 5,
-        "documentCount": 5
-      },
-      "right": {
-        "name": "AIR TECH INTELLIGENCE CEN WRIGHT PATTERSON",
-        "mentions": 11,
-        "documentCount": 11
       },
       "similarity": 0.944,
       "reason": "similar name",
@@ -85438,6 +85438,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "AIR TECHNICAL INTELLIGENCE CEN WRIGHT PATTERSON",
+        "mentions": 6,
+        "documentCount": 6
+      },
+      "right": {
+        "name": "AIR TECHNICAL INTELLIGENCE CEN WRIGHT PATT",
+        "mentions": 2,
+        "documentCount": 2
+      },
+      "similarity": 0.944,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "Intelligence Offi",
         "mentions": 6,
         "documentCount": 5
@@ -85509,22 +85525,6 @@
       "right": {
         "name": "Tempelhofer Airport",
         "mentions": 3,
-        "documentCount": 2
-      },
-      "similarity": 0.944,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "AIR TECHNICAL INTELLIGENCE CEN WRIGHT PATTERSON",
-        "mentions": 5,
-        "documentCount": 5
-      },
-      "right": {
-        "name": "AIR TECHNICAL INTELLIGENCE CEN WRIGHT PATT",
-        "mentions": 2,
         "documentCount": 2
       },
       "similarity": 0.944,
@@ -86191,8 +86191,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligence Agency",
-        "mentions": 22885,
-        "documentCount": 9155
+        "mentions": 22890,
+        "documentCount": 9156
       },
       "right": {
         "name": "Defense Intelligent Agency",
@@ -94015,8 +94015,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technioal Intelligence Conter",
@@ -94031,8 +94031,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Teohnical Intelligence Conter",
@@ -94047,8 +94047,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Cantar",
@@ -94063,8 +94063,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Tochnical Intelligence Conter",
@@ -108127,8 +108127,8 @@
       "category": "organization",
       "left": {
         "name": "Air Technical Intelligence Center",
-        "mentions": 1986,
-        "documentCount": 1606
+        "mentions": 1987,
+        "documentCount": 1607
       },
       "right": {
         "name": "Air Technical Intelligence Ce",
@@ -132686,6 +132686,22 @@
     {
       "category": "organization",
       "left": {
+        "name": "AIR TECHNICAL INTELLIGENCE CEN WRIGHT PATTERSON",
+        "mentions": 6,
+        "documentCount": 6
+      },
+      "right": {
+        "name": "AIR TECHNICAL INTELLIGENCE CEN WRIGHT PAT",
+        "mentions": 3,
+        "documentCount": 3
+      },
+      "similarity": 0.932,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "University of Washington Seminar Series Prof",
         "mentions": 5,
         "documentCount": 2
@@ -132710,22 +132726,6 @@
         "name": "PROJECT SCANATE' EXPLORATORY RESEARCH IN RV",
         "mentions": 4,
         "documentCount": 2
-      },
-      "similarity": 0.932,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "AIR TECHNICAL INTELLIGENCE CEN WRIGHT PATTERSON",
-        "mentions": 5,
-        "documentCount": 5
-      },
-      "right": {
-        "name": "AIR TECHNICAL INTELLIGENCE CEN WRIGHT PAT",
-        "mentions": 3,
-        "documentCount": 3
       },
       "similarity": 0.932,
       "reason": "similar name",
@@ -139503,8 +139503,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Weather Bureau",
-        "mentions": 94,
-        "documentCount": 81
+        "mentions": 95,
+        "documentCount": 82
       },
       "right": {
         "name": "United States Yeathor Bureau",
