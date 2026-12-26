@@ -3170,6 +3170,7 @@ LINEAGE_BOILERPLATE = re.compile(
     r"source bytes|all rights reserved|copyright|catalog(?:ed|uing))\b",
     re.I,
 )
+LINEAGE_EXCERPT_LIMIT = 40
 
 
 def normalized_lineage_text(value: str) -> str:
@@ -3202,6 +3203,30 @@ def lineage_origin_signals(segments: Iterable[str]) -> dict[str, dict]:
                 continue
             signals.setdefault(f"origin:{normalized}", {"kind": "named_origin", "label": label, "excerpt": segment[:280]})
     return signals
+
+
+def lineage_excerpt(segment: str) -> tuple[str, list[str]] | None:
+    if LINEAGE_BOILERPLATE.search(segment):
+        return None
+    normalized = normalized_lineage_text(segment)
+    tokens = normalized.split()
+    if len(tokens) < 14 or len(set(tokens)) < 9:
+        return None
+    return normalized, tokens
+
+
+def lineage_segment_indices(segments: list[str]) -> list[int]:
+    """Keep every possible origin and citation, plus the first 40 usable excerpts."""
+    indices = []
+    excerpts = 0
+    for index, segment in enumerate(segments):
+        if excerpts < LINEAGE_EXCERPT_LIMIT and lineage_excerpt(segment):
+            excerpts += 1
+        elif not (LINEAGE_CITATION_CUE.search(segment) or LINEAGE_ORIGIN.search(segment)
+                  or LINEAGE_URL.search(segment)):
+            continue
+        indices.append(index)
+    return indices
 
 
 def source_lineage_assignments(records: list[dict]) -> tuple[list[dict], dict[str, dict]]:
@@ -3254,8 +3279,12 @@ def source_lineage_assignments(records: list[dict]) -> tuple[list[dict], dict[st
             edges.append((1.0, document_ids[0], document_id, "reviewed_metadata", evidence))
 
     origins: dict[str, list[tuple[str, dict]]] = collections.defaultdict(list)
+    origin_labels = {}
     for record in records:
-        for key, signal in lineage_origin_signals(record.get("segments") or [] ).items():
+        signals = lineage_origin_signals(record.get("segments") or [])
+        if signals and by_id[record["id"]] is record:
+            origin_labels[record["id"]] = next(iter(signals.values()))["label"]
+        for key, signal in signals.items():
             origins[key].append((record["id"], signal))
     for key, matches in origins.items():
         unique_ids = sorted({document_id for document_id, _ in matches})
@@ -3273,6 +3302,7 @@ def source_lineage_assignments(records: list[dict]) -> tuple[list[dict], dict[st
             }
             edges.append((.91, unique_ids[0], document_id, "shared_origin", evidence))
 
+    del origins
     normalized_titles: dict[str, list[str]] = collections.defaultdict(list)
     titles_by_token: dict[str, set[str]] = collections.defaultdict(set)
     for record in records:
@@ -3318,29 +3348,38 @@ def source_lineage_assignments(records: list[dict]) -> tuple[list[dict], dict[st
                     "candidateDocumentIds": matches,
                 })
 
-    excerpt_index: dict[str, list[tuple[str, str, str]]] = collections.defaultdict(list)
+    del normalized_titles, titles_by_token
+    # Most eight-word keys occur only once. Share one match across its keys
+    # and allocate a bucket only when a second occurrence needs comparison.
+    Excerpt = tuple[str, str, str]
+    excerpt_index: dict[str, Excerpt | list[Excerpt]] = {}
     for record in records:
-        usable = []
+        usable = 0
         for segment in record.get("segments") or []:
-            if LINEAGE_BOILERPLATE.search(segment):
+            excerpt = lineage_excerpt(segment)
+            if not excerpt:
                 continue
-            normalized = normalized_lineage_text(segment)
-            tokens = normalized.split()
-            if len(tokens) < 14 or len(set(tokens)) < 9:
-                continue
-            usable.append((normalized, segment[:280]))
-            if len(usable) >= 40:
-                break
-        for normalized, excerpt in usable:
-            tokens = normalized.split()
+            normalized, tokens = excerpt
+            match = (record["id"], normalized, segment[:280])
             positions = sorted({0, max(0, len(tokens) // 2 - 4), max(0, len(tokens) - 8)})
             for position in positions:
                 key = " ".join(tokens[position:position + 8])
-                excerpt_index[key].append((record["id"], normalized, excerpt))
+                previous = excerpt_index.get(key)
+                if previous is None:
+                    excerpt_index[key] = match
+                elif isinstance(previous, tuple):
+                    excerpt_index[key] = [previous, match]
+                else:
+                    previous.append(match)
+            usable += 1
+            if usable >= LINEAGE_EXCERPT_LIMIT:
+                break
 
     compared: set[tuple[str, str, str, str]] = set()
     best_similarity: dict[tuple[str, str], tuple[float, str, str]] = {}
     for matches in excerpt_index.values():
+        if isinstance(matches, tuple):
+            continue
         if len(matches) > 24:
             exact_matches: dict[str, dict[str, str]] = collections.defaultdict(dict)
             for document_id, normalized, excerpt in matches:
@@ -3365,6 +3404,7 @@ def source_lineage_assignments(records: list[dict]) -> tuple[list[dict], dict[st
                 pair = tuple(sorted((left_id, right_id)))
                 if similarity > best_similarity.get(pair, (0, "", ""))[0]:
                     best_similarity[pair] = (similarity, left_excerpt, right_excerpt)
+    del excerpt_index, compared
     for (left_id, right_id), (similarity, left_excerpt, right_excerpt) in best_similarity.items():
         evidence = {
             "signal": "near_duplicate_excerpt" if similarity >= .9 else "ambiguous_similarity",
@@ -3380,6 +3420,7 @@ def source_lineage_assignments(records: list[dict]) -> tuple[list[dict], dict[st
             edge_evidence[left_id].append(evidence)
             edge_evidence[right_id].append({**evidence, "relatedDocumentId": left_id, "excerpt": right_excerpt, "relatedExcerpt": left_excerpt})
 
+    del best_similarity
     for confidence, left_id, right_id, method, evidence in sorted(
         edges,
         key=lambda item: (item[0], item[1], item[2], item[3]),
@@ -3416,8 +3457,8 @@ def source_lineage_assignments(records: list[dict]) -> tuple[list[dict], dict[st
             if reviewed_id[document_id]
         ]
         reviewed_label = next((item for item in reviewed_labels if item), "")
-        origin_labels = [signal["label"] for signal in lineage_origin_signals(by_id[anchor_id].get("segments") or []).values()]
-        label = reviewed_label or clean_space(str(metadata.get("source_family_label") or "")) or (origin_labels[0] if origin_labels else by_id[anchor_id].get("title") or anchor_id)
+        label = (reviewed_label or clean_space(str(metadata.get("source_family_label") or ""))
+                 or origin_labels.get(anchor_id) or by_id[anchor_id].get("title") or anchor_id)
         for document_id in document_ids:
             if reviewed_id[document_id]:
                 method, confidence, assignment_status = "reviewed_metadata", 1.0, "reviewed"
@@ -3906,6 +3947,7 @@ def _extract_document(path: Path, context: dict, measured) -> dict | None:
     result = dict(relative=relative, source=source, metadata=metadata, segments=segments,
                   duration=duration, fmt=fmt, segment_ids=segment_ids,
                   document_fields=document_fields, doc_id=doc_id)
+    result["lineage_indices"] = measured("lineage", lineage_segment_indices, segments)
     result["discussion"] = measured("discussion", curated_discussion_matches, segments, context["curated_event_items"])
     result["temporal"] = measured("dates", temporal_candidates, segments, metadata, doc_id, segment_ids)
     result["title_mentions"] = measured("entities", extract_title_mentions, source_title, registry)
@@ -4127,8 +4169,10 @@ def build(
             "id": doc_id,
             "title": title,
             "documentDate": document.get("documentDate"),
-            "segments": segments,
-            "metadata": metadata,
+            # Retain only lineage inputs across documents. All segments still
+            # participate in the evidence and relationship pass below.
+            "segments": [segments[i] for i in extracted["lineage_indices"]],
+            "metadata": {key: metadata[key] for key in ("source_family_id", "source_family_label") if key in metadata},
         })
         document_sources[doc_id] = source
         document_ids_by_path[relative] = doc_id
@@ -4209,7 +4253,7 @@ def build(
             mentions = evidence.get("mentions", ())
             keys = []
             for raw, canonical, category, confidence, curated in mentions:
-                key = f"{category}:{entity_key(canonical, category)}"
+                key = sys.intern(f"{category}:{entity_key(canonical, category)}")
                 candidate = candidates.get(key)
                 if candidate is None:
                     candidate = candidates[key] = Candidate(canonical, category, curated)
@@ -4226,7 +4270,10 @@ def build(
                 keys.append(key)
             if keys:
                 segment_entities[sid] = list(dict.fromkeys(keys))
-                segment_text[sid] = segment
+                # Only pairs can produce an edge. Keep singleton membership for
+                # event and observation lookups without retaining its full text.
+                if len(segment_entities[sid]) >= 2:
+                    segment_text[sid] = segment
 
         if document_qualifiers:
             document["epistemicQualifiers"] = document_qualifiers
@@ -4240,8 +4287,13 @@ def build(
     accepted_candidates = {key: value for key, value in candidates.items() if accepted(value)}
     accepted_count = len(accepted_candidates)
     candidates.clear()
+    lineage_started = time.perf_counter()
     source_families, source_family_assignments = source_lineage_assignments(lineage_records)
     lineage_records.clear()
+    stats["lineageSeconds"] = time.perf_counter() - lineage_started
+    if progress_interval:
+        print(f"[catalog] source lineage complete in {stats['lineageSeconds']:.1f}s; "
+              f"{len(source_families)} families", file=sys.stderr, flush=True)
     family_by_document = {
         document_id: assignment["id"]
         for document_id, assignment in source_family_assignments.items()
