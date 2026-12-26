@@ -14,6 +14,7 @@ import zlib
 from unittest.mock import patch
 
 from scripts.build_catalog import Candidate, IndexedAliasPattern, build, catalog_gc_policy, comparison_key, context_key, significance_metrics, write_clock_catalog
+from scripts.build_catalog import lineage_segment_indices, source_lineage_assignments
 from scripts.benchmark_catalog import compare_outputs
 from scripts.extraction_runtime import (
     document_key, extraction_fingerprint, extract_one, read_checkpoint,
@@ -80,6 +81,67 @@ class CatalogGCPolicyTests(unittest.TestCase):
                 pass
             self.assertEqual(gc.get_threshold(), original)
             self.assertEqual(gc.isenabled(), enabled)
+
+
+class LineageMemoryTests(unittest.TestCase):
+    def test_compaction_preserves_late_origins_citations_and_excerpt_boundary(self):
+        first = "A witness described an unusually bright light moving slowly over the western mountain ridge."
+        last = "The pilot reported a large silver disc hovering silently above the southern airfield at midnight."
+        extra = "Several observers recorded an orange sphere travelling quickly towards the eastern coastline before sunrise."
+        segments = ["Too short", "Copyright " + last] + [first] * 39 + [last, extra]
+        segments += ["Ordinary short text."] * 1000
+        late = ["According to Alpha Source Report, it was bright.",
+                "Originally published by Evening News Service.",
+                "Origin URL: https://example.test/archive/original-report"]
+        segments += late
+        indices = lineage_segment_indices(segments)
+        kept = [segments[i] for i in indices]
+        self.assertEqual(kept, [first] * 39 + [last] + late)
+        records = [
+            {"id": "a", "title": "Coverage", "segments": segments, "documentDate": "1950-01-01"},
+            {"id": "b", "title": "Alpha Source Report", "segments": []},
+            {"id": "c", "title": "Excerpt match", "segments": [last]},
+            {"id": "d", "title": "Beyond limit", "segments": [extra]},
+            {"id": "e", "title": "Syndicated", "segments": [late[1]]},
+            {"id": "f", "title": "Linked", "segments": [late[2]]},
+        ]
+        original = source_lineage_assignments(records)
+        records[0]["segments"] = kept
+        self.assertEqual(source_lineage_assignments(records), original)
+        _, assignments = original
+        self.assertEqual(assignments["a"]["label"], "Evening News Service")
+        for key in "bcef":
+            self.assertEqual(assignments[key]["id"], assignments["a"]["id"])
+        self.assertNotEqual(assignments["d"]["id"], assignments["a"]["id"])
+
+    def test_cached_build_keeps_non_lineage_evidence_and_reviewed_metadata(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            source = root / "input" / "Example"
+            source.mkdir(parents=True)
+            path = source / "report.tsv"
+            path.write_text("start\tend\ttext\n0\t1000\tNASA.\n1000\t2000\tNASA and AARO.\n"
+                            "2000\t3000\tNASA and AARO.\n")
+            path.with_suffix(".source.json").write_text(json.dumps({
+                "schema": "ufo-files-archive-media-transcripts/v1", "source_file": "report.mp4",
+                "source_family_id": "reviewed", "source_family_label": "Reviewed report",
+                "unused": "x" * 10000,
+            }))
+
+            def check_records(records):
+                self.assertEqual(records[0]["segments"], [])
+                self.assertEqual(set(records[0]["metadata"]), {"source_family_id", "source_family_label"})
+                return source_lineage_assignments(records)
+
+            with patch("scripts.build_catalog.source_lineage_assignments", side_effect=check_records) as lineage:
+                for mode in ("cold", "warm"):
+                    catalog = build(root / "input", root / mode / "catalog.json", 100, 100,
+                                    require_data=True, cache_dir=root / "cache", progress_interval=0)
+                    self.assertEqual(catalog["sourceFamilies"][0]["label"], "Reviewed report")
+                    self.assertEqual(catalog["documents"][0]["segments"], 3)
+                    self.assertTrue(any(entity["mentions"] == 3 for entity in catalog["entities"]))
+                    self.assertTrue(any(edge["evidenceCount"] == 2 for edge in catalog["edges"]))
+                self.assertEqual(lineage.call_count, 2)
 
 
 class AliasIndexTests(unittest.TestCase):
