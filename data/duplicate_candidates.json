@@ -5,11 +5,11 @@
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "45c9493e922af1e2210913ee06856a59e5e7e672"
+    "revision": "ab74edd492a67c996598027872ab60d20c10259f"
   },
-  "count": 12261,
-  "totalCount": 12261,
-  "shownCount": 12261,
+  "count": 12262,
+  "totalCount": 12262,
+  "shownCount": 12262,
   "candidates": [
     {
       "category": "organization",
@@ -574,14 +574,30 @@
     {
       "category": "organization",
       "left": {
+        "name": "FOR HERZBERG INSTITUTE OF ASTROPHYSICS",
+        "mentions": 10,
+        "documentCount": 9
+      },
+      "right": {
         "name": "FOR HERZBERG INSTITUTE OF ASTROPHYS ICS",
         "mentions": 3,
         "documentCount": 3
       },
-      "right": {
+      "similarity": 0.987,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "organization",
+      "left": {
         "name": "FOR HERZBERG INSTITUTE OF ASTROPHYSICS",
-        "mentions": 9,
-        "documentCount": 8
+        "mentions": 10,
+        "documentCount": 9
+      },
+      "right": {
+        "name": "FOR GHERZBERG INSTITUTE OF ASTROPHYSICS",
+        "mentions": 2,
+        "documentCount": 2
       },
       "similarity": 0.987,
       "reason": "similar name",
@@ -596,22 +612,6 @@
       },
       "right": {
         "name": "President of the Philadelpia Area Space",
-        "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.987,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "organization",
-      "left": {
-        "name": "FOR HERZBERG INSTITUTE OF ASTROPHYSICS",
-        "mentions": 9,
-        "documentCount": 8
-      },
-      "right": {
-        "name": "FOR GHERZBERG INSTITUTE OF ASTROPHYSICS",
         "mentions": 2,
         "documentCount": 2
       },
@@ -16607,8 +16607,8 @@
       "category": "person",
       "left": {
         "name": "Richard Hoagland",
-        "mentions": 1161,
-        "documentCount": 555
+        "mentions": 1162,
+        "documentCount": 556
       },
       "right": {
         "name": "Richard Hoaglands",
@@ -20191,8 +20191,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50415,
-        "documentCount": 12990
+        "mentions": 50417,
+        "documentCount": 12992
       },
       "right": {
         "name": "FEDERAL BUREAU GF INVESTIGATION",
@@ -20207,8 +20207,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50415,
-        "documentCount": 12990
+        "mentions": 50417,
+        "documentCount": 12992
       },
       "right": {
         "name": "Federal Bureau of Inveatigation",
@@ -20223,8 +20223,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50415,
-        "documentCount": 12990
+        "mentions": 50417,
+        "documentCount": 12992
       },
       "right": {
         "name": "Federal Bureau of Investization",
@@ -20239,8 +20239,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50415,
-        "documentCount": 12990
+        "mentions": 50417,
+        "documentCount": 12992
       },
       "right": {
         "name": "FEDERAL BUREAU Of TINESTIGATION",
@@ -20255,8 +20255,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50415,
-        "documentCount": 12990
+        "mentions": 50417,
+        "documentCount": 12992
       },
       "right": {
         "name": "Federal Bureau of Investlgation",
@@ -20271,8 +20271,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50415,
-        "documentCount": 12990
+        "mentions": 50417,
+        "documentCount": 12992
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATIDN",
@@ -20287,8 +20287,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50415,
-        "documentCount": 12990
+        "mentions": 50417,
+        "documentCount": 12992
       },
       "right": {
         "name": "Federal Bureau of Investigetion",
@@ -21151,8 +21151,8 @@
       "category": "person",
       "left": {
         "name": "Richard Hoagland",
-        "mentions": 1161,
-        "documentCount": 555
+        "mentions": 1162,
+        "documentCount": 556
       },
       "right": {
         "name": "Richard Hogland",
@@ -27471,8 +27471,8 @@
       "category": "person",
       "left": {
         "name": "Richard Boylan",
-        "mentions": 465,
-        "documentCount": 241
+        "mentions": 466,
+        "documentCount": 242
       },
       "right": {
         "name": "Richard Boyland",
@@ -32895,8 +32895,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108241,
-        "documentCount": 24040
+        "mentions": 108245,
+        "documentCount": 24042
       },
       "right": {
         "name": "CENTRAL INTELLICENCE AGENCY",
@@ -32911,8 +32911,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108241,
-        "documentCount": 24040
+        "mentions": 108245,
+        "documentCount": 24042
       },
       "right": {
         "name": "The Central IAtelligence Agency",
@@ -32927,8 +32927,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108241,
-        "documentCount": 24040
+        "mentions": 108245,
+        "documentCount": 24042
       },
       "right": {
         "name": "Centrai Intelligence Agency",
@@ -32943,8 +32943,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108241,
-        "documentCount": 24040
+        "mentions": 108245,
+        "documentCount": 24042
       },
       "right": {
         "name": "CENTRAL INTELLIGZNCE AGENCY",
@@ -32959,8 +32959,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108241,
-        "documentCount": 24040
+        "mentions": 108245,
+        "documentCount": 24042
       },
       "right": {
         "name": "Contral Intelligence Agency",
@@ -44175,8 +44175,8 @@
       "category": "person",
       "left": {
         "name": "Paul Shockley",
-        "mentions": 326,
-        "documentCount": 212
+        "mentions": 327,
+        "documentCount": 213
       },
       "right": {
         "name": "Paul Shockle",
@@ -51903,8 +51903,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Security Agency",
-        "mentions": 14796,
-        "documentCount": 5235
+        "mentions": 14797,
+        "documentCount": 5236
       },
       "right": {
         "name": "National Secu-ity Agency",
@@ -51919,8 +51919,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Security Agency",
-        "mentions": 14796,
-        "documentCount": 5235
+        "mentions": 14797,
+        "documentCount": 5236
       },
       "right": {
         "name": "National Sccurity Agency",
@@ -71343,8 +71343,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50415,
-        "documentCount": 12990
+        "mentions": 50417,
+        "documentCount": 12992
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGAnON",
@@ -77711,8 +77711,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50415,
-        "documentCount": 12990
+        "mentions": 50417,
+        "documentCount": 12992
       },
       "right": {
         "name": "FEDERAL BUREAU INVESTIGATION",
@@ -89900,6 +89900,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "government_agency",
+      "left": {
+        "name": "Agency for International Development",
+        "mentions": 34,
+        "documentCount": 19
+      },
+      "right": {
+        "name": "Agency for International Develop",
+        "mentions": 4,
+        "documentCount": 2
+      },
+      "similarity": 0.941,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "person",
       "left": {
         "name": "Richard Cepulonis",
@@ -97679,8 +97695,8 @@
       "category": "person",
       "left": {
         "name": "Richard Hoagland",
-        "mentions": 1161,
-        "documentCount": 555
+        "mentions": 1162,
+        "documentCount": 556
       },
       "right": {
         "name": "Richard Haagland",
@@ -97695,8 +97711,8 @@
       "category": "person",
       "left": {
         "name": "Richard Hoagland",
-        "mentions": 1161,
-        "documentCount": 555
+        "mentions": 1162,
+        "documentCount": 556
       },
       "right": {
         "name": "Richard Hoaxland",
@@ -97711,8 +97727,8 @@
       "category": "person",
       "left": {
         "name": "Richard Hoagland",
-        "mentions": 1161,
-        "documentCount": 555
+        "mentions": 1162,
+        "documentCount": 556
       },
       "right": {
         "name": "Richard Hoaglund",
@@ -106031,8 +106047,8 @@
       "category": "government_agency",
       "left": {
         "name": "National Security Agency",
-        "mentions": 14796,
-        "documentCount": 5235
+        "mentions": 14797,
+        "documentCount": 5236
       },
       "right": {
         "name": "NatiOnal Secunty Agency's",
@@ -108463,8 +108479,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50415,
-        "documentCount": 12990
+        "mentions": 50417,
+        "documentCount": 12992
       },
       "right": {
         "name": "FEDERAL BUREAU OF IRVESTIGATIOR",
@@ -120895,8 +120911,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50415,
-        "documentCount": 12990
+        "mentions": 50417,
+        "documentCount": 12992
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATE",
@@ -188239,8 +188255,8 @@
       "category": "person",
       "left": {
         "name": "George Bush",
-        "mentions": 1350,
-        "documentCount": 833
+        "mentions": 1351,
+        "documentCount": 834
       },
       "right": {
         "name": "George HW Bush",
@@ -196095,8 +196111,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300958,
-        "documentCount": 42028
+        "mentions": 300962,
+        "documentCount": 42030
       },
       "right": {
         "name": "North American Space Agency",
@@ -196111,8 +196127,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300958,
-        "documentCount": 42028
+        "mentions": 300962,
+        "documentCount": 42030
       },
       "right": {
         "name": "National Aeronautics & Space Agency",
@@ -196159,8 +196175,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300958,
-        "documentCount": 42028
+        "mentions": 300962,
+        "documentCount": 42030
       },
       "right": {
         "name": "National Aeronautics and Space Agency",
