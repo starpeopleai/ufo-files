@@ -5,11 +5,11 @@
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "ab74edd492a67c996598027872ab60d20c10259f"
+    "revision": "82f8ba0e996fc05cc450f21e56da00bda16c83c2"
   },
-  "count": 12262,
-  "totalCount": 12262,
-  "shownCount": 12262,
+  "count": 12264,
+  "totalCount": 12264,
+  "shownCount": 12264,
   "candidates": [
     {
       "category": "organization",
@@ -3007,8 +3007,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligence Agency",
-        "mentions": 22897,
-        "documentCount": 9163
+        "mentions": 22904,
+        "documentCount": 9165
       },
       "right": {
         "name": "DEF-ENSE INTELLIGENCE AGENCY",
@@ -4255,8 +4255,8 @@
       "category": "location",
       "left": {
         "name": "Vandenberg Air Force Base",
-        "mentions": 1192,
-        "documentCount": 673
+        "mentions": 1193,
+        "documentCount": 674
       },
       "right": {
         "name": "Vandeberg Air Force Base",
@@ -4335,8 +4335,8 @@
       "category": "location",
       "left": {
         "name": "Ellsworth Air Force Base",
-        "mentions": 285,
-        "documentCount": 200
+        "mentions": 287,
+        "documentCount": 201
       },
       "right": {
         "name": "Ellisworth Air Force Base",
@@ -7887,8 +7887,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15880,
-        "documentCount": 6193
+        "mentions": 15881,
+        "documentCount": 6194
       },
       "right": {
         "name": "Department of Denfense",
@@ -8127,8 +8127,8 @@
       "category": "person",
       "left": {
         "name": "Thomas Townsend Brown",
-        "mentions": 215,
-        "documentCount": 121
+        "mentions": 217,
+        "documentCount": 122
       },
       "right": {
         "name": "Thomas Townsend Browns",
@@ -13743,8 +13743,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Army",
-        "mentions": 6614,
-        "documentCount": 3004
+        "mentions": 6615,
+        "documentCount": 3005
       },
       "right": {
         "name": "United State Army",
@@ -20191,8 +20191,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50417,
-        "documentCount": 12992
+        "mentions": 50420,
+        "documentCount": 12994
       },
       "right": {
         "name": "FEDERAL BUREAU GF INVESTIGATION",
@@ -20207,8 +20207,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50417,
-        "documentCount": 12992
+        "mentions": 50420,
+        "documentCount": 12994
       },
       "right": {
         "name": "Federal Bureau of Inveatigation",
@@ -20223,8 +20223,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50417,
-        "documentCount": 12992
+        "mentions": 50420,
+        "documentCount": 12994
       },
       "right": {
         "name": "Federal Bureau of Investization",
@@ -20239,8 +20239,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50417,
-        "documentCount": 12992
+        "mentions": 50420,
+        "documentCount": 12994
       },
       "right": {
         "name": "FEDERAL BUREAU Of TINESTIGATION",
@@ -20255,8 +20255,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50417,
-        "documentCount": 12992
+        "mentions": 50420,
+        "documentCount": 12994
       },
       "right": {
         "name": "Federal Bureau of Investlgation",
@@ -20271,8 +20271,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50417,
-        "documentCount": 12992
+        "mentions": 50420,
+        "documentCount": 12994
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATIDN",
@@ -20287,8 +20287,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50417,
-        "documentCount": 12992
+        "mentions": 50420,
+        "documentCount": 12994
       },
       "right": {
         "name": "Federal Bureau of Investigetion",
@@ -21455,8 +21455,8 @@
       "category": "person",
       "left": {
         "name": "Michael Johnson",
-        "mentions": 207,
-        "documentCount": 52
+        "mentions": 208,
+        "documentCount": 53
       },
       "right": {
         "name": "Michael Johnston's",
@@ -21478,6 +21478,22 @@
         "name": "Edgar Allan Poes",
         "mentions": 6,
         "documentCount": 6
+      },
+      "similarity": 0.968,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
+        "name": "Michael Johnson",
+        "mentions": 208,
+        "documentCount": 53
+      },
+      "right": {
+        "name": "Michael Johnsons",
+        "mentions": 3,
+        "documentCount": 2
       },
       "similarity": 0.968,
       "reason": "similar name",
@@ -27039,8 +27055,8 @@
       "category": "person",
       "left": {
         "name": "Kenneth Arnold",
-        "mentions": 8425,
-        "documentCount": 3032
+        "mentions": 8427,
+        "documentCount": 3034
       },
       "right": {
         "name": "Kenneth Arnolds",
@@ -27135,8 +27151,8 @@
       "category": "person",
       "left": {
         "name": "Jeremy Corbell",
-        "mentions": 5374,
-        "documentCount": 1250
+        "mentions": 5375,
+        "documentCount": 1251
       },
       "right": {
         "name": "Jeremy Corbells",
@@ -27156,8 +27172,8 @@
       },
       "right": {
         "name": "Jeremy Corbell",
-        "mentions": 5374,
-        "documentCount": 1250
+        "mentions": 5375,
+        "documentCount": 1251
       },
       "similarity": 0.966,
       "reason": "similar name",
@@ -27167,8 +27183,8 @@
       "category": "person",
       "left": {
         "name": "Robert Bigelow",
-        "mentions": 3546,
-        "documentCount": 1605
+        "mentions": 3549,
+        "documentCount": 1606
       },
       "right": {
         "name": "Robert Bigelowâ",
@@ -29710,6 +29726,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Charles Buehler",
+        "mentions": 11,
+        "documentCount": 7
+      },
+      "right": {
+        "name": "Charles Buhler",
+        "mentions": 11,
+        "documentCount": 2
+      },
+      "similarity": 0.966,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "George Bush Jr",
         "mentions": 19,
         "documentCount": 13
@@ -29733,22 +29765,6 @@
       "right": {
         "name": "Merrimac River",
         "mentions": 2,
-        "documentCount": 2
-      },
-      "similarity": 0.966,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Charles Buehler",
-        "mentions": 10,
-        "documentCount": 6
-      },
-      "right": {
-        "name": "Charles Buhler",
-        "mentions": 11,
         "documentCount": 2
       },
       "similarity": 0.966,
@@ -32895,8 +32911,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108245,
-        "documentCount": 24042
+        "mentions": 108252,
+        "documentCount": 24044
       },
       "right": {
         "name": "CENTRAL INTELLICENCE AGENCY",
@@ -32911,8 +32927,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108245,
-        "documentCount": 24042
+        "mentions": 108252,
+        "documentCount": 24044
       },
       "right": {
         "name": "The Central IAtelligence Agency",
@@ -32927,8 +32943,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108245,
-        "documentCount": 24042
+        "mentions": 108252,
+        "documentCount": 24044
       },
       "right": {
         "name": "Centrai Intelligence Agency",
@@ -32943,8 +32959,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108245,
-        "documentCount": 24042
+        "mentions": 108252,
+        "documentCount": 24044
       },
       "right": {
         "name": "CENTRAL INTELLIGZNCE AGENCY",
@@ -32959,8 +32975,8 @@
       "category": "government_agency",
       "left": {
         "name": "Central Intelligence Agency",
-        "mentions": 108245,
-        "documentCount": 24042
+        "mentions": 108252,
+        "documentCount": 24044
       },
       "right": {
         "name": "Contral Intelligence Agency",
@@ -33023,8 +33039,8 @@
       "category": "person",
       "left": {
         "name": "Kenneth Arnold",
-        "mentions": 8425,
-        "documentCount": 3032
+        "mentions": 8427,
+        "documentCount": 3034
       },
       "right": {
         "name": "Kenneth Arnol",
@@ -33119,8 +33135,8 @@
       "category": "person",
       "left": {
         "name": "Jeremy Corbell",
-        "mentions": 5374,
-        "documentCount": 1250
+        "mentions": 5375,
+        "documentCount": 1251
       },
       "right": {
         "name": "Jeremy Corbel",
@@ -33135,8 +33151,8 @@
       "category": "person",
       "left": {
         "name": "Jeremy Corbell",
-        "mentions": 5374,
-        "documentCount": 1250
+        "mentions": 5375,
+        "documentCount": 1251
       },
       "right": {
         "name": "Jeremy Cobell",
@@ -33215,8 +33231,8 @@
       "category": "person",
       "left": {
         "name": "Robert Bigelow",
-        "mentions": 3546,
-        "documentCount": 1605
+        "mentions": 3549,
+        "documentCount": 1606
       },
       "right": {
         "name": "Robert Biglow",
@@ -33311,8 +33327,8 @@
       "category": "book",
       "left": {
         "name": "Flying Saucers",
-        "mentions": 2652,
-        "documentCount": 1601
+        "mentions": 2653,
+        "documentCount": 1602
       },
       "right": {
         "name": "Flying Saucer",
@@ -34063,8 +34079,8 @@
       "category": "person",
       "left": {
         "name": "Jeremy Korbel",
-        "mentions": 683,
-        "documentCount": 466
+        "mentions": 684,
+        "documentCount": 467
       },
       "right": {
         "name": "Jeremy Korbell",
@@ -41423,8 +41439,8 @@
       "category": "location",
       "left": {
         "name": "Vandenberg Air Force Base",
-        "mentions": 1192,
-        "documentCount": 673
+        "mentions": 1193,
+        "documentCount": 674
       },
       "right": {
         "name": "Van Den Berg Air Force Base",
@@ -42895,8 +42911,8 @@
       "category": "person",
       "left": {
         "name": "George Knapp",
-        "mentions": 6928,
-        "documentCount": 2442
+        "mentions": 6930,
+        "documentCount": 2444
       },
       "right": {
         "name": "George Knapps",
@@ -42911,8 +42927,8 @@
       "category": "person",
       "left": {
         "name": "George Knapp",
-        "mentions": 6928,
-        "documentCount": 2442
+        "mentions": 6930,
+        "documentCount": 2444
       },
       "right": {
         "name": "George Knappâ",
@@ -42927,8 +42943,8 @@
       "category": "person",
       "left": {
         "name": "Donald Trump",
-        "mentions": 5293,
-        "documentCount": 2135
+        "mentions": 5295,
+        "documentCount": 2137
       },
       "right": {
         "name": "Donald Trumpâ",
@@ -43343,8 +43359,8 @@
       "category": "location",
       "left": {
         "name": "Vandenberg Air Force Base",
-        "mentions": 1192,
-        "documentCount": 673
+        "mentions": 1193,
+        "documentCount": 674
       },
       "right": {
         "name": "Vandenburg Air Force Base",
@@ -43359,8 +43375,8 @@
       "category": "location",
       "left": {
         "name": "Vandenberg Air Force Base",
-        "mentions": 1192,
-        "documentCount": 673
+        "mentions": 1193,
+        "documentCount": 674
       },
       "right": {
         "name": "Vandenberg Air Fores Base",
@@ -43916,6 +43932,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "person",
+      "left": {
+        "name": "James Moseley",
+        "mentions": 430,
+        "documentCount": 255
+      },
+      "right": {
+        "name": "James Mosely",
+        "mentions": 31,
+        "documentCount": 29
+      },
+      "similarity": 0.96,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "location",
       "left": {
         "name": "Lake Monsters",
@@ -43935,24 +43967,8 @@
       "category": "person",
       "left": {
         "name": "James Moseley",
-        "mentions": 429,
-        "documentCount": 254
-      },
-      "right": {
-        "name": "James Mosely",
-        "mentions": 31,
-        "documentCount": 29
-      },
-      "similarity": 0.96,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "James Moseley",
-        "mentions": 429,
-        "documentCount": 254
+        "mentions": 430,
+        "documentCount": 255
       },
       "right": {
         "name": "James Mosley",
@@ -54383,8 +54399,8 @@
       "category": "person",
       "left": {
         "name": "David Grusch",
-        "mentions": 10831,
-        "documentCount": 611
+        "mentions": 10834,
+        "documentCount": 613
       },
       "right": {
         "name": "David Gruch",
@@ -65087,8 +65103,8 @@
       "category": "location",
       "left": {
         "name": "Langley Air Force Base",
-        "mentions": 798,
-        "documentCount": 391
+        "mentions": 800,
+        "documentCount": 392
       },
       "right": {
         "name": "Langloy Air Force Base",
@@ -65103,8 +65119,8 @@
       "category": "location",
       "left": {
         "name": "Langley Air Force Base",
-        "mentions": 798,
-        "documentCount": 391
+        "mentions": 800,
+        "documentCount": 392
       },
       "right": {
         "name": "Langley Air Porce Base",
@@ -65119,8 +65135,8 @@
       "category": "location",
       "left": {
         "name": "Langley Air Force Base",
-        "mentions": 798,
-        "documentCount": 391
+        "mentions": 800,
+        "documentCount": 392
       },
       "right": {
         "name": "Lingley Air Force Base",
@@ -65135,8 +65151,8 @@
       "category": "location",
       "left": {
         "name": "Langley Air Force Base",
-        "mentions": 798,
-        "documentCount": 391
+        "mentions": 800,
+        "documentCount": 392
       },
       "right": {
         "name": "Langley Air Foree Base",
@@ -68303,8 +68319,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15880,
-        "documentCount": 6193
+        "mentions": 15881,
+        "documentCount": 6194
       },
       "right": {
         "name": "Department of De-ense",
@@ -68319,8 +68335,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15880,
-        "documentCount": 6193
+        "mentions": 15881,
+        "documentCount": 6194
       },
       "right": {
         "name": "Department of Derense",
@@ -71343,8 +71359,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50417,
-        "documentCount": 12992
+        "mentions": 50420,
+        "documentCount": 12994
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGAnON",
@@ -75455,8 +75471,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15880,
-        "documentCount": 6193
+        "mentions": 15881,
+        "documentCount": 6194
       },
       "right": {
         "name": "Department of Defen",
@@ -75471,8 +75487,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Energy",
-        "mentions": 9618,
-        "documentCount": 4143
+        "mentions": 9621,
+        "documentCount": 4144
       },
       "right": {
         "name": "Department of Engery",
@@ -77711,8 +77727,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50417,
-        "documentCount": 12992
+        "mentions": 50420,
+        "documentCount": 12994
       },
       "right": {
         "name": "FEDERAL BUREAU INVESTIGATION",
@@ -78735,8 +78751,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Energy",
-        "mentions": 9618,
-        "documentCount": 4143
+        "mentions": 9621,
+        "documentCount": 4144
       },
       "right": {
         "name": "Department of Ener",
@@ -83343,8 +83359,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Navy",
-        "mentions": 8544,
-        "documentCount": 3323
+        "mentions": 8548,
+        "documentCount": 3325
       },
       "right": {
         "name": "Uniteo States Navy",
@@ -83359,8 +83375,8 @@
       "category": "government_agency",
       "left": {
         "name": "United States Army",
-        "mentions": 6614,
-        "documentCount": 3004
+        "mentions": 6615,
+        "documentCount": 3005
       },
       "right": {
         "name": "United Slates Army",
@@ -86559,8 +86575,8 @@
       "category": "government_agency",
       "left": {
         "name": "Defense Intelligence Agency",
-        "mentions": 22897,
-        "documentCount": 9163
+        "mentions": 22904,
+        "documentCount": 9165
       },
       "right": {
         "name": "Defense Intelligent Agency",
@@ -88479,8 +88495,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of War",
-        "mentions": 114,
-        "documentCount": 62
+        "mentions": 115,
+        "documentCount": 63
       },
       "right": {
         "name": "Department of Air",
@@ -89071,8 +89087,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of War",
-        "mentions": 114,
-        "documentCount": 62
+        "mentions": 115,
+        "documentCount": 63
       },
       "right": {
         "name": "Department of Arc",
@@ -98079,8 +98095,8 @@
       "category": "person",
       "left": {
         "name": "Michael Johnson",
-        "mentions": 207,
-        "documentCount": 52
+        "mentions": 208,
+        "documentCount": 53
       },
       "right": {
         "name": "Michael Johnstone",
@@ -99510,6 +99526,22 @@
         "name": "Kirtland AP Base",
         "mentions": 3,
         "documentCount": 3
+      },
+      "similarity": 0.938,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
+        "name": "Michael Johnsons",
+        "mentions": 3,
+        "documentCount": 2
+      },
+      "right": {
+        "name": "Michael Johnston's",
+        "mentions": 23,
+        "documentCount": 7
       },
       "similarity": 0.938,
       "reason": "similar name",
@@ -108479,8 +108511,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50417,
-        "documentCount": 12992
+        "mentions": 50420,
+        "documentCount": 12994
       },
       "right": {
         "name": "FEDERAL BUREAU OF IRVESTIGATIOR",
@@ -120911,8 +120943,8 @@
       "category": "government_agency",
       "left": {
         "name": "Federal Bureau of Investigation",
-        "mentions": 50417,
-        "documentCount": 12992
+        "mentions": 50420,
+        "documentCount": 12994
       },
       "right": {
         "name": "FEDERAL BUREAU OF INVESTIGATE",
@@ -121007,8 +121039,8 @@
       "category": "book",
       "left": {
         "name": "Flying Saucers",
-        "mentions": 2652,
-        "documentCount": 1601
+        "mentions": 2653,
+        "documentCount": 1602
       },
       "right": {
         "name": "Flying Saucerers",
@@ -121023,8 +121055,8 @@
       "category": "book",
       "left": {
         "name": "Flying Saucers",
-        "mentions": 2652,
-        "documentCount": 1601
+        "mentions": 2653,
+        "documentCount": 1602
       },
       "right": {
         "name": "Flyin-g Sau..cers",
@@ -123484,6 +123516,22 @@
       "aliasFile": "data/entity_aliases.json"
     },
     {
+      "category": "person",
+      "left": {
+        "name": "John Harrington",
+        "mentions": 48,
+        "documentCount": 13
+      },
+      "right": {
+        "name": "John Herrington",
+        "mentions": 5,
+        "documentCount": 5
+      },
+      "similarity": 0.933,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
       "category": "organization",
       "left": {
         "name": "State University of New",
@@ -123574,22 +123622,6 @@
         "name": "Christopher Len",
         "mentions": 3,
         "documentCount": 3
-      },
-      "similarity": 0.933,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "John Harrington",
-        "mentions": 44,
-        "documentCount": 12
-      },
-      "right": {
-        "name": "John Herrington",
-        "mentions": 5,
-        "documentCount": 5
       },
       "similarity": 0.933,
       "reason": "similar name",
@@ -137871,8 +137903,8 @@
       "category": "person",
       "left": {
         "name": "Kenneth Arnold",
-        "mentions": 8425,
-        "documentCount": 3032
+        "mentions": 8427,
+        "documentCount": 3034
       },
       "right": {
         "name": "Kenneth Ahnold",
@@ -138127,8 +138159,8 @@
       "category": "person",
       "left": {
         "name": "Jeremy Corbell",
-        "mentions": 5374,
-        "documentCount": 1250
+        "mentions": 5375,
+        "documentCount": 1251
       },
       "right": {
         "name": "Jeremy Cordell",
@@ -138143,8 +138175,8 @@
       "category": "person",
       "left": {
         "name": "Jeremy Corbell",
-        "mentions": 5374,
-        "documentCount": 1250
+        "mentions": 5375,
+        "documentCount": 1251
       },
       "right": {
         "name": "Jeremy Cornell",
@@ -138239,8 +138271,8 @@
       "category": "person",
       "left": {
         "name": "Robert Bigelow",
-        "mentions": 3546,
-        "documentCount": 1605
+        "mentions": 3549,
+        "documentCount": 1606
       },
       "right": {
         "name": "Robert Bigalow",
@@ -158255,8 +158287,8 @@
       "category": "government_agency",
       "left": {
         "name": "Department of Defense",
-        "mentions": 15880,
-        "documentCount": 6193
+        "mentions": 15881,
+        "documentCount": 6194
       },
       "right": {
         "name": "Department of Defe",
@@ -158271,8 +158303,8 @@
       "category": "person",
       "left": {
         "name": "Kenneth Arnold",
-        "mentions": 8425,
-        "documentCount": 3032
+        "mentions": 8427,
+        "documentCount": 3034
       },
       "right": {
         "name": "Kenneth Arno",
@@ -159950,14 +159982,14 @@
     {
       "category": "person",
       "left": {
+        "name": "Brandon Fugle",
+        "mentions": 19,
+        "documentCount": 16
+      },
+      "right": {
         "name": "Brandon Fugal",
         "mentions": 260,
         "documentCount": 100
-      },
-      "right": {
-        "name": "Brandon Fugle",
-        "mentions": 18,
-        "documentCount": 15
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -166094,6 +166126,22 @@
     {
       "category": "person",
       "left": {
+        "name": "Brandon Fugle",
+        "mentions": 19,
+        "documentCount": 16
+      },
+      "right": {
+        "name": "Brandon Fugol",
+        "mentions": 4,
+        "documentCount": 4
+      },
+      "similarity": 0.923,
+      "reason": "similar name",
+      "aliasFile": "data/entity_aliases.json"
+    },
+    {
+      "category": "person",
+      "left": {
         "name": "Robert Boston",
         "mentions": 9,
         "documentCount": 6
@@ -166262,22 +166310,6 @@
         "name": "Austin County",
         "mentions": 4,
         "documentCount": 3
-      },
-      "similarity": 0.923,
-      "reason": "similar name",
-      "aliasFile": "data/entity_aliases.json"
-    },
-    {
-      "category": "person",
-      "left": {
-        "name": "Brandon Fugle",
-        "mentions": 18,
-        "documentCount": 15
-      },
-      "right": {
-        "name": "Brandon Fugol",
-        "mentions": 4,
-        "documentCount": 4
       },
       "similarity": 0.923,
       "reason": "similar name",
@@ -184415,8 +184447,8 @@
       "category": "person",
       "left": {
         "name": "James Moseley",
-        "mentions": 429,
-        "documentCount": 254
+        "mentions": 430,
+        "documentCount": 255
       },
       "right": {
         "name": "James Wo Moseley",
@@ -184462,14 +184494,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Stephen Colbert",
-        "mentions": 105,
-        "documentCount": 73
+        "name": "John Harrington",
+        "mentions": 48,
+        "documentCount": 13
       },
       "right": {
-        "name": "Steven Colbert",
-        "mentions": 8,
-        "documentCount": 8
+        "name": "Joe Harrington",
+        "mentions": 68,
+        "documentCount": 3
       },
       "similarity": 0.897,
       "reason": "similar person name",
@@ -184478,14 +184510,14 @@
     {
       "category": "person",
       "left": {
-        "name": "John Harrington",
-        "mentions": 44,
-        "documentCount": 12
+        "name": "Stephen Colbert",
+        "mentions": 105,
+        "documentCount": 73
       },
       "right": {
-        "name": "Joe Harrington",
-        "mentions": 68,
-        "documentCount": 3
+        "name": "Steven Colbert",
+        "mentions": 8,
+        "documentCount": 8
       },
       "similarity": 0.897,
       "reason": "similar person name",
@@ -190750,14 +190782,14 @@
     {
       "category": "person",
       "left": {
-        "name": "Harold Wilkins",
-        "mentions": 47,
-        "documentCount": 40
+        "name": "John Harrington",
+        "mentions": 48,
+        "documentCount": 13
       },
       "right": {
-        "name": "Harold Tom Wilkins",
-        "mentions": 4,
-        "documentCount": 4
+        "name": "Joseph Harrington",
+        "mentions": 3,
+        "documentCount": 2
       },
       "similarity": 0.875,
       "reason": "similar person name",
@@ -190766,14 +190798,14 @@
     {
       "category": "person",
       "left": {
-        "name": "John Harrington",
-        "mentions": 44,
-        "documentCount": 12
+        "name": "Harold Wilkins",
+        "mentions": 47,
+        "documentCount": 40
       },
       "right": {
-        "name": "Joseph Harrington",
-        "mentions": 3,
-        "documentCount": 2
+        "name": "Harold Tom Wilkins",
+        "mentions": 4,
+        "documentCount": 4
       },
       "similarity": 0.875,
       "reason": "similar person name",
@@ -196111,8 +196143,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300962,
-        "documentCount": 42030
+        "mentions": 300975,
+        "documentCount": 42031
       },
       "right": {
         "name": "North American Space Agency",
@@ -196127,8 +196159,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300962,
-        "documentCount": 42030
+        "mentions": 300975,
+        "documentCount": 42031
       },
       "right": {
         "name": "National Aeronautics & Space Agency",
@@ -196175,8 +196207,8 @@
       "category": "government_agency",
       "left": {
         "name": "NASA",
-        "mentions": 300962,
-        "documentCount": 42030
+        "mentions": 300975,
+        "documentCount": 42031
       },
       "right": {
         "name": "National Aeronautics and Space Agency",
