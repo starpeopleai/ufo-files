@@ -1,12 +1,12 @@
 {
   "schema": "ufo-files-date-review/v2",
-  "generatedAt": "2026-12-31T19:18:21Z",
+  "generatedAt": "2027-01-01T20:01:41Z",
   "input": {
     "rootName": "machine-data",
     "transcriptsAreSourceOfTruth": true,
     "pairedLanguage": "en",
     "repository": "starpeopleai/machine-data",
-    "revision": "82f8ba0e996fc05cc450f21e56da00bda16c83c2"
+    "revision": "6e30aec1a9979eed9df559947da3a344ffa3d9ac"
   },
   "documentsWithCandidates": 59988,
   "recordShards": [
